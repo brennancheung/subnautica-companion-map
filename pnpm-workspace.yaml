@@ -1,0 +1,5 @@
+# sharp (next/image optimisation) and unrs-resolver (eslint resolver) both ship
+# prebuilt platform binaries, so their postinstall build steps are not needed.
+allowBuilds:
+  sharp: false
+  unrs-resolver: false

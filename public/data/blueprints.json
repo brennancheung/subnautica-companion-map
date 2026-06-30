@@ -1,0 +1,2125 @@
+[
+  {
+    "name": "Alien Containment",
+    "itemId": "BaseWaterPark",
+    "station": "[[Seabases (Subnautica)|Seabases]]",
+    "tab": [
+      "Interior Pieces"
+    ],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Bulb Zone Wreck",
+      "Mountains Wreck",
+      "Underwater Islands Wreck"
+    ],
+    "recipe": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 5
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "mapLocationIds": [
+      83559,
+      83561
+    ]
+  },
+  {
+    "name": "Battery Charger",
+    "itemId": "BatteryCharger",
+    "station": null,
+    "tab": [
+      "Interior Modules"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [
+      "Wrecks",
+      "Grassy Plateaus",
+      "Degasi Seabases",
+      "Jellyshroom Cave"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Beacon",
+    "itemId": "Beacon",
+    "station": null,
+    "tab": [
+      "Deployables"
+    ],
+    "unlockMethod": "databox",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [
+      "Wrecks",
+      "Safe Shallows",
+      "Small Wrecks"
+    ],
+    "databoxLocations": [
+      "Arctic Kelp Forest"
+    ],
+    "recipe": [
+      {
+        "item": "Copper",
+        "displayName": "Copper Ore",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      84615
+    ]
+  },
+  {
+    "name": "Bioreactor",
+    "itemId": "Bioreactor",
+    "station": "[[Energy]]",
+    "tab": [
+      "Interior Pieces"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [
+      "Grassy Plateaus",
+      "Wrecks",
+      "Kelp Forest",
+      "Sparse Reef"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 4
+      },
+      {
+        "item": "Silver",
+        "displayName": "Silver Ore",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      84598,
+      84616,
+      84640,
+      84649
+    ]
+  },
+  {
+    "name": "Booster Tank",
+    "itemId": null,
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Purple Vents",
+      "Tree Spires"
+    ],
+    "recipe": null,
+    "mapLocationIds": []
+  },
+  {
+    "name": "Builder",
+    "itemId": "Builder",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "other",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Bulkhead",
+    "itemId": "BaseBulkhead",
+    "station": "[[Seabases (Subnautica)|Seabases]]",
+    "tab": [
+      "Interior Pieces"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 1,
+    "fragmentBiomes": [
+      "Degasi Seabases",
+      "Floating Island"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "Silicone",
+        "displayName": "Silicone Rubber",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Compass",
+    "itemId": "Compass",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Kelp Forest Wreck",
+      "Lifepod 3"
+    ],
+    "recipe": [
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      83620,
+      84367
+    ]
+  },
+  {
+    "name": "Control Room",
+    "itemId": null,
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Omega Lab",
+      "Outpost Zero",
+      "Purple Vents"
+    ],
+    "recipe": null,
+    "mapLocationIds": []
+  },
+  {
+    "name": "Creature Decoy",
+    "itemId": "CyclopsDecoy",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Underwater Islands Wreck",
+      "Lifepod 4"
+    ],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      83557,
+      84365
+    ]
+  },
+  {
+    "name": "Cyclops",
+    "itemId": "Cyclops",
+    "station": "Mobile Vehicle Bay",
+    "tab": [
+      "Vehicles"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 3,
+    "fragmentBiomes": [
+      "Mushroom Forest",
+      "Sea Treader's Path",
+      "Wrecks",
+      "Northwestern Mushroom Forest"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 3
+      },
+      {
+        "item": "EnameledGlass",
+        "displayName": "Enameled Glass",
+        "amount": 3
+      },
+      {
+        "item": "Lubricant",
+        "displayName": "Lubricant",
+        "amount": 1
+      },
+      {
+        "item": "AdvancedWiringKit",
+        "displayName": "Advanced Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 3
+      }
+    ],
+    "mapLocationIds": [
+      84552,
+      84553,
+      84554,
+      84599,
+      84602,
+      84604,
+      84605,
+      84608,
+      84650,
+      84653,
+      123469,
+      124619
+    ]
+  },
+  {
+    "name": "Cyclops Decoy",
+    "itemId": "CyclopsDecoy",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "other",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Cyclops Decoy Tube Upgrade",
+    "itemId": "CyclopsDecoyModule",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Grand Reef Wreck",
+      "Mountains Wreck",
+      "Sea Treader's Path Wreck"
+    ],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 2
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      83587,
+      83606,
+      83623
+    ]
+  },
+  {
+    "name": "Cyclops Depth Module MK1",
+    "itemId": "CyclopsHullModule1",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Dunes Wreck",
+      "Grand Reef Wreck",
+      "Lifepod 2"
+    ],
+    "recipe": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "AluminumOxide",
+        "displayName": "Ruby",
+        "amount": 3
+      }
+    ],
+    "mapLocationIds": [
+      83566,
+      83601,
+      84291
+    ]
+  },
+  {
+    "name": "Cyclops Docking Bay",
+    "itemId": null,
+    "station": null,
+    "tab": [],
+    "unlockMethod": "other",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [],
+    "recipe": null,
+    "mapLocationIds": []
+  },
+  {
+    "name": "Cyclops Docking Bay Repair Module",
+    "itemId": "CyclopsSeamothRepairModule",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Grand Reef Wreck",
+      "Mountains Wreck",
+      "Sea Treader's Path Wreck"
+    ],
+    "recipe": [
+      {
+        "item": "Welder",
+        "displayName": "Repair Tool",
+        "amount": 1
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      83588,
+      83602,
+      83622
+    ]
+  },
+  {
+    "name": "Cyclops Fire Suppression System",
+    "itemId": "CyclopsFireSuppressionModule",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Blood Kelp Trench Wreck",
+      "Sparse Reef Wreck",
+      "Underwater Islands Wreck"
+    ],
+    "recipe": [
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 2
+      },
+      {
+        "item": "Sulphur",
+        "displayName": "Crystalline Sulfur",
+        "amount": 2
+      }
+    ],
+    "mapLocationIds": [
+      83593
+    ]
+  },
+  {
+    "name": "Cyclops Shield Generator",
+    "itemId": "CyclopsShieldModule",
+    "station": null,
+    "tab": [
+      "Upgrade Modules"
+    ],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Dunes Wreck",
+      "Sea Treader's Path Wreck",
+      "Degasi Seabase - Deep Grand Reef"
+    ],
+    "recipe": [
+      {
+        "item": "AdvancedWiringKit",
+        "displayName": "Advanced Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Polyaniline",
+        "displayName": "Polyaniline",
+        "amount": 1
+      },
+      {
+        "item": "PowerCell",
+        "displayName": "Power Cell",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      83567,
+      83589
+    ]
+  },
+  {
+    "name": "Cyclops Sonar Upgrade",
+    "itemId": "CyclopsSonarModule",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Blood Kelp Trench Wreck",
+      "Bulb Zone Wreck",
+      "Grand Reef Wreck"
+    ],
+    "recipe": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 3
+      }
+    ],
+    "mapLocationIds": [
+      83553,
+      83594,
+      83607
+    ]
+  },
+  {
+    "name": "Cyclops Thermal Reactor Module",
+    "itemId": "CyclopsThermalReactorModule",
+    "station": null,
+    "tab": [
+      "Upgrade Modules"
+    ],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Grand Reef Wreck",
+      "Mountains Wreck",
+      "Northwestern Mushroom Forest Wreck"
+    ],
+    "recipe": [
+      {
+        "item": "Polyaniline",
+        "displayName": "Polyaniline",
+        "amount": 2
+      },
+      {
+        "item": "Kyanite",
+        "displayName": "Kyanite",
+        "amount": 4
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      83562,
+      83597,
+      83608
+    ]
+  },
+  {
+    "name": "Drill Arm",
+    "itemId": "ExosuitDrillArmModule",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "other",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      },
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 4
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Exterior Growbed",
+    "itemId": "FarmingTray",
+    "station": null,
+    "tab": [
+      "Exterior Modules"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 1,
+    "fragmentBiomes": [
+      "Wrecks",
+      "Bulb Zone",
+      "Degasi Seabases",
+      "Floating Island"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Grappling Arm",
+    "itemId": "ExosuitGrapplingArmModule",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "other",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "AdvancedWiringKit",
+        "displayName": "Advanced Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Benzene",
+        "displayName": "Benzene",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Gravsphere",
+    "itemId": "Gravsphere",
+    "station": null,
+    "tab": [
+      "Deployables"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [
+      "Wrecks",
+      "Safe Shallows",
+      "Small Wrecks"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Copper",
+        "displayName": "Copper Ore",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Headlamp",
+    "itemId": null,
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Koppa Mining Site"
+    ],
+    "recipe": null,
+    "mapLocationIds": []
+  },
+  {
+    "name": "High Capacity O₂ Tank",
+    "itemId": "DoubleTank",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Twisty Bridges"
+    ],
+    "recipe": [
+      {
+        "item": "Tank",
+        "displayName": "Standard O₂ Tank",
+        "amount": 1
+      },
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 4
+      },
+      {
+        "item": "Silver",
+        "displayName": "Silver Ore",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Laser Cutter",
+    "itemId": "LaserCutter",
+    "station": null,
+    "tab": [
+      "Tools"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 3,
+    "fragmentBiomes": [
+      "Grassy Plateaus",
+      "Wrecks"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 2
+      },
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "CrashPowder",
+        "displayName": "Cave Sulfur",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      83534,
+      84589,
+      84590,
+      84619,
+      84646,
+      123467
+    ]
+  },
+  {
+    "name": "Light Stick",
+    "itemId": "LEDLight",
+    "station": null,
+    "tab": [
+      "Tools"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [
+      "Wrecks",
+      "Bulb Zone",
+      "Grassy Plateaus",
+      "Mountains",
+      "Northwestern Mushroom Forest",
+      "Sparse Reef"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Lightweight High Capacity Tank",
+    "itemId": "PlasteelTank",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Bulb Zone Wreck",
+      "Grassy Plateaus Wreck"
+    ],
+    "recipe": [
+      {
+        "item": "DoubleTank",
+        "displayName": "High Capacity O₂ Tank",
+        "amount": 1
+      },
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      83542,
+      83550,
+      83614
+    ]
+  },
+  {
+    "name": "Mobile Vehicle Bay",
+    "itemId": "Constructor",
+    "station": null,
+    "tab": [
+      "Deployables"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 3,
+    "fragmentBiomes": [
+      "Kelp Forest",
+      "Wrecks",
+      "Grassy Plateaus",
+      "Safe Shallows"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "TitaniumIngot",
+        "displayName": "Titanium Ingot",
+        "amount": 1
+      },
+      {
+        "item": "Lubricant",
+        "displayName": "Lubricant",
+        "amount": 1
+      },
+      {
+        "item": "PowerCell",
+        "displayName": "Power Cell",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      84591,
+      84592,
+      84594,
+      84595,
+      84596,
+      84597,
+      84634,
+      84635,
+      84636,
+      84637,
+      84639,
+      84647,
+      84648
+    ]
+  },
+  {
+    "name": "Modification Station",
+    "itemId": "Workbench",
+    "station": null,
+    "tab": [
+      "Interior Modules"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 3,
+    "fragmentBiomes": [
+      "Crag Field",
+      "Mushroom Forest",
+      "Sparse Reef",
+      "Wrecks",
+      "Bulb Zone",
+      "Grassy Plateaus",
+      "Mountains",
+      "Northwestern Mushroom Forest",
+      "Degasi Seabases",
+      "Jellyshroom Cave"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 1
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      84607,
+      84654
+    ]
+  },
+  {
+    "name": "Moonpool",
+    "itemId": "BaseMoonpool",
+    "station": null,
+    "tab": [
+      "Base Pieces"
+    ],
+    "unlockMethod": "databox",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [
+      "Grand Reef",
+      "Mushroom Forest",
+      "Wrecks",
+      "Blood Kelp Trench",
+      "Dunes",
+      "Mountains",
+      "Sparse Reef",
+      "Degasi Seabases",
+      "Jellyshroom Cave"
+    ],
+    "databoxLocations": [
+      "Koppa Mining Site"
+    ],
+    "recipe": [
+      {
+        "item": "TitaniumIngot",
+        "displayName": "Titanium Ingot",
+        "amount": 2
+      },
+      {
+        "item": "Lubricant",
+        "displayName": "Lubricant",
+        "amount": 1
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 2
+      }
+    ],
+    "mapLocationIds": [
+      84601,
+      84606,
+      84651,
+      84652
+    ]
+  },
+  {
+    "name": "Multipurpose Room",
+    "itemId": "BaseRoom",
+    "station": null,
+    "tab": [
+      "Base Pieces"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [
+      "Degasi Seabases",
+      "Deep Grand Reef",
+      "Floating Island",
+      "Jellyshroom Cave"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 6
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Nuclear Reactor",
+    "itemId": "NuclearReactor",
+    "station": "[[Energy]]",
+    "tab": [
+      "Interior Pieces"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 3,
+    "fragmentBiomes": [
+      "Mountains",
+      "Wrecks",
+      "Dunes",
+      "Blood Kelp Trench",
+      "Sea Treader's Path",
+      "Degasi Seabases",
+      "Jellyshroom Cave"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 2
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 2
+      },
+      {
+        "item": "Silver",
+        "displayName": "Silver Ore",
+        "amount": 1
+      },
+      {
+        "item": "AluminumOxide",
+        "displayName": "Ruby",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Observatory",
+    "itemId": "BaseObservatory",
+    "station": null,
+    "tab": [
+      "Base Pieces"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 1,
+    "fragmentBiomes": [
+      "Degasi Seabases",
+      "Floating Island",
+      "Jellyshroom Cave",
+      "Deep Grand Reef"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "EnameledGlass",
+        "displayName": "Enameled Glass",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Power Cell Charger",
+    "itemId": "PowerCellCharger",
+    "station": null,
+    "tab": [
+      "Interior Modules"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [
+      "Wrecks",
+      "Dunes",
+      "Northwestern Mushroom Forest",
+      "Sparse Reef",
+      "Underwater Islands"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "AdvancedWiringKit",
+        "displayName": "Advanced Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "AluminumOxide",
+        "displayName": "Ruby",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "mapLocationIds": [
+      84373
+    ]
+  },
+  {
+    "name": "Power Transmitter",
+    "itemId": "PowerTransmitter",
+    "station": "[[Energy]]",
+    "tab": [
+      "Exterior Modules"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 1,
+    "fragmentBiomes": [
+      "Crash Zone",
+      "Mushroom Forest",
+      "Wrecks",
+      "Bulb Zone",
+      "Northwestern Mushroom Forest"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Gold",
+        "displayName": "Gold",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      84603
+    ]
+  },
+  {
+    "name": "Prawn Suit",
+    "itemId": "Exosuit",
+    "station": null,
+    "tab": [
+      "Vehicles"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 20,
+    "fragmentBiomes": [
+      "Wrecks",
+      "Grassy Plateaus",
+      "Mountains",
+      "Underwater Islands"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 2
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 2
+      },
+      {
+        "item": "EnameledGlass",
+        "displayName": "Enameled Glass",
+        "amount": 1
+      },
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 2
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 2
+      }
+    ],
+    "mapLocationIds": [
+      84565,
+      84566,
+      84567,
+      84568,
+      84569
+    ]
+  },
+  {
+    "name": "Prawn Suit Drill Arm",
+    "itemId": "ExosuitDrillArmModule",
+    "station": null,
+    "tab": [
+      "Upgrade Modules"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      },
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 4
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Prawn Suit Grappling Arm",
+    "itemId": "ExosuitGrapplingArmModule",
+    "station": null,
+    "tab": [
+      "Upgrade Modules"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "AdvancedWiringKit",
+        "displayName": "Advanced Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Benzene",
+        "displayName": "Benzene",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Prawn Suit Propulsion Cannon",
+    "itemId": "ExosuitPropulsionArmModule",
+    "station": null,
+    "tab": [
+      "Upgrade Modules"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 2
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Prawn Suit Torpedo Arm",
+    "itemId": "ExosuitTorpedoArmModule",
+    "station": null,
+    "tab": [
+      "Upgrade Modules"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Propulsion Cannon",
+    "itemId": "PropulsionCannon",
+    "station": null,
+    "tab": [
+      "Tools"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [
+      "Aurora",
+      "Crash Zone",
+      "Underwater Islands",
+      "Wrecks",
+      "Grassy Plateaus"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      84549
+    ]
+  },
+  {
+    "name": "Rebreather",
+    "itemId": "Rebreather",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Twisty Bridges"
+    ],
+    "recipe": [
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "FiberMesh",
+        "displayName": "Fiber Mesh",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Reinforced Dive Suit",
+    "itemId": "ReinforcedDiveSuit",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Bulb Zone Wreck",
+      "Dunes Wreck",
+      "Sparse Reef Wreck"
+    ],
+    "recipe": [
+      {
+        "item": "AramidFibers",
+        "displayName": "Synthetic Fibers",
+        "amount": 1
+      },
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "mapLocationIds": [
+      83552,
+      83582,
+      83628
+    ]
+  },
+  {
+    "name": "Repulsion Cannon",
+    "itemId": "RepulsionCannon",
+    "station": null,
+    "tab": [
+      "Tools"
+    ],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Grand Reef Wreck",
+      "Underwater Islands Wreck",
+      "Lifepod 12"
+    ],
+    "recipe": [
+      {
+        "item": "PropulsionCannon",
+        "displayName": "Propulsion Cannon",
+        "amount": 1
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 2
+      }
+    ],
+    "mapLocationIds": [
+      83558,
+      83603,
+      84361
+    ]
+  },
+  {
+    "name": "Scanner Room",
+    "itemId": "BaseMapRoom",
+    "station": null,
+    "tab": [
+      "Base Pieces"
+    ],
+    "unlockMethod": "databox",
+    "fragmentsRequired": 3,
+    "fragmentBiomes": [
+      "Crag Field",
+      "Grassy Plateaus",
+      "Sea Treader's Path",
+      "Wrecks",
+      "Blood Kelp Trench",
+      "Bulb Zone",
+      "Grand Reef"
+    ],
+    "databoxLocations": [
+      "Delta Station",
+      "Koppa Mining Site"
+    ],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Copper",
+        "displayName": "Copper Ore",
+        "amount": 2
+      },
+      {
+        "item": "Gold",
+        "displayName": "Gold",
+        "amount": 1
+      },
+      {
+        "item": "JeweledDiskPiece",
+        "displayName": "Table Coral Sample",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      84588,
+      84620,
+      84641,
+      84642,
+      84645,
+      84657,
+      154083
+    ]
+  },
+  {
+    "name": "Seaglide",
+    "itemId": "Seaglide",
+    "station": null,
+    "tab": [
+      "Deployables"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [
+      "Kelp Forest",
+      "Safe Shallows",
+      "Wrecks",
+      "Small Wrecks"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Lubricant",
+        "displayName": "Lubricant",
+        "amount": 1
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      84586,
+      84593,
+      84609,
+      84610,
+      84613,
+      84614,
+      84638,
+      123466,
+      178112
+    ]
+  },
+  {
+    "name": "Seamoth",
+    "itemId": "Seamoth",
+    "station": "Mobile Vehicle Bay",
+    "tab": [
+      "Vehicles"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 3,
+    "fragmentBiomes": [
+      "Aurora",
+      "Grassy Plateaus",
+      "Wrecks",
+      "Small Wrecks"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "TitaniumIngot",
+        "displayName": "Titanium Ingot",
+        "amount": 1
+      },
+      {
+        "item": "PowerCell",
+        "displayName": "Power Cell",
+        "amount": 1
+      },
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 2
+      },
+      {
+        "item": "Lubricant",
+        "displayName": "Lubricant",
+        "amount": 1
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      84353,
+      84563,
+      84564,
+      84587,
+      84617,
+      84618,
+      84643,
+      84644
+    ]
+  },
+  {
+    "name": "Seamoth Perimeter Defense System",
+    "itemId": "SeamothElectricalDefense",
+    "station": null,
+    "tab": [
+      "Upgrade Modules"
+    ],
+    "unlockMethod": "other",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Polyaniline",
+        "displayName": "Polyaniline",
+        "amount": 1
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Seamoth Sonar",
+    "itemId": "SeamothSonarModule",
+    "station": null,
+    "tab": [
+      "Upgrade Modules"
+    ],
+    "unlockMethod": "other",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 2
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Snowfox Hop Module",
+    "itemId": null,
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Glacial Basin"
+    ],
+    "recipe": null,
+    "mapLocationIds": []
+  },
+  {
+    "name": "Snowfox Ice Worm Attack Reduction Module",
+    "itemId": null,
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Arctic Spires"
+    ],
+    "recipe": null,
+    "mapLocationIds": []
+  },
+  {
+    "name": "Spotlight",
+    "itemId": "Spotlight",
+    "station": "[[Energy]]",
+    "tab": [
+      "Exterior Modules"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 1,
+    "fragmentBiomes": [
+      "Degasi Seabases",
+      "Floating Island",
+      "Jellyshroom Cave"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Stasis Rifle",
+    "itemId": "StasisRifle",
+    "station": null,
+    "tab": [
+      "Tools"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [
+      "Underwater Islands",
+      "Wrecks",
+      "Bulb Zone",
+      "Kelp Forest",
+      "Safe Shallows",
+      "Degasi Seabases",
+      "Floating Island",
+      "Jellyshroom Cave"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Swim Charge Fins",
+    "itemId": "SwimChargeFins",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Underwater Islands Wreck",
+      "Degasi Seabase - Deep Grand Reef"
+    ],
+    "recipe": [
+      {
+        "item": "Fins",
+        "displayName": "Fins",
+        "amount": 1
+      },
+      {
+        "item": "Polyaniline",
+        "displayName": "Polyaniline",
+        "amount": 1
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      83560
+    ]
+  },
+  {
+    "name": "Thermal Plant",
+    "itemId": "ThermalPlant",
+    "station": "[[Energy]]",
+    "tab": [
+      "Exterior Modules"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": 2,
+    "fragmentBiomes": [
+      "Grand Reef",
+      "Wrecks",
+      "Dunes",
+      "Sparse Reef",
+      "Degasi Seabases",
+      "Jellyshroom Cave"
+    ],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 2
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Thumper",
+    "itemId": null,
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Arctic Spires",
+      "Mountains",
+      "Ultra High Capacity Tank",
+      "Jellyshroom Cave",
+      "de:Datenbox",
+      "fr:Boîtes de données",
+      "ru:Ящик с данными",
+      "Category:Wrecks"
+    ],
+    "recipe": null,
+    "mapLocationIds": []
+  },
+  {
+    "name": "Ultra Glide Fins",
+    "itemId": "UltraGlideFins",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Grassy Plateaus Wreck",
+      "Lifepod 6",
+      "Lifepod 13",
+      "Degasi Seabase - Floating Island"
+    ],
+    "recipe": [
+      {
+        "item": "Fins",
+        "displayName": "Fins",
+        "amount": 1
+      },
+      {
+        "item": "Silicone",
+        "displayName": "Silicone Rubber",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      83535,
+      83612,
+      84348,
+      84358
+    ]
+  },
+  {
+    "name": "Ultra-High Capacity Tank",
+    "itemId": "HighCapacityTank",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Dunes Wreck",
+      "Lifepod 19",
+      "Degasi Seabase - Jellyshroom Cave"
+    ],
+    "recipe": [
+      {
+        "item": "DoubleTank",
+        "displayName": "High Capacity O₂ Tank",
+        "amount": 1
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 4
+      }
+    ],
+    "mapLocationIds": [
+      83568,
+      84308,
+      84372
+    ]
+  },
+  {
+    "name": "Vehicle Storage Module",
+    "itemId": "VehicleStorageModule",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "other",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Vehicle Upgrade Console",
+    "itemId": "BaseUpgradeConsole",
+    "station": "[[Seabases (Subnautica)|Seabases]]",
+    "tab": [
+      "Interior Pieces"
+    ],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Dunes Wreck",
+      "Grassy Plateaus Wreck",
+      "Northwestern Mushroom Forest Wreck",
+      "Sparse Reef Wreck"
+    ],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": [
+      83541,
+      83583,
+      83598,
+      83626
+    ]
+  },
+  {
+    "name": "Water Filtration Machine",
+    "itemId": "BaseFiltrationMachine",
+    "station": "[[Seabases (Subnautica)|Seabases]]",
+    "tab": [
+      "Interior Pieces"
+    ],
+    "unlockMethod": "fragments",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [],
+    "recipe": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  },
+  {
+    "name": "Water Filtration Suit",
+    "itemId": "Stillsuit",
+    "station": null,
+    "tab": [],
+    "unlockMethod": "databox",
+    "fragmentsRequired": null,
+    "fragmentBiomes": [],
+    "databoxLocations": [
+      "Bulb Zone Wreck",
+      "Dunes Wreck",
+      "Mountains Wreck"
+    ],
+    "recipe": [
+      {
+        "item": "AramidFibers",
+        "displayName": "Synthetic Fibers",
+        "amount": 1
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 1
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      }
+    ],
+    "mapLocationIds": []
+  }
+]

@@ -1,0 +1,131 @@
+[
+  {
+    "stage": "Early / Safe Shallows",
+    "depthBand": "0-100m",
+    "goals": [
+      "Survive the Lifepod 5 crash and treat the immediate area as your base of operations",
+      "Gather Quartz, Titanium (from Metal Salvage), Copper Ore and Acid Mushrooms",
+      "Craft survival basics: Survival Knife, Scanner, Repair Tool, Fins, Standard O2 Tank",
+      "Build a Seaglide to explore faster and a Fabricator-cooked food/water supply"
+    ],
+    "keyBlueprints": [
+      "Seaglide",
+      "Scanner Room"
+    ]
+  },
+  {
+    "stage": "Aurora & Radiation",
+    "depthBand": "0-50m surface",
+    "goals": [
+      "Build a Radiation Suit before the Aurora reactor explodes (and after, to enter it)",
+      "Craft a Laser Cutter and Repair Tool to breach the Aurora's interior",
+      "Loot the Aurora for the Prawn Suit fragments, blueprints and the Cyclops/vehicle upgrades",
+      "Fix the radiation leaks to make the surface and shallows safe again"
+    ],
+    "keyBlueprints": [
+      "Laser Cutter",
+      "Propulsion Cannon"
+    ]
+  },
+  {
+    "stage": "First Vehicle / Seamoth",
+    "depthBand": "0-200m",
+    "goals": [
+      "Scan Seamoth fragments and build the Mobile Vehicle Bay, then the Seamoth",
+      "Establish a proper seabase with a Fabricator, power, and storage",
+      "Unlock the Moonpool and Vehicle Upgrade Console to upgrade the Seamoth's depth",
+      "Push the Seamoth Depth Module MK1 to reach 300m"
+    ],
+    "keyBlueprints": [
+      "Seamoth",
+      "Moonpool",
+      "Vehicle Upgrade Console"
+    ]
+  },
+  {
+    "stage": "Going Deeper / Base Building",
+    "depthBand": "200-500m",
+    "goals": [
+      "Explore the Grand Reef, Sparse Reef, and Mushroom Forest wrecks",
+      "Find the Cyclops fragments (Engine, Hull, Bridge) and Prawn Suit fragments",
+      "Set up a Bioreactor or Nuclear Reactor and a Scanner Room for resource mapping",
+      "Upgrade dive gear: Reinforced Dive Suit, Ultra High Capacity Tank"
+    ],
+    "keyBlueprints": [
+      "Cyclops",
+      "Prawn Suit",
+      "Bioreactor",
+      "Reinforced Dive Suit"
+    ]
+  },
+  {
+    "stage": "Cyclops & Prawn Suit",
+    "depthBand": "0-900m (mobile)",
+    "goals": [
+      "Build the Cyclops as a mobile base and the Prawn Suit for deep mining",
+      "Craft Plasteel Ingots, Enameled Glass and Aerogel for advanced builds",
+      "Add Cyclops Depth Modules and Prawn Suit depth/arm upgrades (Drill Arm, Grappling Arm)",
+      "Prospect Mountains, Bulb Zone and the Blood Kelp Zone for Nickel and rare resources"
+    ],
+    "keyBlueprints": [
+      "Cyclops",
+      "Prawn Suit",
+      "Cyclops Depth Module MK1",
+      "Modification Station"
+    ]
+  },
+  {
+    "stage": "Lost River",
+    "depthBand": "600-1000m",
+    "goals": [
+      "Descend into the Lost River via Blood Kelp or the Deep Grand Reef entrances",
+      "Harvest the Disease Research Facility data and Kyanite from the deeper ledges",
+      "Refit the Cyclops with Shield Generator and Thermal Reactor for survivability",
+      "Collect ingredients for the Prawn Suit Thermal Reactor before the Lava Zone"
+    ],
+    "keyBlueprints": [
+      "Cyclops Shield Generator",
+      "Cyclops Thermal Reactor Module"
+    ]
+  },
+  {
+    "stage": "Inactive Lava Zone",
+    "depthBand": "1000-1700m",
+    "goals": [
+      "Take the Cyclops down through the Lost River into the Inactive Lava Zone",
+      "Mine Kyanite to craft the deepest depth modules (Cyclops Depth Module MK3)",
+      "Explore the Primary Containment Facility (the Sea Emperor / Alien base)",
+      "Use the Prawn Suit Thermal Reactor for unlimited power near lava"
+    ],
+    "keyBlueprints": [
+      "Cyclops Depth Module MK1",
+      "Prawn Suit"
+    ]
+  },
+  {
+    "stage": "Disease Research & Cure",
+    "depthBand": "Lava Zone / containment",
+    "goals": [
+      "Hatch the Sea Emperor eggs in the Primary Containment Facility",
+      "Receive Enzyme 42 and synthesize the cure for the Kharaa bacterium",
+      "Cure yourself to disable the Quarantine Enforcement Platform",
+      "Build the Alien Containment to raise creatures and stock food/water for the endgame"
+    ],
+    "keyBlueprints": [
+      "Alien Containment"
+    ]
+  },
+  {
+    "stage": "Neptune Escape Rocket",
+    "depthBand": "Surface",
+    "goals": [
+      "Unlock the Neptune Launch Platform and rocket stage blueprints from the Aurora's cargo terminals",
+      "Gather Plasteel, Aerogel, Wiring Kits and a Cyclops/Prawn run of advanced materials",
+      "Build each rocket stage, the Cockpit, Boosters, Fuel Reserve and Gantry",
+      "Craft a Time Capsule, fuel the Neptune, and launch off planet 4546B"
+    ],
+    "keyBlueprints": [
+      "Neptune Launch Platform"
+    ]
+  }
+]

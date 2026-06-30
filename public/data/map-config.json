@@ -1,0 +1,152 @@
+{
+  "tileSize": 256,
+  "minZoom": 9,
+  "maxZoom": 15,
+  "games": {
+    "subnautica": {
+      "label": "Subnautica",
+      "startLat": 0.76272315674555,
+      "startLng": -0.80119546864608,
+      "initialZoom": 12,
+      "tileSets": [
+        {
+          "key": "main",
+          "label": "Main",
+          "url": "https://tiles.mapgenie.io/games/subnautica/world/default-v1/{z}/{x}/{y}.jpg",
+          "minZoom": 9,
+          "maxZoom": 15
+        },
+        {
+          "key": "caves",
+          "label": "Caves",
+          "url": "https://tiles.mapgenie.io/games/subnautica/world/caves-v1/{z}/{x}/{y}.jpg",
+          "minZoom": 9,
+          "maxZoom": 15
+        }
+      ],
+      "maxBounds": [
+        [
+          0.0,
+          -1.40625
+        ],
+        [
+          1.4061088354351563,
+          0.0
+        ]
+      ],
+      "tileBoundsPerZoom": {
+        "9": {
+          "xmin": 254,
+          "xmax": 255,
+          "ymin": 254,
+          "ymax": 255
+        },
+        "10": {
+          "xmin": 508,
+          "xmax": 511,
+          "ymin": 508,
+          "ymax": 511
+        },
+        "11": {
+          "xmin": 1016,
+          "xmax": 1023,
+          "ymin": 1016,
+          "ymax": 1023
+        },
+        "12": {
+          "xmin": 2032,
+          "xmax": 2047,
+          "ymin": 2032,
+          "ymax": 2047
+        },
+        "13": {
+          "xmin": 4064,
+          "xmax": 4095,
+          "ymin": 4064,
+          "ymax": 4095
+        },
+        "14": {
+          "xmin": 8128,
+          "xmax": 8191,
+          "ymin": 8128,
+          "ymax": 8191
+        },
+        "15": {
+          "xmin": 16256,
+          "xmax": 16383,
+          "ymin": 16256,
+          "ymax": 16383
+        }
+      }
+    },
+    "below-zero": {
+      "label": "Below Zero",
+      "startLat": 0.68387812675922,
+      "startLng": -0.95179757281239,
+      "initialZoom": 12,
+      "tileSets": [
+        {
+          "key": "main",
+          "label": "Default",
+          "url": "https://tiles.mapgenie.io/games/subnautica-below-zero/world/default-v2/{z}/{x}/{y}.jpg",
+          "minZoom": 9,
+          "maxZoom": 15
+        }
+      ],
+      "maxBounds": [
+        [
+          0.0,
+          -1.40625
+        ],
+        [
+          1.4061088354351563,
+          0.0
+        ]
+      ],
+      "tileBoundsPerZoom": {
+        "9": {
+          "xmin": 254,
+          "xmax": 255,
+          "ymin": 254,
+          "ymax": 255
+        },
+        "10": {
+          "xmin": 508,
+          "xmax": 511,
+          "ymin": 508,
+          "ymax": 511
+        },
+        "11": {
+          "xmin": 1016,
+          "xmax": 1023,
+          "ymin": 1016,
+          "ymax": 1023
+        },
+        "12": {
+          "xmin": 2032,
+          "xmax": 2047,
+          "ymin": 2032,
+          "ymax": 2047
+        },
+        "13": {
+          "xmin": 4064,
+          "xmax": 4095,
+          "ymin": 4064,
+          "ymax": 4095
+        },
+        "14": {
+          "xmin": 8128,
+          "xmax": 8191,
+          "ymin": 8128,
+          "ymax": 8191
+        },
+        "15": {
+          "xmin": 16256,
+          "xmax": 16383,
+          "ymin": 16256,
+          "ymax": 16383
+        }
+      }
+    }
+  }
+}

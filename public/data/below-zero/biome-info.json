@@ -1,0 +1,391 @@
+{
+  "arctic spires": {
+    "title": "Arctic Spires",
+    "depthRange": "Above sea level",
+    "harvestingNodes": [
+      "Blue Trivalve Egg",
+      "Copper Ore",
+      "Diamond",
+      "Fevered Pepper",
+      "Ion Cube",
+      "Lithium",
+      "Quartz",
+      "Silver Ore",
+      "Snowball",
+      "Snow Stalker Fur",
+      "Titanium"
+    ],
+    "pointsOfInterest": [
+      "Architect Cabling",
+      "Arctic Spires Cache",
+      "Greenhouse",
+      "Principal Architect Teleporter"
+    ],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Arctic_Spires",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/60/Arctic_Spires_Biome.png",
+    "blurb": "A frozen surface biome of towering ice spires and blizzards, holding Architect structures and a path deeper into the story."
+  },
+  "crystal caves": {
+    "title": "Crystal Caves",
+    "depthRange": "320–720 m",
+    "harvestingNodes": [
+      "Crashfish Egg",
+      "Copper Ore",
+      "Crystalline Sulfur",
+      "Diamond",
+      "Kyanite",
+      "Lead",
+      "Lithium",
+      "Magnetite",
+      "Nickel Ore",
+      "Quartz",
+      "Ribbon Plant",
+      "Rock Puncher Egg",
+      "Ruby",
+      "Titanium",
+      "Uraninite Crystal"
+    ],
+    "pointsOfInterest": [
+      "Crystal Caves Cache"
+    ],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Crystal_Caves",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/5b/Crystal_Caves_Biome.png",
+    "blurb": "A deep cave biome lined with glittering crystals and ice, home to Shadow Leviathans and rich crystal resources."
+  },
+  "deep crystal caves": {
+    "title": "Deep Crystal Caves",
+    "depthRange": null,
+    "harvestingNodes": [],
+    "pointsOfInterest": [],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Crystal_Caves",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/5b/Crystal_Caves_Biome.png",
+    "blurb": "The lower reaches of the Crystal Caves, an even darker crystalline cavern patrolled by Shadow Leviathans."
+  },
+  "deep lilypads caves": {
+    "title": "Deep Lilypads Caves",
+    "depthRange": "320–630 m",
+    "harvestingNodes": [
+      "Flowering Spore",
+      "Gold",
+      "Young Cotton Anemone",
+      "Magnetite",
+      "Nickel Ore",
+      "Ruby",
+      "Silver Ore",
+      "Squidshark Egg",
+      "Titanium",
+      "Uraninite Crystal",
+      "Yellow Trivalve Egg"
+    ],
+    "pointsOfInterest": [
+      "Deep Lilypads Cave Cache"
+    ],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Deep_Lilypads_Cave",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e0/Deep_Lilypads_Cave_Biome.png",
+    "blurb": "The deep cave system beneath the Lilypad Islands, glowing with bioluminescent flora and pooled brine."
+  },
+  "deep twisty bridges": {
+    "title": "Deep Twisty Bridges",
+    "depthRange": "250–380 m",
+    "harvestingNodes": [
+      "Diamond",
+      "Gel Sack",
+      "Gold",
+      "Ion Cube",
+      "Lead",
+      "Lithium",
+      "Magnetite",
+      "Titanium"
+    ],
+    "pointsOfInterest": [
+      "Obelisk"
+    ],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Deep_Twisty_Bridges",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/55/Deep_Twisty_Bridges_Biome.png",
+    "blurb": "The deeper extension of the Twisty Bridges, a maze of natural rock arches descending into darker water."
+  },
+  "delta island": {
+    "title": "Delta Island",
+    "depthRange": "Above sea level",
+    "harvestingNodes": [
+      "Copper Ore",
+      "Crystalline Sulfur",
+      "Diamond",
+      "Ion Cube",
+      "Snowball",
+      "Titanium"
+    ],
+    "pointsOfInterest": [
+      "Communications Tower",
+      "Delta Station",
+      "Material Analysis Station"
+    ],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Delta_Island",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/be/Delta_Island_Biome.jpg",
+    "blurb": "A rocky surface island with an Alterra station and a habitat-building spot, ringed by kelp and twisty bridges."
+  },
+  "east arctic": {
+    "title": "East Arctic",
+    "depthRange": null,
+    "harvestingNodes": [],
+    "pointsOfInterest": [],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Arctic",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/81/Arctic_Biome.jpg",
+    "blurb": "The open Arctic ocean east of the map, a transitional surface-water expanse connecting the region's biomes."
+  },
+  "fabricator caverns": {
+    "title": "Fabricator Caverns",
+    "depthRange": "630–950 m",
+    "harvestingNodes": [
+      "Copper Ore",
+      "Gold",
+      "Kyanite",
+      "Nickel Ore",
+      "Quartz",
+      "Ribbon Plant",
+      "Silver Ore",
+      "Titanium"
+    ],
+    "pointsOfInterest": [
+      "Fabricator Base"
+    ],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Fabricator_Caverns",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/7b/Fabricator_Caverns_Biome.jpg",
+    "blurb": "A deep cavern biome housing the Architect's fabricator facility, the deepest reachable point and a key story location."
+  },
+  "glacial basin": {
+    "title": "Glacial Basin",
+    "depthRange": "Above sea level",
+    "harvestingNodes": [],
+    "pointsOfInterest": [],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Glacial_Basin",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/62/Glacial_Basin_Biome.png",
+    "blurb": "A snowy, above-water glacial valley explored on foot and by Snowfox, home to the prowling Ice Worm."
+  },
+  "glacial basin underwater": {
+    "title": "Glacial Basin Underwater",
+    "depthRange": null,
+    "harvestingNodes": [],
+    "pointsOfInterest": [],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Glacial_Basin",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/62/Glacial_Basin_Biome.png",
+    "blurb": "The submerged margins of the Glacial Basin, where the glacier meets the sea."
+  },
+  "glacial bay": {
+    "title": "Glacial Bay",
+    "depthRange": "Above sea level – 70 m",
+    "harvestingNodes": [
+      "Copper Ore",
+      "Fevered Pepper",
+      "Ion Cube",
+      "Quartz",
+      "Silver Ore",
+      "Snowball",
+      "Titanium"
+    ],
+    "pointsOfInterest": [
+      "Energy Generator"
+    ],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Glacial_Bay",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/51/Glacial_Bay_Biome.jpg",
+    "blurb": "A coastal glacial biome where icebergs meet shallow water, bordering the Glacial Basin and Delta Island."
+  },
+  "glacial connection": {
+    "title": "Glacial Connection",
+    "depthRange": "0–230 m",
+    "harvestingNodes": [
+      "Copper Ore",
+      "Creepvine Sample",
+      "Ion Cube",
+      "Jellyfish Egg",
+      "Magnetite",
+      "Ribbon Plant",
+      "Silver Ore"
+    ],
+    "pointsOfInterest": [],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Glacial_Connection",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/7a/Glacial_Connection_Biome.png",
+    "blurb": "A shallow biome linking the glacial surface regions to the open ocean, scattered with kelp and ice."
+  },
+  "kelp forest": {
+    "title": "Kelp Forest",
+    "depthRange": "20–150 m",
+    "harvestingNodes": [
+      "Creepvine Sample",
+      "Creepvine Seed Cluster",
+      "Copper Ore",
+      "Lead",
+      "Pengwing Egg",
+      "Pinnacarid Egg",
+      "Quartz",
+      "Silver Ore",
+      "Titanium"
+    ],
+    "pointsOfInterest": [],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Arctic_Kelp_Forest",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d1/Arctic_Kelp_Forest_Biome.png",
+    "blurb": "An arctic kelp forest of towering creepvine sheltering fauna and harvestable resources."
+  },
+  "koppa mining site": {
+    "title": "Koppa Mining Site",
+    "depthRange": "90–300 m",
+    "harvestingNodes": [
+      "Copper Ore",
+      "Diamond",
+      "Gold",
+      "Rock Puncher Egg",
+      "Ruby",
+      "Silver Ore",
+      "Titanium"
+    ],
+    "pointsOfInterest": [
+      "Alien Statue"
+    ],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Koppa_Mining_Site",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/cc/Koppa_Mining_Site_Biome.jpg",
+    "blurb": "An abandoned Alterra mining operation built into a deep biome, littered with mining equipment and story logs."
+  },
+  "lilypad islands": {
+    "title": "Lilypad Islands",
+    "depthRange": "0–340 m",
+    "harvestingNodes": [
+      "Copper Ore",
+      "Gel Sack",
+      "Glow Whale Egg",
+      "Gold",
+      "Metal Salvage",
+      "Quartz",
+      "Silver Ore",
+      "Table Coral Sample",
+      "Titanium"
+    ],
+    "pointsOfInterest": [
+      "Mercury II",
+      "Omega Lab"
+    ],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Lilypad_Islands",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/4a/Lilypad_Islands_Biome.png",
+    "blurb": "A vibrant biome of giant floating lilypad plants and bioluminescent flora suspended in the water column."
+  },
+  "outpost zero": {
+    "title": "Outpost Zero",
+    "depthRange": "Above sea level",
+    "harvestingNodes": [],
+    "pointsOfInterest": [],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Outpost_Zero",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f9/OutpostZeroInfobox.jpg",
+    "blurb": "An above-water arctic outpost area dotted with structures and story sites on the ice."
+  },
+  "purple vents": {
+    "title": "Purple Vents",
+    "depthRange": "0–160 m",
+    "harvestingNodes": [
+      "Crashfish Egg",
+      "Crystalline Sulfur",
+      "Lithium",
+      "Quartz",
+      "Salt Deposit"
+    ],
+    "pointsOfInterest": [
+      "Mercury II",
+      "Water Analysis Station"
+    ],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Purple_Vents",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/7a/Purple_Vents_Biome.png",
+    "blurb": "A shallow biome of glowing purple hydrothermal vents and brain coral, an early-game resource hub."
+  },
+  "sparse arctic": {
+    "title": "Sparse Arctic",
+    "depthRange": "0–140 m",
+    "harvestingNodes": [
+      "Arctic Ray Egg",
+      "Brinewing Egg",
+      "Copper Ore",
+      "Quartz",
+      "Salt Deposit",
+      "Snowball",
+      "Titanium"
+    ],
+    "pointsOfInterest": [],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Sparse_Arctic",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/9f/Sparse_Arctic_Biome.png",
+    "blurb": "A relatively barren stretch of arctic seafloor with scattered outcrops and sparse vegetation."
+  },
+  "thermal spires": {
+    "title": "Thermal Spires",
+    "depthRange": "0–280 m",
+    "harvestingNodes": [
+      "Copper Ore",
+      "Diamond",
+      "Gold",
+      "Lead",
+      "Lithium",
+      "Metal Salvage",
+      "Silver Ore",
+      "Titanium"
+    ],
+    "pointsOfInterest": [],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Thermal_Spires",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/56/Thermal_Spires_Biome.jpg",
+    "blurb": "A biome of tall thermal vent spires venting heat into the water, rich in resources near the kelp forests."
+  },
+  "tree spires": {
+    "title": "Tree Spires",
+    "depthRange": "70–460 m",
+    "harvestingNodes": [
+      "Gold",
+      "Ion Cube",
+      "Lithium",
+      "Quartz",
+      "Ruby",
+      "Silver Ore",
+      "Spiral Plant Clipping",
+      "Titanium",
+      "Uraninite Crystal"
+    ],
+    "pointsOfInterest": [
+      "Ground Sampler"
+    ],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Tree_Spires",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/5f/Tree_Spires_Biome.png",
+    "blurb": "A biome of enormous tree-like spires reaching up through the water, draped in hanging vegetation."
+  },
+  "twisty bridges": {
+    "title": "Twisty Bridges",
+    "depthRange": "50–240 m",
+    "harvestingNodes": [
+      "Crashfish Egg",
+      "Copper Ore",
+      "Crystalline Sulfur",
+      "Quartz",
+      "Ribbon Plant",
+      "Salt Deposit",
+      "Table Coral Sample",
+      "Titanium"
+    ],
+    "pointsOfInterest": [
+      "Sanctuary Zero"
+    ],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Twisty_Bridges",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b7/Twisty_Bridges_Biome.jpg",
+    "blurb": "A signature early biome of winding natural rock arches and bridges, brightly colored and home to gentle fauna."
+  },
+  "west arctic": {
+    "title": "West Arctic",
+    "depthRange": null,
+    "harvestingNodes": [],
+    "pointsOfInterest": [],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/Arctic",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/81/Arctic_Biome.jpg",
+    "blurb": "The open Arctic ocean west of the map, a transitional surface-water expanse connecting the region's biomes."
+  },
+  "world edge": {
+    "title": "World Edge",
+    "depthRange": "0–8192 m",
+    "harvestingNodes": [],
+    "pointsOfInterest": [],
+    "wikiUrl": "https://subnautica-belowzero.fandom.com/wiki/World_Edge",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/0/06/World_Edge_Biome.png",
+    "blurb": "The open void at the edge of the explorable map, where lurking leviathans discourage venturing beyond the world's boundary."
+  }
+}

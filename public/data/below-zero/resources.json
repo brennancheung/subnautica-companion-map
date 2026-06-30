@@ -1,0 +1,2206 @@
+{
+  "biological": [
+    {
+      "id": 19,
+      "name": "Creepvine Sample",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        525,
+        509
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Creepvine Seed Cluster",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        502
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Fevered Pepper",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        516,
+        513,
+        515,
+        515,
+        515,
+        515,
+        508,
+        509
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Flowering Spore",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        522
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Frost Vase Plant",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        513,
+        515,
+        515,
+        515,
+        515,
+        505
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Gel Sack",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        511,
+        519,
+        512,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Preston's Plant Leaf",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        513
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Ribbon Plant",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        526,
+        515,
+        515,
+        525,
+        512,
+        512,
+        512,
+        512,
+        503,
+        503
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Root Globule",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        502
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Snow Stalker Fur",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        516,
+        513,
+        515,
+        515,
+        515,
+        515
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Spiral Plant Clipping",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        511,
+        510,
+        510
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Table Coral Sample",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        512,
+        503,
+        519
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Young Cotton Anemone",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        522
+      ]
+    }
+  ],
+  "mineral": [
+    {
+      "id": 1,
+      "name": "Copper Ore",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        516,
+        521,
+        521,
+        522,
+        507,
+        513,
+        526,
+        515,
+        508,
+        525,
+        512,
+        512,
+        512,
+        518,
+        503,
+        504,
+        506,
+        503,
+        509
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Crystalline Sulfur",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        521,
+        521,
+        511,
+        507,
+        511,
+        519
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Diamond",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        516,
+        521,
+        521,
+        521,
+        522,
+        519,
+        507,
+        513,
+        518,
+        506,
+        509
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Gold",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        521,
+        521,
+        522,
+        519,
+        507,
+        513,
+        526,
+        512,
+        512,
+        512,
+        503,
+        506,
+        506,
+        510,
+        519,
+        509
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Ion Cube",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        516,
+        516,
+        511,
+        519,
+        507,
+        513,
+        508,
+        525,
+        505,
+        519,
+        510
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Kyanite",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        521,
+        526
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Lead",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        513,
+        525,
+        512,
+        512,
+        503,
+        506,
+        506,
+        503
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Lithium",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        516,
+        521,
+        521,
+        511,
+        519,
+        513,
+        511,
+        506,
+        510,
+        510
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Magnetite",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        521,
+        522,
+        513,
+        515,
+        515,
+        515,
+        515,
+        515,
+        515,
+        515,
+        525,
+        509
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Metal Salvage",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        512,
+        512,
+        511,
+        506
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Nickel Ore",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        521,
+        522,
+        526,
+        512
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Quartz",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        516,
+        521,
+        521,
+        526,
+        515,
+        515,
+        515,
+        515,
+        508,
+        512,
+        512,
+        511,
+        503,
+        504,
+        510,
+        503
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Ruby",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        522,
+        513,
+        518,
+        512,
+        510,
+        510,
+        510
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Salt Deposit",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        511,
+        511,
+        504,
+        503
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Silver Ore",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        516,
+        521,
+        521,
+        521,
+        526,
+        515,
+        515,
+        515,
+        515,
+        515,
+        515,
+        508,
+        525,
+        518,
+        512,
+        512,
+        506,
+        506,
+        510,
+        503,
+        519,
+        509
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Snowball",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        516,
+        513,
+        507,
+        515,
+        508,
+        505,
+        503,
+        504,
+        509
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Titanium",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        516,
+        521,
+        521,
+        521,
+        522,
+        519,
+        507,
+        513,
+        526,
+        515,
+        515,
+        515,
+        508,
+        525,
+        518,
+        512,
+        512,
+        512,
+        512,
+        503,
+        504,
+        506,
+        506,
+        510,
+        503,
+        519,
+        509
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Uraninite Crystal",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        522,
+        511,
+        510,
+        510
+      ]
+    }
+  ],
+  "fauna": [
+    {
+      "id": 51,
+      "name": "Arctic Peeper",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        513,
+        515,
+        508,
+        503,
+        504,
+        506,
+        503,
+        509
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Arctic Ray",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        508,
+        513,
+        503,
+        509
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Argentite Outcrop",
+      "type": "Harvesting Nodes",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        521,
+        521,
+        521,
+        522,
+        526,
+        512,
+        512,
+        518,
+        506,
+        506,
+        510,
+        503,
+        519
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Arrow Ray",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        512,
+        510
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Bladderfish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        511,
+        513,
+        515,
+        508,
+        512,
+        511,
+        511,
+        503,
+        506,
+        503,
+        509
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Boomerang",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        513,
+        502,
+        511,
+        515,
+        526,
+        512,
+        512,
+        503,
+        506,
+        503,
+        509
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Brinewing",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        504
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Brute Shark",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        512,
+        510,
+        503
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Calaverite Outcrop",
+      "type": "Harvesting Nodes",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        521,
+        521,
+        522,
+        507,
+        526,
+        512,
+        512,
+        512,
+        506,
+        510,
+        503,
+        519
+      ]
+    },
+    {
+      "id": 72,
+      "name": "Chelicerate",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        513,
+        511,
+        510
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Crashfish",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        521,
+        511,
+        519
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Cryptosuchus",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        511,
+        506
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Discus Fish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        522,
+        510
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Eye Jelly",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        508,
+        525,
+        509
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Feather Fish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        512,
+        511,
+        506,
+        510
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Feather Fish (Red)",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        518,
+        521,
+        511,
+        526,
+        511,
+        510
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Galena Outcrop",
+      "type": "Harvesting Nodes",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        521,
+        521,
+        525,
+        512,
+        512,
+        503,
+        506,
+        506,
+        503
+      ]
+    },
+    {
+      "id": 73,
+      "name": "Glow Whale",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        513,
+        512
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Hivemind",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        512,
+        511
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Hoopfish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        512,
+        512,
+        503,
+        510,
+        503
+      ]
+    },
+    {
+      "id": 74,
+      "name": "Ice Worm",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        516
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Juvenile Ventgarden",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        510
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Lily Paddler",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        522,
+        512,
+        512,
+        510
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Limestone Outcrop",
+      "type": "Harvesting Nodes",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        516,
+        521,
+        521,
+        522,
+        507,
+        513,
+        515,
+        515,
+        508,
+        525,
+        512,
+        512,
+        512,
+        503,
+        504,
+        506,
+        506,
+        503,
+        509
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Noot Fish",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        512
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Pengling",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        513,
+        515,
+        503,
+        504,
+        509
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Pengwing",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        513,
+        507,
+        515,
+        503,
+        504,
+        509
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Pinnacarid",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        513,
+        509
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Rock",
+      "type": "Harvesting Nodes",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        518,
+        506
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Rock Puncher",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        518,
+        506
+      ]
+    },
+    {
+      "id": 71,
+      "name": "Rockgrub",
+      "type": "Scavengers & Parasites",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        513,
+        518,
+        509
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Sea Monkey",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Sea Monkey Baby",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": []
+    },
+    {
+      "id": 76,
+      "name": "Shadow Leviathan",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        526
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Skyray",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        508,
+        515,
+        507
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Snow Stalker",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        516,
+        515
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Snow Stalker Baby",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        515
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Spikey Trap",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        522,
+        519,
+        512
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Spinefish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        522,
+        519,
+        526,
+        511
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Spinner Fish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        522,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Squidshark",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        522,
+        519,
+        512
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Symbiote",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        504
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Titan Holefish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        513,
+        504,
+        509
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Triops",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        518,
+        521,
+        522,
+        519,
+        526,
+        510
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Trivalve",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": []
+    },
+    {
+      "id": 77,
+      "name": "Ventgarden",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        510
+      ]
+    },
+    {
+      "id": 78,
+      "name": "Void Chelicerate",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        517
+      ]
+    }
+  ],
+  "byId": {
+    "1": {
+      "id": 1,
+      "name": "Copper Ore",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        516,
+        521,
+        521,
+        522,
+        507,
+        513,
+        526,
+        515,
+        508,
+        525,
+        512,
+        512,
+        512,
+        518,
+        503,
+        504,
+        506,
+        503,
+        509
+      ]
+    },
+    "2": {
+      "id": 2,
+      "name": "Crystalline Sulfur",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        521,
+        521,
+        511,
+        507,
+        511,
+        519
+      ]
+    },
+    "3": {
+      "id": 3,
+      "name": "Diamond",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        516,
+        521,
+        521,
+        521,
+        522,
+        519,
+        507,
+        513,
+        518,
+        506,
+        509
+      ]
+    },
+    "4": {
+      "id": 4,
+      "name": "Gold",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        521,
+        521,
+        522,
+        519,
+        507,
+        513,
+        526,
+        512,
+        512,
+        512,
+        503,
+        506,
+        506,
+        510,
+        519,
+        509
+      ]
+    },
+    "5": {
+      "id": 5,
+      "name": "Ion Cube",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        516,
+        516,
+        511,
+        519,
+        507,
+        513,
+        508,
+        525,
+        505,
+        519,
+        510
+      ]
+    },
+    "6": {
+      "id": 6,
+      "name": "Kyanite",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        521,
+        526
+      ]
+    },
+    "7": {
+      "id": 7,
+      "name": "Lead",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        513,
+        525,
+        512,
+        512,
+        503,
+        506,
+        506,
+        503
+      ]
+    },
+    "8": {
+      "id": 8,
+      "name": "Lithium",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        516,
+        521,
+        521,
+        511,
+        519,
+        513,
+        511,
+        506,
+        510,
+        510
+      ]
+    },
+    "9": {
+      "id": 9,
+      "name": "Magnetite",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        521,
+        522,
+        513,
+        515,
+        515,
+        515,
+        515,
+        515,
+        515,
+        515,
+        525,
+        509
+      ]
+    },
+    "10": {
+      "id": 10,
+      "name": "Metal Salvage",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        512,
+        512,
+        511,
+        506
+      ]
+    },
+    "11": {
+      "id": 11,
+      "name": "Nickel Ore",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        521,
+        522,
+        526,
+        512
+      ]
+    },
+    "12": {
+      "id": 12,
+      "name": "Quartz",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        516,
+        521,
+        521,
+        526,
+        515,
+        515,
+        515,
+        515,
+        508,
+        512,
+        512,
+        511,
+        503,
+        504,
+        510,
+        503
+      ]
+    },
+    "13": {
+      "id": 13,
+      "name": "Ruby",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        522,
+        513,
+        518,
+        512,
+        510,
+        510,
+        510
+      ]
+    },
+    "14": {
+      "id": 14,
+      "name": "Salt Deposit",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        511,
+        511,
+        504,
+        503
+      ]
+    },
+    "15": {
+      "id": 15,
+      "name": "Silver Ore",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        516,
+        521,
+        521,
+        521,
+        526,
+        515,
+        515,
+        515,
+        515,
+        515,
+        515,
+        508,
+        525,
+        518,
+        512,
+        512,
+        506,
+        506,
+        510,
+        503,
+        519,
+        509
+      ]
+    },
+    "16": {
+      "id": 16,
+      "name": "Snowball",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        516,
+        513,
+        507,
+        515,
+        508,
+        505,
+        503,
+        504,
+        509
+      ]
+    },
+    "17": {
+      "id": 17,
+      "name": "Titanium",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        516,
+        521,
+        521,
+        521,
+        522,
+        519,
+        507,
+        513,
+        526,
+        515,
+        515,
+        515,
+        508,
+        525,
+        518,
+        512,
+        512,
+        512,
+        512,
+        503,
+        504,
+        506,
+        506,
+        510,
+        503,
+        519,
+        509
+      ]
+    },
+    "18": {
+      "id": 18,
+      "name": "Uraninite Crystal",
+      "type": "Mineral",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        522,
+        511,
+        510,
+        510
+      ]
+    },
+    "19": {
+      "id": 19,
+      "name": "Creepvine Sample",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        525,
+        509
+      ]
+    },
+    "20": {
+      "id": 20,
+      "name": "Creepvine Seed Cluster",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        502
+      ]
+    },
+    "21": {
+      "id": 21,
+      "name": "Fevered Pepper",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        516,
+        513,
+        515,
+        515,
+        515,
+        515,
+        508,
+        509
+      ]
+    },
+    "22": {
+      "id": 22,
+      "name": "Flowering Spore",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        522
+      ]
+    },
+    "23": {
+      "id": 23,
+      "name": "Frost Vase Plant",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        513,
+        515,
+        515,
+        515,
+        515,
+        505
+      ]
+    },
+    "24": {
+      "id": 24,
+      "name": "Gel Sack",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        511,
+        519,
+        512,
+        512,
+        512
+      ]
+    },
+    "25": {
+      "id": 25,
+      "name": "Ribbon Plant",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        526,
+        515,
+        515,
+        525,
+        512,
+        512,
+        512,
+        512,
+        503,
+        503
+      ]
+    },
+    "26": {
+      "id": 26,
+      "name": "Root Globule",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        502
+      ]
+    },
+    "27": {
+      "id": 27,
+      "name": "Preston's Plant Leaf",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        513
+      ]
+    },
+    "28": {
+      "id": 28,
+      "name": "Snow Stalker Fur",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        516,
+        513,
+        515,
+        515,
+        515,
+        515
+      ]
+    },
+    "29": {
+      "id": 29,
+      "name": "Spiral Plant Clipping",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        511,
+        510,
+        510
+      ]
+    },
+    "30": {
+      "id": 30,
+      "name": "Table Coral Sample",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        512,
+        503,
+        519
+      ]
+    },
+    "31": {
+      "id": 31,
+      "name": "Young Cotton Anemone",
+      "type": "Biological",
+      "obtainedFrom": [],
+      "regionIds": [
+        522
+      ]
+    },
+    "32": {
+      "id": 32,
+      "name": "Argentite Outcrop",
+      "type": "Harvesting Nodes",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        521,
+        521,
+        521,
+        522,
+        526,
+        512,
+        512,
+        518,
+        506,
+        506,
+        510,
+        503,
+        519
+      ]
+    },
+    "33": {
+      "id": 33,
+      "name": "Calaverite Outcrop",
+      "type": "Harvesting Nodes",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        521,
+        521,
+        522,
+        507,
+        526,
+        512,
+        512,
+        512,
+        506,
+        510,
+        503,
+        519
+      ]
+    },
+    "34": {
+      "id": 34,
+      "name": "Galena Outcrop",
+      "type": "Harvesting Nodes",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        521,
+        521,
+        525,
+        512,
+        512,
+        503,
+        506,
+        506,
+        503
+      ]
+    },
+    "35": {
+      "id": 35,
+      "name": "Limestone Outcrop",
+      "type": "Harvesting Nodes",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        516,
+        521,
+        521,
+        522,
+        507,
+        513,
+        515,
+        515,
+        508,
+        525,
+        512,
+        512,
+        512,
+        503,
+        504,
+        506,
+        506,
+        503,
+        509
+      ]
+    },
+    "36": {
+      "id": 36,
+      "name": "Rock",
+      "type": "Harvesting Nodes",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        521,
+        518,
+        506
+      ]
+    },
+    "37": {
+      "id": 37,
+      "name": "Brinewing",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        504
+      ]
+    },
+    "38": {
+      "id": 38,
+      "name": "Brute Shark",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        512,
+        510,
+        503
+      ]
+    },
+    "39": {
+      "id": 39,
+      "name": "Crashfish",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        521,
+        511,
+        519
+      ]
+    },
+    "40": {
+      "id": 40,
+      "name": "Cryptosuchus",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        511,
+        506
+      ]
+    },
+    "41": {
+      "id": 41,
+      "name": "Noot Fish",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        512
+      ]
+    },
+    "42": {
+      "id": 42,
+      "name": "Pengling",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        513,
+        515,
+        503,
+        504,
+        509
+      ]
+    },
+    "43": {
+      "id": 43,
+      "name": "Pengwing",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        513,
+        507,
+        515,
+        503,
+        504,
+        509
+      ]
+    },
+    "44": {
+      "id": 44,
+      "name": "Pinnacarid",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        513,
+        509
+      ]
+    },
+    "45": {
+      "id": 45,
+      "name": "Rock Puncher",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        518,
+        506
+      ]
+    },
+    "46": {
+      "id": 46,
+      "name": "Snow Stalker",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        516,
+        515
+      ]
+    },
+    "47": {
+      "id": 47,
+      "name": "Snow Stalker Baby",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        515
+      ]
+    },
+    "48": {
+      "id": 48,
+      "name": "Spikey Trap",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        522,
+        519,
+        512
+      ]
+    },
+    "49": {
+      "id": 49,
+      "name": "Squidshark",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        522,
+        519,
+        512
+      ]
+    },
+    "50": {
+      "id": 50,
+      "name": "Symbiote",
+      "type": "Carnivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        504
+      ]
+    },
+    "51": {
+      "id": 51,
+      "name": "Arctic Peeper",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        513,
+        515,
+        508,
+        503,
+        504,
+        506,
+        503,
+        509
+      ]
+    },
+    "52": {
+      "id": 52,
+      "name": "Arctic Ray",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        508,
+        513,
+        503,
+        509
+      ]
+    },
+    "53": {
+      "id": 53,
+      "name": "Arrow Ray",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        512,
+        510
+      ]
+    },
+    "54": {
+      "id": 54,
+      "name": "Bladderfish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        511,
+        513,
+        515,
+        508,
+        512,
+        511,
+        511,
+        503,
+        506,
+        503,
+        509
+      ]
+    },
+    "55": {
+      "id": 55,
+      "name": "Boomerang",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        513,
+        502,
+        511,
+        515,
+        526,
+        512,
+        512,
+        503,
+        506,
+        503,
+        509
+      ]
+    },
+    "56": {
+      "id": 56,
+      "name": "Discus Fish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        522,
+        510
+      ]
+    },
+    "57": {
+      "id": 57,
+      "name": "Eye Jelly",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        508,
+        525,
+        509
+      ]
+    },
+    "58": {
+      "id": 58,
+      "name": "Feather Fish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        512,
+        511,
+        506,
+        510
+      ]
+    },
+    "59": {
+      "id": 59,
+      "name": "Feather Fish (Red)",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        518,
+        521,
+        511,
+        526,
+        511,
+        510
+      ]
+    },
+    "60": {
+      "id": 60,
+      "name": "Hivemind",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        512,
+        511
+      ]
+    },
+    "61": {
+      "id": 61,
+      "name": "Hoopfish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        512,
+        512,
+        503,
+        510,
+        503
+      ]
+    },
+    "62": {
+      "id": 62,
+      "name": "Lily Paddler",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        522,
+        512,
+        512,
+        510
+      ]
+    },
+    "63": {
+      "id": 63,
+      "name": "Sea Monkey",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        502,
+        512,
+        512
+      ]
+    },
+    "64": {
+      "id": 64,
+      "name": "Sea Monkey Baby",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": []
+    },
+    "65": {
+      "id": 65,
+      "name": "Skyray",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        508,
+        515,
+        507
+      ]
+    },
+    "66": {
+      "id": 66,
+      "name": "Spinefish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        522,
+        519,
+        526,
+        511
+      ]
+    },
+    "67": {
+      "id": 67,
+      "name": "Spinner Fish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        502,
+        522,
+        512,
+        512
+      ]
+    },
+    "68": {
+      "id": 68,
+      "name": "Titan Holefish",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        513,
+        504,
+        509
+      ]
+    },
+    "69": {
+      "id": 69,
+      "name": "Triops",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": [
+        518,
+        521,
+        522,
+        519,
+        526,
+        510
+      ]
+    },
+    "70": {
+      "id": 70,
+      "name": "Trivalve",
+      "type": "Herbivores",
+      "obtainedFrom": [],
+      "regionIds": []
+    },
+    "71": {
+      "id": 71,
+      "name": "Rockgrub",
+      "type": "Scavengers & Parasites",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        513,
+        518,
+        509
+      ]
+    },
+    "72": {
+      "id": 72,
+      "name": "Chelicerate",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        513,
+        511,
+        510
+      ]
+    },
+    "73": {
+      "id": 73,
+      "name": "Glow Whale",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        513,
+        512
+      ]
+    },
+    "74": {
+      "id": 74,
+      "name": "Ice Worm",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        516
+      ]
+    },
+    "75": {
+      "id": 75,
+      "name": "Juvenile Ventgarden",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        510
+      ]
+    },
+    "76": {
+      "id": 76,
+      "name": "Shadow Leviathan",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        521,
+        526
+      ]
+    },
+    "77": {
+      "id": 77,
+      "name": "Ventgarden",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        510
+      ]
+    },
+    "78": {
+      "id": 78,
+      "name": "Void Chelicerate",
+      "type": "Leviathans",
+      "obtainedFrom": [],
+      "regionIds": [
+        517
+      ]
+    }
+  }
+}

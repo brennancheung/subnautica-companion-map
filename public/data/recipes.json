@@ -1,0 +1,4202 @@
+{
+  "AdvancedWiringKit": {
+    "displayName": "Advanced Wiring Kit",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Gold",
+        "displayName": "Gold",
+        "amount": 2
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Aerogel": {
+    "displayName": "Aerogel",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "JellyPlant",
+        "displayName": "Gel Sack",
+        "amount": 1
+      },
+      {
+        "item": "AluminumOxide",
+        "displayName": "Ruby",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "AramidFibers": {
+    "displayName": "Synthetic Fibers",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Benzene",
+        "displayName": "Benzene",
+        "amount": 1
+      },
+      {
+        "item": "FiberMesh",
+        "displayName": "Fiber Mesh",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Battery": {
+    "displayName": "Battery",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "AcidMushroom",
+        "displayName": "Acid Mushroom",
+        "amount": 2
+      },
+      {
+        "item": "Copper",
+        "displayName": "Copper Ore",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Benzene": {
+    "displayName": "Benzene",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "BloodOil",
+        "displayName": "Blood Oil",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "Bleach": {
+    "displayName": "Bleach",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      },
+      {
+        "item": "CoralChunk",
+        "displayName": "Coral Tube Sample",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "ComputerChip": {
+    "displayName": "Computer Chip",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "JeweledDiskPiece",
+        "displayName": "Table Coral Sample",
+        "amount": 2
+      },
+      {
+        "item": "Gold",
+        "displayName": "Gold",
+        "amount": 1
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CopperWire": {
+    "displayName": "Copper Wire",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Copper",
+        "displayName": "Copper Ore",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "EnameledGlass": {
+    "displayName": "Enameled Glass",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "StalkerTooth",
+        "displayName": "Stalker Teeth",
+        "amount": 1
+      },
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "FiberMesh": {
+    "displayName": "Fiber Mesh",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "CreepvinePiece",
+        "displayName": "Creepvine Sample",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "Glass": {
+    "displayName": "Glass",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Quartz",
+        "displayName": "Quartz",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "HydrochloricAcid": {
+    "displayName": "Hydrochloric Acid",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "WhiteMushroom",
+        "displayName": "Deep Shroom",
+        "amount": 3
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Nanowires": {
+    "displayName": "Nanowires",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "MercuryOre",
+        "displayName": "Mercury Ore",
+        "amount": 1
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Gold",
+        "displayName": "Gold",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "PlasteelIngot": {
+    "displayName": "Plasteel Ingot",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "TitaniumIngot",
+        "displayName": "Titanium Ingot",
+        "amount": 1
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "Polyaniline": {
+    "displayName": "Polyaniline",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Gold",
+        "displayName": "Gold",
+        "amount": 1
+      },
+      {
+        "item": "HydrochloricAcid",
+        "displayName": "Hydrochloric Acid",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "PowerCell": {
+    "displayName": "Power Cell",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 2
+      },
+      {
+        "item": "Silicone",
+        "displayName": "Silicone Rubber",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "ReactorRod": {
+    "displayName": "Reactor Rod",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "UraniniteCrystal",
+        "displayName": "Uraninite Crystal",
+        "amount": 3
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Silicone": {
+    "displayName": "Silicone Rubber",
+    "craftAmount": 2,
+    "ingredients": [
+      {
+        "item": "CreepvineSeedCluster",
+        "displayName": "Creepvine Seed Cluster",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Titanium": {
+    "displayName": "Titanium",
+    "craftAmount": 4,
+    "ingredients": [
+      {
+        "item": "ScrapMetal",
+        "displayName": "Metal Salvage",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "TitaniumIngot": {
+    "displayName": "Titanium Ingot",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 10
+      }
+    ],
+    "linkedItems": []
+  },
+  "WiringKit": {
+    "displayName": "Wiring Kit",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Silver",
+        "displayName": "Silver Ore",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "Lubricant": {
+    "displayName": "Lubricant",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "CreepvineSeedCluster",
+        "displayName": "Creepvine Seed Cluster",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "PrecursorIonBattery": {
+    "displayName": "Ion Battery",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PrecursorIonCrystal",
+        "displayName": "Ion Cube",
+        "amount": 1
+      },
+      {
+        "item": "Gold",
+        "displayName": "Gold",
+        "amount": 1
+      },
+      {
+        "item": "Silver",
+        "displayName": "Silver Ore",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "PrecursorIonPowerCell": {
+    "displayName": "Ion Power Cell",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PrecursorIonBattery",
+        "displayName": "Ion Battery",
+        "amount": 2
+      },
+      {
+        "item": "Silicone",
+        "displayName": "Silicone Rubber",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedPeeper": {
+    "displayName": "Cooked Peeper",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Peeper",
+        "displayName": "Peeper",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredPeeper": {
+    "displayName": "Cured Peeper",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Peeper",
+        "displayName": "Peeper",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedHoleFish": {
+    "displayName": "Cooked Holefish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "HoleFish",
+        "displayName": "Holefish",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredHoleFish": {
+    "displayName": "Cured Holefish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "HoleFish",
+        "displayName": "Holefish",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedGarryFish": {
+    "displayName": "Cooked Garryfish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "GarryFish",
+        "displayName": "Garryfish",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredGarryFish": {
+    "displayName": "Cured Garryfish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "GarryFish",
+        "displayName": "Garryfish",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedBladderfish": {
+    "displayName": "Cooked Bladderfish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Bladderfish",
+        "displayName": "Bladderfish",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredBladderfish": {
+    "displayName": "Cured Bladderfish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Bladderfish",
+        "displayName": "Bladderfish",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedBoomerang": {
+    "displayName": "Cooked Boomerang",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Boomerang",
+        "displayName": "Boomerang",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedLavaBoomerang": {
+    "displayName": "Cooked Magmarang",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "LavaBoomerang",
+        "displayName": "Magmarang",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredBoomerang": {
+    "displayName": "Cured Boomerang",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Boomerang",
+        "displayName": "Boomerang",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredLavaBoomerang": {
+    "displayName": "Cured Magmarang",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "LavaBoomerang",
+        "displayName": "Magmarang",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedReginald": {
+    "displayName": "Cooked Reginald",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Reginald",
+        "displayName": "Reginald",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredReginald": {
+    "displayName": "Cured Reginald",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Reginald",
+        "displayName": "Reginald",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedSpadefish": {
+    "displayName": "Cooked Spadefish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Spadefish",
+        "displayName": "Spadefish",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredSpadefish": {
+    "displayName": "Cured Spadefish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Spadefish",
+        "displayName": "Spadefish",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedHoverfish": {
+    "displayName": "Cooked Hoverfish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Hoverfish",
+        "displayName": "Hoverfish",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredHoverfish": {
+    "displayName": "Cured Hoverfish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Hoverfish",
+        "displayName": "Hoverfish",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedEyeye": {
+    "displayName": "Cooked Eyeye",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Eyeye",
+        "displayName": "Eyeye",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedLavaEyeye": {
+    "displayName": "Cooked Red Eyeye",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "LavaEyeye",
+        "displayName": "Red Eyeye",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredEyeye": {
+    "displayName": "Cured Eyeye",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Eyeye",
+        "displayName": "Eyeye",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredLavaEyeye": {
+    "displayName": "Cured Red Eyeye",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "LavaEyeye",
+        "displayName": "Red Eyeye",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedOculus": {
+    "displayName": "Cooked Oculus",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Oculus",
+        "displayName": "Oculus",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredOculus": {
+    "displayName": "Cured Oculus",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Oculus",
+        "displayName": "Oculus",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedHoopfish": {
+    "displayName": "Cooked Hoopfish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Hoopfish",
+        "displayName": "Hoopfish",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredHoopfish": {
+    "displayName": "Cured Hoopfish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Hoopfish",
+        "displayName": "Hoopfish",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CookedSpinefish": {
+    "displayName": "Cooked Spinefish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Spinefish",
+        "displayName": "Spinefish",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CuredSpinefish": {
+    "displayName": "Cured Spinefish",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Spinefish",
+        "displayName": "Spinefish",
+        "amount": 1
+      },
+      {
+        "item": "Salt",
+        "displayName": "Salt Deposit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "FilteredWater": {
+    "displayName": "Filtered Water",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Bladderfish",
+        "displayName": "Bladderfish",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "DisinfectedWater": {
+    "displayName": "Disinfected Water",
+    "craftAmount": 2,
+    "ingredients": [
+      {
+        "item": "Bleach",
+        "displayName": "Bleach",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseCorridor": {
+    "displayName": "Base Corridor",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseCorridorGlass": {
+    "displayName": "Base Corridor Glass",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseCorridorGlassI": {
+    "displayName": "Glass Compartment",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseCorridorGlassL": {
+    "displayName": "L Glass Compartment",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseCorridorI": {
+    "displayName": "I Compartment",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseCorridorL": {
+    "displayName": "L Compartment",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseCorridorT": {
+    "displayName": "T Compartment",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseCorridorX": {
+    "displayName": "X Compartment",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseFoundation": {
+    "displayName": "Foundation",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseHatch": {
+    "displayName": "Hatch",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Quartz",
+        "displayName": "Quartz",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseBulkhead": {
+    "displayName": "Bulkhead",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "Silicone",
+        "displayName": "Silicone Rubber",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseWall": {
+    "displayName": "Base Wall",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseDoor": {
+    "displayName": "Base Door",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseLadder": {
+    "displayName": "Ladder",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseWaterPark": {
+    "displayName": "Alien Containment",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 5
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseReinforcement": {
+    "displayName": "Reinforcement",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseWindow": {
+    "displayName": "Window",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseUpgradeConsole": {
+    "displayName": "Vehicle Upgrade Console",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "BasePlanter": {
+    "displayName": "Wall Planter",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseFiltrationMachine": {
+    "displayName": "Water Filtration Machine",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseConnector": {
+    "displayName": "Vertical Connector",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseRoom": {
+    "displayName": "Multipurpose Room",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 6
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseMoonpool": {
+    "displayName": "Moonpool",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "TitaniumIngot",
+        "displayName": "Titanium Ingot",
+        "amount": 2
+      },
+      {
+        "item": "Lubricant",
+        "displayName": "Lubricant",
+        "amount": 1
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseObservatory": {
+    "displayName": "Observatory",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "EnameledGlass",
+        "displayName": "Enameled Glass",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseMapRoom": {
+    "displayName": "Scanner Room",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Copper",
+        "displayName": "Copper Ore",
+        "amount": 2
+      },
+      {
+        "item": "Gold",
+        "displayName": "Gold",
+        "amount": 1
+      },
+      {
+        "item": "JeweledDiskPiece",
+        "displayName": "Table Coral Sample",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "SolarPanel": {
+    "displayName": "Solar Panel",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Quartz",
+        "displayName": "Quartz",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      },
+      {
+        "item": "Copper",
+        "displayName": "Copper Ore",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "PowerTransmitter": {
+    "displayName": "Power Transmitter",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Gold",
+        "displayName": "Gold",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Accumulator": {
+    "displayName": "Accumulator",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Bioreactor": {
+    "displayName": "Bioreactor",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 4
+      },
+      {
+        "item": "Silver",
+        "displayName": "Silver Ore",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseBioReactor": {
+    "displayName": "Bioreactor",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Lubricant",
+        "displayName": "Lubricant",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "ThermalPlant": {
+    "displayName": "Thermal Plant",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 2
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "NuclearReactor": {
+    "displayName": "Nuclear Reactor",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 2
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 2
+      },
+      {
+        "item": "Silver",
+        "displayName": "Silver Ore",
+        "amount": 1
+      },
+      {
+        "item": "AluminumOxide",
+        "displayName": "Ruby",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "BaseNuclearReactor": {
+    "displayName": "Nuclear Reactor",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "AdvancedWiringKit",
+        "displayName": "Advanced Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "Flare": {
+    "displayName": "Flare",
+    "craftAmount": 5,
+    "ingredients": [
+      {
+        "item": "CrashPowder",
+        "displayName": "Cave Sulfur",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Flashlight": {
+    "displayName": "Flashlight",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Scanner": {
+    "displayName": "Scanner",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Builder": {
+    "displayName": "Habitat Builder",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Terraformer": {
+    "displayName": "Terraformer",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "AdvancedWiringKit",
+        "displayName": "Advanced Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Pipe": {
+    "displayName": "Pipe",
+    "craftAmount": 5,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "PipeSurfaceFloater": {
+    "displayName": "Floating Air Pump",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "DiveReel": {
+    "displayName": "Pathfinder Tool",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "CreepvineSeedCluster",
+        "displayName": "Creepvine Seed Cluster",
+        "amount": 2
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Rebreather": {
+    "displayName": "Rebreather",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "FiberMesh",
+        "displayName": "Fiber Mesh",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Fins": {
+    "displayName": "Fins",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Silicone",
+        "displayName": "Silicone Rubber",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "RadiationSuit": {
+    "displayName": "Radiation Suit",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "FiberMesh",
+        "displayName": "Fiber Mesh",
+        "amount": 2
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 2
+      }
+    ],
+    "linkedItems": [
+      "RadiationHelmet",
+      "RadiationGloves"
+    ]
+  },
+  "ReinforcedDiveSuit": {
+    "displayName": "Reinforced Dive Suit",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "AramidFibers",
+        "displayName": "Synthetic Fibers",
+        "amount": 1
+      },
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": [
+      "ReinforcedGloves"
+    ]
+  },
+  "Stillsuit": {
+    "displayName": "Stillsuit",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "AramidFibers",
+        "displayName": "Synthetic Fibers",
+        "amount": 1
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 1
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Knife": {
+    "displayName": "Survival Knife",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Silicone",
+        "displayName": "Silicone Rubber",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Seaglide": {
+    "displayName": "Seaglide",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Lubricant",
+        "displayName": "Lubricant",
+        "amount": 1
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Tank": {
+    "displayName": "Standard O₂ Tank",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "DoubleTank": {
+    "displayName": "High Capacity O₂ Tank",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Tank",
+        "displayName": "Standard O₂ Tank",
+        "amount": 1
+      },
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 4
+      },
+      {
+        "item": "Silver",
+        "displayName": "Silver Ore",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Gravsphere": {
+    "displayName": "Gravsphere",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Copper",
+        "displayName": "Copper Ore",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "SmallStorage": {
+    "displayName": "Waterproof Locker",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 4
+      }
+    ],
+    "linkedItems": []
+  },
+  "AirBladder": {
+    "displayName": "Air Bladder",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Silicone",
+        "displayName": "Silicone Rubber",
+        "amount": 1
+      },
+      {
+        "item": "Bladderfish",
+        "displayName": "Bladderfish",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "FirstAidKit": {
+    "displayName": "First Aid Kit",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "FiberMesh",
+        "displayName": "Fiber Mesh",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Welder": {
+    "displayName": "Repair Tool",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Silicone",
+        "displayName": "Silicone Rubber",
+        "amount": 1
+      },
+      {
+        "item": "CrashPowder",
+        "displayName": "Cave Sulfur",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "LaserCutter": {
+    "displayName": "Laser Cutter",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 2
+      },
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "CrashPowder",
+        "displayName": "Cave Sulfur",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "FireExtinguisher": {
+    "displayName": "Fire Extinguisher",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "Beacon": {
+    "displayName": "Beacon",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Copper",
+        "displayName": "Copper Ore",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CyclopsDecoy": {
+    "displayName": "Creature Decoy",
+    "craftAmount": 3,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CurrentGenerator": {
+    "displayName": "Current Generator",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Lubricant",
+        "displayName": "Lubricant",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Compass": {
+    "displayName": "Compass",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Thermometer": {
+    "displayName": "Thermometer",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "StasisRifle": {
+    "displayName": "Stasis Rifle",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "PropulsionCannon": {
+    "displayName": "Propulsion Cannon",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Constructor": {
+    "displayName": "Mobile Vehicle Bay",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "TitaniumIngot",
+        "displayName": "Titanium Ingot",
+        "amount": 1
+      },
+      {
+        "item": "Lubricant",
+        "displayName": "Lubricant",
+        "amount": 1
+      },
+      {
+        "item": "PowerCell",
+        "displayName": "Power Cell",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "LEDLight": {
+    "displayName": "Light Stick",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "HatchingEnzymes": {
+    "displayName": "Hatching Enzymes",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "EyesPlantSeed",
+        "displayName": "Eye Stalk Seed",
+        "amount": 1
+      },
+      {
+        "item": "SeaCrownSeed",
+        "displayName": "Sea Crown Seed",
+        "amount": 1
+      },
+      {
+        "item": "TreeMushroomPiece",
+        "displayName": "Fungal Sample",
+        "amount": 1
+      },
+      {
+        "item": "RedGreenTentacleSeed",
+        "displayName": "Ghost Weed Seed",
+        "amount": 1
+      },
+      {
+        "item": "KooshChunk",
+        "displayName": "Bulb Bush Sample",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Transfuser": {
+    "displayName": "Transfuser",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "AdvancedWiringKit",
+        "displayName": "Advanced Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "DiamondBlade": {
+    "displayName": "Diamond Blade",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Knife",
+        "displayName": "Survival Knife",
+        "amount": 1
+      },
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "HeatBlade": {
+    "displayName": "Thermoblade",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Knife",
+        "displayName": "Survival Knife",
+        "amount": 1
+      },
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "LithiumIonBattery": {
+    "displayName": "Lithium Ion Battery",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "PlasteelTank": {
+    "displayName": "Lightweight High Capacity Tank",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "DoubleTank",
+        "displayName": "High Capacity O₂ Tank",
+        "amount": 1
+      },
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "HighCapacityTank": {
+    "displayName": "Ultra High Capacity Tank",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "DoubleTank",
+        "displayName": "High Capacity O₂ Tank",
+        "amount": 1
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 4
+      }
+    ],
+    "linkedItems": []
+  },
+  "UltraGlideFins": {
+    "displayName": "Ultra Glide Fins",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Fins",
+        "displayName": "Fins",
+        "amount": 1
+      },
+      {
+        "item": "Silicone",
+        "displayName": "Silicone Rubber",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "SwimChargeFins": {
+    "displayName": "Swim Charge Fins",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Fins",
+        "displayName": "Fins",
+        "amount": 1
+      },
+      {
+        "item": "Polyaniline",
+        "displayName": "Polyaniline",
+        "amount": 1
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "RepulsionCannon": {
+    "displayName": "Repulsion Cannon",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PropulsionCannon",
+        "displayName": "Propulsion Cannon",
+        "amount": 1
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "PowerGlide": {
+    "displayName": "Power Glide",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PowerGlide",
+        "displayName": "Power Glide",
+        "amount": 1
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "VehiclePowerUpgradeModule": {
+    "displayName": "Engine Efficiency Module",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Polyaniline",
+        "displayName": "Polyaniline",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "VehicleStorageModule": {
+    "displayName": "Storage Module",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "VehicleArmorPlating": {
+    "displayName": "Hull Reinforcement",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      },
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 4
+      }
+    ],
+    "linkedItems": []
+  },
+  "WhirlpoolTorpedo": {
+    "displayName": "Whirlpool Torpedo",
+    "craftAmount": 2,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "GasTorpedo": {
+    "displayName": "Gas Torpedo",
+    "craftAmount": 2,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "GasPod",
+        "displayName": "Gas Pod",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "SeamothSolarCharge": {
+    "displayName": "Seamoth Solar Charger",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "AdvancedWiringKit",
+        "displayName": "Advanced Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "EnameledGlass",
+        "displayName": "Enameled Glass",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "SeamothElectricalDefense": {
+    "displayName": "Seamoth Perimeter Defense System",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Polyaniline",
+        "displayName": "Polyaniline",
+        "amount": 1
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "SeamothTorpedoModule": {
+    "displayName": "Torpedo System",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "SeamothSonarModule": {
+    "displayName": "Seamoth Sonar",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "VehicleHullModule1": {
+    "displayName": "Seamoth Depth Module MK1",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "TitaniumIngot",
+        "displayName": "Titanium Ingot",
+        "amount": 1
+      },
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "VehicleHullModule2": {
+    "displayName": "Seamoth Depth Module MK2",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "VehicleHullModule1",
+        "displayName": "Seamoth Depth Module MK1",
+        "amount": 1
+      },
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 2
+      },
+      {
+        "item": "EnameledGlass",
+        "displayName": "Enameled Glass",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "VehicleHullModule3": {
+    "displayName": "Seamoth Depth Module MK3",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "VehicleHullModule2",
+        "displayName": "Seamoth Depth Module MK2",
+        "amount": 1
+      },
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "AluminumOxide",
+        "displayName": "Ruby",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "ExoHullModule1": {
+    "displayName": "Prawn Suit Depth Module MK1",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "Nickel",
+        "displayName": "Nickel Ore",
+        "amount": 3
+      },
+      {
+        "item": "AluminumOxide",
+        "displayName": "Ruby",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "ExoHullModule2": {
+    "displayName": "Prawn Suit Depth Module MK2",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ExoHullModule1",
+        "displayName": "Prawn Suit Depth Module MK1",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 2
+      },
+      {
+        "item": "Kyanite",
+        "displayName": "Kyanite",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "ExosuitDrillArmModule": {
+    "displayName": "Prawn Suit Drill Arm",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      },
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 4
+      }
+    ],
+    "linkedItems": []
+  },
+  "ExosuitGrapplingArmModule": {
+    "displayName": "Prawn Suit Grappling Arm",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "AdvancedWiringKit",
+        "displayName": "Advanced Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Benzene",
+        "displayName": "Benzene",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "ExosuitPropulsionArmModule": {
+    "displayName": "Prawn Suit Propulsion Cannon",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 2
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "ExosuitJetUpgradeModule": {
+    "displayName": "Prawn Suit Jump Jet Upgrade",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Nickel",
+        "displayName": "Nickel Ore",
+        "amount": 2
+      },
+      {
+        "item": "Sulphur",
+        "displayName": "Crystalline Sulfur",
+        "amount": 3
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "ExosuitThermalReactorModule": {
+    "displayName": "Prawn Suit Thermal Reactor",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Polyaniline",
+        "displayName": "Polyaniline",
+        "amount": 2
+      },
+      {
+        "item": "Kyanite",
+        "displayName": "Kyanite",
+        "amount": 2
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "ExosuitTorpedoArmModule": {
+    "displayName": "Prawn Suit Torpedo Arm",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 5
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 1
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "SeamothReinforcementModule": {
+    "displayName": "Seamoth Reinforcement Module",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "LootSensorMetal": {
+    "displayName": "Loot Sensor Metal",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "LootSensorLithium": {
+    "displayName": "Loot Sensor Lithium",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "LootSensorFragment": {
+    "displayName": "Loot Sensor Fragment",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "MapRoomHUDChip": {
+    "displayName": "Scanner Room HUD Chip",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "MapRoomCamera": {
+    "displayName": "Camera Drone",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Battery",
+        "displayName": "Battery",
+        "amount": 1
+      },
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "MapRoomUpgradeScanRange": {
+    "displayName": "Scanner Room Range Upgrade",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Copper",
+        "displayName": "Copper Ore",
+        "amount": 1
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "MapRoomUpgradeScanSpeed": {
+    "displayName": "Scanner Room Speed Upgrade",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Silver",
+        "displayName": "Silver Ore",
+        "amount": 1
+      },
+      {
+        "item": "Gold",
+        "displayName": "Gold",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Fabricator": {
+    "displayName": "Fabricator",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "Gold",
+        "displayName": "Gold",
+        "amount": 1
+      },
+      {
+        "item": "JeweledDiskPiece",
+        "displayName": "Table Coral Sample",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Spotlight": {
+    "displayName": "Spotlight",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BasePipeConnector": {
+    "displayName": "Base-attached Air Pump",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "Aquarium": {
+    "displayName": "Aquarium",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Bench": {
+    "displayName": "Bench",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "Bed1": {
+    "displayName": "Basic Double Bed",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      },
+      {
+        "item": "FiberMesh",
+        "displayName": "Fiber Mesh",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Bed2": {
+    "displayName": "Quilted Double Bed",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      },
+      {
+        "item": "FiberMesh",
+        "displayName": "Fiber Mesh",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "NarrowBed": {
+    "displayName": "Single Bed",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "FiberMesh",
+        "displayName": "Fiber Mesh",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "PlanterPot": {
+    "displayName": "Basic Plant Pot",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "PlanterPot2": {
+    "displayName": "Composite Plant Pot",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "PlanterPot3": {
+    "displayName": "Chic Plant Pot",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "PlanterBox": {
+    "displayName": "Indoor Growbed",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 4
+      }
+    ],
+    "linkedItems": []
+  },
+  "PlanterShelf": {
+    "displayName": "Plant Shelf",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Locker": {
+    "displayName": "Locker",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Quartz",
+        "displayName": "Quartz",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "SmallLocker": {
+    "displayName": "Wall Locker",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "HullReinforcementModule": {
+    "displayName": "Hull Reinforcement Module",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "HullReinforcementModule2": {
+    "displayName": "Hull Reinforcement Module 2",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ReefbackShell",
+        "displayName": "Reefback Shell",
+        "amount": 1
+      },
+      {
+        "item": "HullReinforcementModule",
+        "displayName": "Hull Reinforcement Module",
+        "amount": 1
+      },
+      {
+        "item": "ReefbackDNA",
+        "displayName": "Reefback DNA",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "HullReinforcementModule3": {
+    "displayName": "Hull Reinforcement Module 3",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ReefbackAdvancedStructure",
+        "displayName": "Reefback Advanced Structure",
+        "amount": 1
+      },
+      {
+        "item": "HullReinforcementModule2",
+        "displayName": "Hull Reinforcement Module 2",
+        "amount": 1
+      },
+      {
+        "item": "ReefbackDNA",
+        "displayName": "Reefback DNA",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CyclopsHullModule1": {
+    "displayName": "Cyclops Depth Module MK1",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "AluminumOxide",
+        "displayName": "Ruby",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "CyclopsHullModule2": {
+    "displayName": "Cyclops Depth Module MK2",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "CyclopsHullModule1",
+        "displayName": "Cyclops Depth Module MK1",
+        "amount": 1
+      },
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "Nickel",
+        "displayName": "Nickel Ore",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "CyclopsHullModule3": {
+    "displayName": "Cyclops Depth Module MK3",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "CyclopsHullModule2",
+        "displayName": "Cyclops Depth Module MK2",
+        "amount": 1
+      },
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "Kyanite",
+        "displayName": "Kyanite",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "CyclopsShieldModule": {
+    "displayName": "Cyclops Shield Generator",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "AdvancedWiringKit",
+        "displayName": "Advanced Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Polyaniline",
+        "displayName": "Polyaniline",
+        "amount": 1
+      },
+      {
+        "item": "PowerCell",
+        "displayName": "Power Cell",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CyclopsSonarModule": {
+    "displayName": "Cyclops Sonar Upgrade",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Magnetite",
+        "displayName": "Magnetite",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "CyclopsSeamothRepairModule": {
+    "displayName": "Cyclops Docking Bay Repair Module",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Welder",
+        "displayName": "Repair Tool",
+        "amount": 1
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CyclopsThermalReactorModule": {
+    "displayName": "Cyclops Thermal Reactor Module",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Polyaniline",
+        "displayName": "Polyaniline",
+        "amount": 2
+      },
+      {
+        "item": "Kyanite",
+        "displayName": "Kyanite",
+        "amount": 4
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "CyclopsFireSuppressionModule": {
+    "displayName": "Cyclops Fire Suppression System",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 2
+      },
+      {
+        "item": "Sulphur",
+        "displayName": "Crystalline Sulfur",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "CyclopsDecoyModule": {
+    "displayName": "Cyclops Decoy Tube Upgrade",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 3
+      },
+      {
+        "item": "Lithium",
+        "displayName": "Lithium",
+        "amount": 2
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "PowerUpgradeModule": {
+    "displayName": "Cyclops Engine Efficiency Module",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Benzene",
+        "displayName": "Benzene",
+        "amount": 1
+      },
+      {
+        "item": "Polyaniline",
+        "displayName": "Polyaniline",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "SpecimenAnalyzer": {
+    "displayName": "Specimen Analyzer",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "Workbench": {
+    "displayName": "Modification Station",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 1
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Centrifuge": {
+    "displayName": "Centrifuge",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "Sign": {
+    "displayName": "Sign",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "PictureFrame": {
+    "displayName": "Picture Frame",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "FarmingTray": {
+    "displayName": "Exterior Growbed",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "Techlight": {
+    "displayName": "Floodlight",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "StarshipCargoCrate": {
+    "displayName": "Starship Cargo Crate",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "StarshipCircuitBox": {
+    "displayName": "Starship Circuit Box",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "StarshipDesk": {
+    "displayName": "Desk",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "StarshipChair": {
+    "displayName": "Swivel Chair",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "StarshipChair2": {
+    "displayName": "Office Chair",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "StarshipChair3": {
+    "displayName": "Command Chair",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "StarshipMonitor": {
+    "displayName": "Starship Monitor",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Radio": {
+    "displayName": "Radio",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      },
+      {
+        "item": "Copper",
+        "displayName": "Copper Ore",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "MedicalCabinet": {
+    "displayName": "Medical Kit Fabricator",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "FiberMesh",
+        "displayName": "Fiber Mesh",
+        "amount": 1
+      },
+      {
+        "item": "Silver",
+        "displayName": "Silver Ore",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "SingleWallShelf": {
+    "displayName": "Single Wall Shelf",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "WallShelves": {
+    "displayName": "Wall Shelves",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BarTable": {
+    "displayName": "Bar Table",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Trashcans": {
+    "displayName": "Trash Can",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "LabTrashcan": {
+    "displayName": "Nuclear Waste Disposal",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "VendingMachine": {
+    "displayName": "Vending Machine",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "CoffeeVendingMachine": {
+    "displayName": "Coffee Vending Machine",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "LabCounter": {
+    "displayName": "Counter",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "BatteryCharger": {
+    "displayName": "Battery Charger",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "PowerCellCharger": {
+    "displayName": "Power Cell Charger",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "AdvancedWiringKit",
+        "displayName": "Advanced Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "AluminumOxide",
+        "displayName": "Ruby",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "Seamoth": {
+    "displayName": "Seamoth",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "TitaniumIngot",
+        "displayName": "Titanium Ingot",
+        "amount": 1
+      },
+      {
+        "item": "PowerCell",
+        "displayName": "Power Cell",
+        "amount": 1
+      },
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 2
+      },
+      {
+        "item": "Lubricant",
+        "displayName": "Lubricant",
+        "amount": 1
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Cyclops": {
+    "displayName": "Cyclops",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 3
+      },
+      {
+        "item": "EnameledGlass",
+        "displayName": "Enameled Glass",
+        "amount": 3
+      },
+      {
+        "item": "Lubricant",
+        "displayName": "Lubricant",
+        "amount": 1
+      },
+      {
+        "item": "AdvancedWiringKit",
+        "displayName": "Advanced Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 3
+      }
+    ],
+    "linkedItems": []
+  },
+  "Exosuit": {
+    "displayName": "Prawn Suit",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 2
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 2
+      },
+      {
+        "item": "EnameledGlass",
+        "displayName": "Enameled Glass",
+        "amount": 1
+      },
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 2
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "RocketBase": {
+    "displayName": "Neptune Launch Platform",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "TitaniumIngot",
+        "displayName": "Titanium Ingot",
+        "amount": 2
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      },
+      {
+        "item": "Lead",
+        "displayName": "Lead",
+        "amount": 4
+      }
+    ],
+    "linkedItems": []
+  },
+  "RocketBaseLadder": {
+    "displayName": "Neptune Gantry",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "CopperWire",
+        "displayName": "Copper Wire",
+        "amount": 1
+      },
+      {
+        "item": "Lubricant",
+        "displayName": "Lubricant",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "RocketStage1": {
+    "displayName": "Neptune Boosters",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "Nickel",
+        "displayName": "Nickel Ore",
+        "amount": 3
+      },
+      {
+        "item": "Aerogel",
+        "displayName": "Aerogel",
+        "amount": 2
+      },
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "RocketStage2": {
+    "displayName": "Neptune Fuel Reserve",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "Sulphur",
+        "displayName": "Crystalline Sulfur",
+        "amount": 4
+      },
+      {
+        "item": "Kyanite",
+        "displayName": "Kyanite",
+        "amount": 4
+      },
+      {
+        "item": "PrecursorIonPowerCell",
+        "displayName": "Ion Power Cell",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "RocketStage3": {
+    "displayName": "Neptune Cockpit",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "CyclopsShieldModule",
+        "displayName": "Cyclops Shield Generator",
+        "amount": 1
+      },
+      {
+        "item": "PlasteelIngot",
+        "displayName": "Plasteel Ingot",
+        "amount": 1
+      },
+      {
+        "item": "EnameledGlass",
+        "displayName": "Enameled Glass",
+        "amount": 1
+      },
+      {
+        "item": "ComputerChip",
+        "displayName": "Computer Chip",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "PrecursorKey_Purple": {
+    "displayName": "Purple Tablet",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PrecursorIonCrystal",
+        "displayName": "Ion Cube",
+        "amount": 1
+      },
+      {
+        "item": "Diamond",
+        "displayName": "Diamond",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "PrecursorKey_Blue": {
+    "displayName": "Blue Tablet",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PrecursorIonCrystal",
+        "displayName": "Ion Cube",
+        "amount": 1
+      },
+      {
+        "item": "Kyanite",
+        "displayName": "Kyanite",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "PrecursorKey_Orange": {
+    "displayName": "Orange Tablet",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "PrecursorIonCrystal",
+        "displayName": "Ion Cube",
+        "amount": 1
+      },
+      {
+        "item": "Nickel",
+        "displayName": "Nickel Ore",
+        "amount": 2
+      }
+    ],
+    "linkedItems": []
+  },
+  "FiltrationMachine": {
+    "displayName": "Filtration Machine",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "WiringKit",
+        "displayName": "Wiring Kit",
+        "amount": 1
+      },
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 2
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 4
+      }
+    ],
+    "linkedItems": []
+  },
+  "DevTestItem": {
+    "displayName": "Dev Test Item",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "SpecialHullPlate": {
+    "displayName": "Special Hull Plate",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "BikemanHullPlate": {
+    "displayName": "Bikeman Hull Plate",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "EatMyDictionHullPlate": {
+    "displayName": "Eat My Diction Hull Plate",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "DioramaHullPlate": {
+    "displayName": "Diorama Hull Plate",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "MarkiplierHullPlate": {
+    "displayName": "Markiplier Hull Plate",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "MuyskermHullPlate": {
+    "displayName": "Muyskerm Hull Plate",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "LordMinionHullPlate": {
+    "displayName": "LordMinion Hull Plate",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "JackSepticEyeHullPlate": {
+    "displayName": "JackSepticEye Hull Plate",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "IGPHullPlate": {
+    "displayName": "Indie Game Promoter Hull Plate",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "GilathissHullPlate": {
+    "displayName": "Gilathiss Hull Plate",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Marki1": {
+    "displayName": "An Unusual Doll 2",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "Marki2": {
+    "displayName": "An Unusual Doll",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "JackSepticEye": {
+    "displayName": "Jack's Septic Tank",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  },
+  "EatMyDiction": {
+    "displayName": "Marla",
+    "craftAmount": 1,
+    "ingredients": [
+      {
+        "item": "Glass",
+        "displayName": "Glass",
+        "amount": 1
+      },
+      {
+        "item": "Titanium",
+        "displayName": "Titanium",
+        "amount": 1
+      }
+    ],
+    "linkedItems": []
+  }
+}

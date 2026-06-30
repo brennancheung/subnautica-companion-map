@@ -1,0 +1,2322 @@
+[
+  {
+    "id": "Accumulator",
+    "displayName": "Accumulator",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "AcidMushroom",
+    "displayName": "Acid Mushroom",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "AdvancedWiringKit",
+    "displayName": "Advanced Wiring Kit",
+    "techGroup": "Resources",
+    "techCategory": "Electronics",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Aerogel",
+    "displayName": "Aerogel",
+    "techGroup": "Resources",
+    "techCategory": "AdvancedMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "AirBladder",
+    "displayName": "Air Bladder",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "AluminumOxide",
+    "displayName": "Ruby",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Aquarium",
+    "displayName": "Aquarium",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "AramidFibers",
+    "displayName": "Synthetic Fibers",
+    "techGroup": "Resources",
+    "techCategory": "AdvancedMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BarTable",
+    "displayName": "Bar Table",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseBioReactor",
+    "displayName": "Bioreactor",
+    "techGroup": "InteriorPieces",
+    "techCategory": "InteriorRoom",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseBulkhead",
+    "displayName": "Bulkhead",
+    "techGroup": "InteriorPieces",
+    "techCategory": "InteriorPiece",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "BaseConnector",
+    "displayName": "Vertical Connector",
+    "techGroup": "BasePieces",
+    "techCategory": "BasePiece",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseCorridor",
+    "displayName": "Base Corridor",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseCorridorGlass",
+    "displayName": "Base Corridor Glass",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseCorridorGlassI",
+    "displayName": "Glass Compartment",
+    "techGroup": "BasePieces",
+    "techCategory": "BasePiece",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseCorridorGlassL",
+    "displayName": "L Glass Compartment",
+    "techGroup": "BasePieces",
+    "techCategory": "BasePiece",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseCorridorI",
+    "displayName": "I Compartment",
+    "techGroup": "BasePieces",
+    "techCategory": "BasePiece",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseCorridorL",
+    "displayName": "L Compartment",
+    "techGroup": "BasePieces",
+    "techCategory": "BasePiece",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseCorridorT",
+    "displayName": "T Compartment",
+    "techGroup": "BasePieces",
+    "techCategory": "BasePiece",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseCorridorX",
+    "displayName": "X Compartment",
+    "techGroup": "BasePieces",
+    "techCategory": "BasePiece",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseDoor",
+    "displayName": "Base Door",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseFiltrationMachine",
+    "displayName": "Water Filtration Machine",
+    "techGroup": "InteriorPieces",
+    "techCategory": "InteriorPiece",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "BaseFoundation",
+    "displayName": "Foundation",
+    "techGroup": "BasePieces",
+    "techCategory": "BasePiece",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseHatch",
+    "displayName": "Hatch",
+    "techGroup": "BasePieces",
+    "techCategory": "BaseWall",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseLadder",
+    "displayName": "Ladder",
+    "techGroup": "InteriorPieces",
+    "techCategory": "InteriorPiece",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseMapRoom",
+    "displayName": "Scanner Room",
+    "techGroup": "BasePieces",
+    "techCategory": "BaseRoom",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "BaseMoonpool",
+    "displayName": "Moonpool",
+    "techGroup": "BasePieces",
+    "techCategory": "BaseRoom",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "BaseNuclearReactor",
+    "displayName": "Nuclear Reactor",
+    "techGroup": "InteriorPieces",
+    "techCategory": "InteriorRoom",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseObservatory",
+    "displayName": "Observatory",
+    "techGroup": "BasePieces",
+    "techCategory": "BaseRoom",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "BasePipeConnector",
+    "displayName": "Base-attached Air Pump",
+    "techGroup": "ExteriorModules",
+    "techCategory": "ExteriorOther",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BasePlanter",
+    "displayName": "Wall Planter",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseReinforcement",
+    "displayName": "Reinforcement",
+    "techGroup": "BasePieces",
+    "techCategory": "BaseWall",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseRoom",
+    "displayName": "Multipurpose Room",
+    "techGroup": "BasePieces",
+    "techCategory": "BaseRoom",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "BaseUpgradeConsole",
+    "displayName": "Vehicle Upgrade Console",
+    "techGroup": "InteriorPieces",
+    "techCategory": "InteriorPiece",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "BaseWall",
+    "displayName": "Base Wall",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BaseWaterPark",
+    "displayName": "Alien Containment",
+    "techGroup": "InteriorPieces",
+    "techCategory": "InteriorRoom",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "BaseWindow",
+    "displayName": "Window",
+    "techGroup": "BasePieces",
+    "techCategory": "BaseWall",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Battery",
+    "displayName": "Battery",
+    "techGroup": "Resources",
+    "techCategory": "Electronics",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BatteryCharger",
+    "displayName": "Battery Charger",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "Beacon",
+    "displayName": "Beacon",
+    "techGroup": "Machines",
+    "techCategory": "Machines",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "Bed1",
+    "displayName": "Basic Double Bed",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Bed2",
+    "displayName": "Quilted Double Bed",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Bench",
+    "displayName": "Bench",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Benzene",
+    "displayName": "Benzene",
+    "techGroup": "Resources",
+    "techCategory": "AdvancedMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BikemanHullPlate",
+    "displayName": "Bikeman Hull Plate",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Bioreactor",
+    "displayName": "Bioreactor",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "Bladderfish",
+    "displayName": "Bladderfish",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Bleach",
+    "displayName": "Bleach",
+    "techGroup": "Resources",
+    "techCategory": "BasicMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "BloodOil",
+    "displayName": "Blood Oil",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Boomerang",
+    "displayName": "Boomerang",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Builder",
+    "displayName": "Habitat Builder",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "Centrifuge",
+    "displayName": "Centrifuge",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CoffeeVendingMachine",
+    "displayName": "Coffee Vending Machine",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Compass",
+    "displayName": "Compass",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "ComputerChip",
+    "displayName": "Computer Chip",
+    "techGroup": "Resources",
+    "techCategory": "Electronics",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Constructor",
+    "displayName": "Mobile Vehicle Bay",
+    "techGroup": "Machines",
+    "techCategory": "Machines",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "CookedBladderfish",
+    "displayName": "Cooked Bladderfish",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CookedBoomerang",
+    "displayName": "Cooked Boomerang",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CookedEyeye",
+    "displayName": "Cooked Eyeye",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CookedGarryFish",
+    "displayName": "Cooked Garryfish",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CookedHoleFish",
+    "displayName": "Cooked Holefish",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CookedHoopfish",
+    "displayName": "Cooked Hoopfish",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CookedHoverfish",
+    "displayName": "Cooked Hoverfish",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CookedLavaBoomerang",
+    "displayName": "Cooked Magmarang",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CookedLavaEyeye",
+    "displayName": "Cooked Red Eyeye",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CookedOculus",
+    "displayName": "Cooked Oculus",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CookedPeeper",
+    "displayName": "Cooked Peeper",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CookedReginald",
+    "displayName": "Cooked Reginald",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CookedSpadefish",
+    "displayName": "Cooked Spadefish",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CookedSpinefish",
+    "displayName": "Cooked Spinefish",
+    "techGroup": "Survival",
+    "techCategory": "CookedFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Copper",
+    "displayName": "Copper Ore",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "CopperWire",
+    "displayName": "Copper Wire",
+    "techGroup": "Resources",
+    "techCategory": "Electronics",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CoralChunk",
+    "displayName": "Coral Tube Sample",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "CrashPowder",
+    "displayName": "Cave Sulfur",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "CreepvinePiece",
+    "displayName": "Creepvine Sample",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "CreepvineSeedCluster",
+    "displayName": "Creepvine Seed Cluster",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredBladderfish",
+    "displayName": "Cured Bladderfish",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredBoomerang",
+    "displayName": "Cured Boomerang",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredEyeye",
+    "displayName": "Cured Eyeye",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredGarryFish",
+    "displayName": "Cured Garryfish",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredHoleFish",
+    "displayName": "Cured Holefish",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredHoopfish",
+    "displayName": "Cured Hoopfish",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredHoverfish",
+    "displayName": "Cured Hoverfish",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredLavaBoomerang",
+    "displayName": "Cured Magmarang",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredLavaEyeye",
+    "displayName": "Cured Red Eyeye",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredOculus",
+    "displayName": "Cured Oculus",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredPeeper",
+    "displayName": "Cured Peeper",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredReginald",
+    "displayName": "Cured Reginald",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredSpadefish",
+    "displayName": "Cured Spadefish",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CuredSpinefish",
+    "displayName": "Cured Spinefish",
+    "techGroup": "Survival",
+    "techCategory": "CuredFood",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CurrentGenerator",
+    "displayName": "Current Generator",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Cyclops",
+    "displayName": "Cyclops",
+    "techGroup": "Cyclops",
+    "techCategory": "Cyclops",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "CyclopsDecoy",
+    "displayName": "Creature Decoy",
+    "techGroup": "Machines",
+    "techCategory": "Machines",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "CyclopsDecoyModule",
+    "displayName": "Cyclops Decoy Tube Upgrade",
+    "techGroup": "Cyclops",
+    "techCategory": "CyclopsUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "CyclopsFireSuppressionModule",
+    "displayName": "Cyclops Fire Suppression System",
+    "techGroup": "Cyclops",
+    "techCategory": "CyclopsUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "CyclopsHullModule1",
+    "displayName": "Cyclops Depth Module MK1",
+    "techGroup": "Cyclops",
+    "techCategory": "CyclopsUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "CyclopsHullModule2",
+    "displayName": "Cyclops Depth Module MK2",
+    "techGroup": "Workbench",
+    "techCategory": "Workbench",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CyclopsHullModule3",
+    "displayName": "Cyclops Depth Module MK3",
+    "techGroup": "Workbench",
+    "techCategory": "Workbench",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "CyclopsSeamothRepairModule",
+    "displayName": "Cyclops Docking Bay Repair Module",
+    "techGroup": "Cyclops",
+    "techCategory": "CyclopsUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "CyclopsShieldModule",
+    "displayName": "Cyclops Shield Generator",
+    "techGroup": "Cyclops",
+    "techCategory": "CyclopsUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "CyclopsSonarModule",
+    "displayName": "Cyclops Sonar Upgrade",
+    "techGroup": "Cyclops",
+    "techCategory": "CyclopsUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "CyclopsThermalReactorModule",
+    "displayName": "Cyclops Thermal Reactor Module",
+    "techGroup": "Cyclops",
+    "techCategory": "CyclopsUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "DevTestItem",
+    "displayName": "Dev Test Item",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Diamond",
+    "displayName": "Diamond",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "DiamondBlade",
+    "displayName": "Diamond Blade",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "DioramaHullPlate",
+    "displayName": "Diorama Hull Plate",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "DisinfectedWater",
+    "displayName": "Disinfected Water",
+    "techGroup": "Survival",
+    "techCategory": "Water",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "DiveReel",
+    "displayName": "Pathfinder Tool",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "DoubleTank",
+    "displayName": "High Capacity O₂ Tank",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "EatMyDiction",
+    "displayName": "Marla",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "EatMyDictionHullPlate",
+    "displayName": "Eat My Diction Hull Plate",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "EnameledGlass",
+    "displayName": "Enameled Glass",
+    "techGroup": "Resources",
+    "techCategory": "BasicMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "ExoHullModule1",
+    "displayName": "Prawn Suit Depth Module MK1",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "ExoHullModule2",
+    "displayName": "Prawn Suit Depth Module MK2",
+    "techGroup": "Workbench",
+    "techCategory": "Workbench",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Exosuit",
+    "displayName": "Prawn Suit",
+    "techGroup": "Constructor",
+    "techCategory": "Constructor",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "ExosuitDrillArmModule",
+    "displayName": "Prawn Suit Drill Arm",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "ExosuitGrapplingArmModule",
+    "displayName": "Prawn Suit Grappling Arm",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "ExosuitJetUpgradeModule",
+    "displayName": "Prawn Suit Jump Jet Upgrade",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "ExosuitPropulsionArmModule",
+    "displayName": "Prawn Suit Propulsion Cannon",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "ExosuitThermalReactorModule",
+    "displayName": "Prawn Suit Thermal Reactor",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "ExosuitTorpedoArmModule",
+    "displayName": "Prawn Suit Torpedo Arm",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "EyesPlantSeed",
+    "displayName": "Eye Stalk Seed",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Eyeye",
+    "displayName": "Eyeye",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Fabricator",
+    "displayName": "Fabricator",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "FarmingTray",
+    "displayName": "Exterior Growbed",
+    "techGroup": "ExteriorModules",
+    "techCategory": "ExteriorOther",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "FiberMesh",
+    "displayName": "Fiber Mesh",
+    "techGroup": "Resources",
+    "techCategory": "BasicMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "FilteredWater",
+    "displayName": "Filtered Water",
+    "techGroup": "Survival",
+    "techCategory": "Water",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "FiltrationMachine",
+    "displayName": "Filtration Machine",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Fins",
+    "displayName": "Fins",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "FireExtinguisher",
+    "displayName": "Fire Extinguisher",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "FirstAidKit",
+    "displayName": "First Aid Kit",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Flare",
+    "displayName": "Flare",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Flashlight",
+    "displayName": "Flashlight",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "GarryFish",
+    "displayName": "Garryfish",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "GasPod",
+    "displayName": "Gas Pod",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "GasTorpedo",
+    "displayName": "Gas Torpedo",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "GilathissHullPlate",
+    "displayName": "Gilathiss Hull Plate",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Glass",
+    "displayName": "Glass",
+    "techGroup": "Resources",
+    "techCategory": "BasicMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Gold",
+    "displayName": "Gold",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Gravsphere",
+    "displayName": "Gravsphere",
+    "techGroup": "Machines",
+    "techCategory": "Machines",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "HatchingEnzymes",
+    "displayName": "Hatching Enzymes",
+    "techGroup": "Resources",
+    "techCategory": "AdvancedMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "HeatBlade",
+    "displayName": "Thermoblade",
+    "techGroup": "Workbench",
+    "techCategory": "Workbench",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "HighCapacityTank",
+    "displayName": "Ultra High Capacity Tank",
+    "techGroup": "Workbench",
+    "techCategory": "Workbench",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "HoleFish",
+    "displayName": "Holefish",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Hoopfish",
+    "displayName": "Hoopfish",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Hoverfish",
+    "displayName": "Hoverfish",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "HullReinforcementModule",
+    "displayName": "Hull Reinforcement Module",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "HullReinforcementModule2",
+    "displayName": "Hull Reinforcement Module 2",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "HullReinforcementModule3",
+    "displayName": "Hull Reinforcement Module 3",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "HydrochloricAcid",
+    "displayName": "Hydrochloric Acid",
+    "techGroup": "Resources",
+    "techCategory": "AdvancedMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "IGPHullPlate",
+    "displayName": "Indie Game Promoter Hull Plate",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "JackSepticEye",
+    "displayName": "Jack's Septic Tank",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "JackSepticEyeHullPlate",
+    "displayName": "JackSepticEye Hull Plate",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "JellyPlant",
+    "displayName": "Gel Sack",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "JeweledDiskPiece",
+    "displayName": "Table Coral Sample",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Knife",
+    "displayName": "Survival Knife",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "KooshChunk",
+    "displayName": "Bulb Bush Sample",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Kyanite",
+    "displayName": "Kyanite",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "LEDLight",
+    "displayName": "Light Stick",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "LabCounter",
+    "displayName": "Counter",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "LabTrashcan",
+    "displayName": "Nuclear Waste Disposal",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "LaserCutter",
+    "displayName": "Laser Cutter",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "LavaBoomerang",
+    "displayName": "Magmarang",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "LavaEyeye",
+    "displayName": "Red Eyeye",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Lead",
+    "displayName": "Lead",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Lithium",
+    "displayName": "Lithium",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "LithiumIonBattery",
+    "displayName": "Lithium Ion Battery",
+    "techGroup": "Workbench",
+    "techCategory": "Workbench",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Locker",
+    "displayName": "Locker",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "LootSensorFragment",
+    "displayName": "Loot Sensor Fragment",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "LootSensorLithium",
+    "displayName": "Loot Sensor Lithium",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "LootSensorMetal",
+    "displayName": "Loot Sensor Metal",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "LordMinionHullPlate",
+    "displayName": "LordMinion Hull Plate",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Lubricant",
+    "displayName": "Lubricant",
+    "techGroup": "Resources",
+    "techCategory": "BasicMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Magnetite",
+    "displayName": "Magnetite",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "MapRoomCamera",
+    "displayName": "Camera Drone",
+    "techGroup": "MapRoomUpgrades",
+    "techCategory": "MapRoomUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "MapRoomHUDChip",
+    "displayName": "Scanner Room HUD Chip",
+    "techGroup": "MapRoomUpgrades",
+    "techCategory": "MapRoomUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "MapRoomUpgradeScanRange",
+    "displayName": "Scanner Room Range Upgrade",
+    "techGroup": "MapRoomUpgrades",
+    "techCategory": "MapRoomUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "MapRoomUpgradeScanSpeed",
+    "displayName": "Scanner Room Speed Upgrade",
+    "techGroup": "MapRoomUpgrades",
+    "techCategory": "MapRoomUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Marki1",
+    "displayName": "An Unusual Doll 2",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Marki2",
+    "displayName": "An Unusual Doll",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "MarkiplierHullPlate",
+    "displayName": "Markiplier Hull Plate",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "MedicalCabinet",
+    "displayName": "Medical Kit Fabricator",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "MercuryOre",
+    "displayName": "Mercury Ore",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "MuyskermHullPlate",
+    "displayName": "Muyskerm Hull Plate",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Nanowires",
+    "displayName": "Nanowires",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "NarrowBed",
+    "displayName": "Single Bed",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Nickel",
+    "displayName": "Nickel Ore",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "NuclearReactor",
+    "displayName": "Nuclear Reactor",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "Oculus",
+    "displayName": "Oculus",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Peeper",
+    "displayName": "Peeper",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "PictureFrame",
+    "displayName": "Picture Frame",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Pipe",
+    "displayName": "Pipe",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PipeSurfaceFloater",
+    "displayName": "Floating Air Pump",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PlanterBox",
+    "displayName": "Indoor Growbed",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PlanterPot",
+    "displayName": "Basic Plant Pot",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PlanterPot2",
+    "displayName": "Composite Plant Pot",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PlanterPot3",
+    "displayName": "Chic Plant Pot",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PlanterShelf",
+    "displayName": "Plant Shelf",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PlasteelIngot",
+    "displayName": "Plasteel Ingot",
+    "techGroup": "Resources",
+    "techCategory": "BasicMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PlasteelTank",
+    "displayName": "Lightweight High Capacity Tank",
+    "techGroup": "Workbench",
+    "techCategory": "Workbench",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "Polyaniline",
+    "displayName": "Polyaniline",
+    "techGroup": "Resources",
+    "techCategory": "AdvancedMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PowerCell",
+    "displayName": "Power Cell",
+    "techGroup": "Resources",
+    "techCategory": "Electronics",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PowerCellCharger",
+    "displayName": "Power Cell Charger",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "PowerGlide",
+    "displayName": "Power Glide",
+    "techGroup": "Workbench",
+    "techCategory": "Workbench",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PowerTransmitter",
+    "displayName": "Power Transmitter",
+    "techGroup": "ExteriorModules",
+    "techCategory": "ExteriorModule",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "PowerUpgradeModule",
+    "displayName": "Cyclops Engine Efficiency Module",
+    "techGroup": "Cyclops",
+    "techCategory": "CyclopsUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PrecursorIonBattery",
+    "displayName": "Ion Battery",
+    "techGroup": "Resources",
+    "techCategory": "Electronics",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PrecursorIonCrystal",
+    "displayName": "Ion Cube",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "PrecursorIonPowerCell",
+    "displayName": "Ion Power Cell",
+    "techGroup": "Resources",
+    "techCategory": "Electronics",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PrecursorKey_Blue",
+    "displayName": "Blue Tablet",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PrecursorKey_Orange",
+    "displayName": "Orange Tablet",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PrecursorKey_Purple",
+    "displayName": "Purple Tablet",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "PropulsionCannon",
+    "displayName": "Propulsion Cannon",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "Quartz",
+    "displayName": "Quartz",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "RadiationSuit",
+    "displayName": "Radiation Suit",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Radio",
+    "displayName": "Radio",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "ReactorRod",
+    "displayName": "Reactor Rod",
+    "techGroup": "Resources",
+    "techCategory": "Electronics",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Rebreather",
+    "displayName": "Rebreather",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "RedGreenTentacleSeed",
+    "displayName": "Ghost Weed Seed",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "ReefbackAdvancedStructure",
+    "displayName": "Reefback Advanced Structure",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "ReefbackDNA",
+    "displayName": "Reefback DNA",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "ReefbackShell",
+    "displayName": "Reefback Shell",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Reginald",
+    "displayName": "Reginald",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "ReinforcedDiveSuit",
+    "displayName": "Reinforced Dive Suit",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "RepulsionCannon",
+    "displayName": "Repulsion Cannon",
+    "techGroup": "Workbench",
+    "techCategory": "Workbench",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "RocketBase",
+    "displayName": "Neptune Launch Platform",
+    "techGroup": "Constructor",
+    "techCategory": "Constructor",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "RocketBaseLadder",
+    "displayName": "Neptune Gantry",
+    "techGroup": "Constructor",
+    "techCategory": "Constructor",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "RocketStage1",
+    "displayName": "Neptune Boosters",
+    "techGroup": "Constructor",
+    "techCategory": "Constructor",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "RocketStage2",
+    "displayName": "Neptune Fuel Reserve",
+    "techGroup": "Constructor",
+    "techCategory": "Constructor",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "RocketStage3",
+    "displayName": "Neptune Cockpit",
+    "techGroup": "Constructor",
+    "techCategory": "Constructor",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Salt",
+    "displayName": "Salt Deposit",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Scanner",
+    "displayName": "Scanner",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "ScrapMetal",
+    "displayName": "Metal Salvage",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "SeaCrownSeed",
+    "displayName": "Sea Crown Seed",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Seaglide",
+    "displayName": "Seaglide",
+    "techGroup": "Machines",
+    "techCategory": "Machines",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "Seamoth",
+    "displayName": "Seamoth",
+    "techGroup": "Constructor",
+    "techCategory": "Constructor",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "SeamothElectricalDefense",
+    "displayName": "Seamoth Perimeter Defense System",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "SeamothReinforcementModule",
+    "displayName": "Seamoth Reinforcement Module",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "SeamothSolarCharge",
+    "displayName": "Seamoth Solar Charger",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "SeamothSonarModule",
+    "displayName": "Seamoth Sonar",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "SeamothTorpedoModule",
+    "displayName": "Torpedo System",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Sign",
+    "displayName": "Sign",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Silicone",
+    "displayName": "Silicone Rubber",
+    "techGroup": "Resources",
+    "techCategory": "BasicMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Silver",
+    "displayName": "Silver Ore",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "SingleWallShelf",
+    "displayName": "Single Wall Shelf",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "SmallLocker",
+    "displayName": "Wall Locker",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "SmallStorage",
+    "displayName": "Waterproof Locker",
+    "techGroup": "Machines",
+    "techCategory": "Machines",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "SolarPanel",
+    "displayName": "Solar Panel",
+    "techGroup": "ExteriorModules",
+    "techCategory": "ExteriorModule",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Spadefish",
+    "displayName": "Spadefish",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "SpecialHullPlate",
+    "displayName": "Special Hull Plate",
+    "techGroup": "Miscellaneous",
+    "techCategory": "MiscHullplates",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "SpecimenAnalyzer",
+    "displayName": "Specimen Analyzer",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Spinefish",
+    "displayName": "Spinefish",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "Spotlight",
+    "displayName": "Spotlight",
+    "techGroup": "ExteriorModules",
+    "techCategory": "ExteriorLight",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "StalkerTooth",
+    "displayName": "Stalker Teeth",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "StarshipCargoCrate",
+    "displayName": "Starship Cargo Crate",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "StarshipChair",
+    "displayName": "Swivel Chair",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "StarshipChair2",
+    "displayName": "Office Chair",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "StarshipChair3",
+    "displayName": "Command Chair",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "StarshipCircuitBox",
+    "displayName": "Starship Circuit Box",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "StarshipDesk",
+    "displayName": "Desk",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "StarshipMonitor",
+    "displayName": "Starship Monitor",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "StasisRifle",
+    "displayName": "Stasis Rifle",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "Stillsuit",
+    "displayName": "Stillsuit",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "Sulphur",
+    "displayName": "Crystalline Sulfur",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "SwimChargeFins",
+    "displayName": "Swim Charge Fins",
+    "techGroup": "Workbench",
+    "techCategory": "Workbench",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "Tank",
+    "displayName": "Standard O₂ Tank",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Techlight",
+    "displayName": "Floodlight",
+    "techGroup": "ExteriorModules",
+    "techCategory": "ExteriorLight",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Terraformer",
+    "displayName": "Terraformer",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "ThermalPlant",
+    "displayName": "Thermal Plant",
+    "techGroup": "ExteriorModules",
+    "techCategory": "ExteriorModule",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "Thermometer",
+    "displayName": "Thermometer",
+    "techGroup": "Personal",
+    "techCategory": "Equipment",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Titanium",
+    "displayName": "Titanium",
+    "techGroup": "Resources",
+    "techCategory": "BasicMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "TitaniumIngot",
+    "displayName": "Titanium Ingot",
+    "techGroup": "Resources",
+    "techCategory": "BasicMaterials",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Transfuser",
+    "displayName": "Transfuser",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Trashcans",
+    "displayName": "Trash Can",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "TreeMushroomPiece",
+    "displayName": "Fungal Sample",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "UltraGlideFins",
+    "displayName": "Ultra Glide Fins",
+    "techGroup": "Workbench",
+    "techCategory": "Workbench",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "UraniniteCrystal",
+    "displayName": "Uraninite Crystal",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "VehicleArmorPlating",
+    "displayName": "Hull Reinforcement",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "VehicleHullModule1",
+    "displayName": "Seamoth Depth Module MK1",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "VehicleHullModule2",
+    "displayName": "Seamoth Depth Module MK2",
+    "techGroup": "Workbench",
+    "techCategory": "Workbench",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "VehicleHullModule3",
+    "displayName": "Seamoth Depth Module MK3",
+    "techGroup": "Workbench",
+    "techCategory": "Workbench",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "VehiclePowerUpgradeModule",
+    "displayName": "Engine Efficiency Module",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "VehicleStorageModule",
+    "displayName": "Storage Module",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": true
+  },
+  {
+    "id": "VendingMachine",
+    "displayName": "Vending Machine",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "WallShelves",
+    "displayName": "Wall Shelves",
+    "techGroup": "Miscellaneous",
+    "techCategory": "Misc",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Welder",
+    "displayName": "Repair Tool",
+    "techGroup": "Personal",
+    "techCategory": "Tools",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "WhirlpoolTorpedo",
+    "displayName": "Whirlpool Torpedo",
+    "techGroup": "VehicleUpgrades",
+    "techCategory": "VehicleUpgrades",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "WhiteMushroom",
+    "displayName": "Deep Shroom",
+    "techGroup": null,
+    "techCategory": null,
+    "craftable": false,
+    "isBlueprint": false
+  },
+  {
+    "id": "WiringKit",
+    "displayName": "Wiring Kit",
+    "techGroup": "Resources",
+    "techCategory": "Electronics",
+    "craftable": true,
+    "isBlueprint": false
+  },
+  {
+    "id": "Workbench",
+    "displayName": "Modification Station",
+    "techGroup": "InteriorModules",
+    "techCategory": "InteriorModule",
+    "craftable": true,
+    "isBlueprint": true
+  }
+]

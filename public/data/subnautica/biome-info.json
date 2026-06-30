@@ -1,0 +1,317 @@
+{
+  "blood kelp zone": {
+    "title": "Blood Kelp Zone",
+    "depthRange": "150–675 m (Trench); 200–580 m (Northern)",
+    "harvestingNodes": [
+      "Shale Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Destroyed Lifepod (Northern)",
+      "Blood Kelp Sanctuary (Northern)",
+      "Large Wreck (Trench)"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Blood_Kelp_Zone",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1b/BloodKelpZoneNorthTrue.png",
+    "blurb": "A dark, deep biome dominated by towering blood kelp and bioluminescent flora, home to Crabsquids and resources needed for advanced fabrication."
+  },
+  "bulb zone": {
+    "title": "Bulb Zone",
+    "depthRange": "140–480 m",
+    "harvestingNodes": [
+      "Sandstone Outcrop",
+      "Shale Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Bulb Zone Arch Cache",
+      "Destroyed Lifepod",
+      "Large Wrecks (2)",
+      "Lava Geysers (3)"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Bulb_Zone",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/ba/BulbZoneTrue.png",
+    "blurb": "A mid-depth biome named for its enormous glowing bulb bush plants, patrolled by aggressive Sand Sharks and Ampeels."
+  },
+  "crag field": {
+    "title": "Crag Field",
+    "depthRange": "125–460 m",
+    "harvestingNodes": [
+      "Limestone Outcrop",
+      "Sandstone Outcrop",
+      "Shale Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Crag Field Arch Cache",
+      "Destroyed Lifepod"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Crag_Field",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f1/Crag_Field_Biome.png",
+    "blurb": "A rugged biome of jagged rock spires and crags bridging the Kelp Forest and the Dunes, scattered with mineral outcrops."
+  },
+  "crash zone": {
+    "title": "Crash Zone",
+    "depthRange": "0–370 m",
+    "harvestingNodes": [
+      "Limestone Outcrop",
+      "Sandstone Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Aurora",
+      "Destroyed Lifepod"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Crash_Zone",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/6c/CrashZoneTrue.png",
+    "blurb": "The debris field surrounding the crashed Aurora, littered with wreckage and prowled by multiple Reaper Leviathans."
+  },
+  "crashed ship": {
+    "title": "Crashed Ship",
+    "depthRange": null,
+    "harvestingNodes": [],
+    "pointsOfInterest": [],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Aurora",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/db/Poster_Aurora_Full.png",
+    "blurb": "The crashed Aurora starship and its immediate surroundings; its interior becomes accessible after repairing the drive core and holds valuable upgrades and story logs."
+  },
+  "dunes": {
+    "title": "Dunes",
+    "depthRange": "65–400 m",
+    "harvestingNodes": [
+      "Limestone Outcrop",
+      "Sandstone Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Alien Vent Entrance Point",
+      "Dunes Sanctuary",
+      "Giant Sinkhole",
+      "Large Wrecks (3)",
+      "Meteor Crater",
+      "Thermal Vents (9)"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Dunes",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/8e/Dunes_Biome.png",
+    "blurb": "A vast, sandy expanse of rolling dunes patrolled by several Reaper Leviathans, hiding mineral deposits and a sunken wreck."
+  },
+  "floating island": {
+    "title": "Floating Island",
+    "depthRange": "Above sea level",
+    "harvestingNodes": [],
+    "pointsOfInterest": [
+      "Degasi Seabases (3)",
+      "Floating Island Arch Cache"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Floating_Island",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/13/FloatingIsland1.jpg",
+    "blurb": "A large landmass kept aloft by gas-filled pods, hosting lush vegetation, abandoned Degasi seabases, and an above-water habitat-building spot."
+  },
+  "grand reef": {
+    "title": "Grand Reef",
+    "depthRange": "150–480 m",
+    "harvestingNodes": [
+      "Limestone Outcrop",
+      "Sandstone Outcrop",
+      "Shale Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Alien Vent Entrance Point",
+      "Large Wrecks (2)",
+      "Thermal Vents (5)"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Grand_Reef",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/10/Grand_Reef_Biome.png",
+    "blurb": "A deep, dark biome of towering cliffs and brightly colored coral, home to one of the Degasi seabases and roaming Ghost Leviathans."
+  },
+  "grassy plateaus": {
+    "title": "Grassy Plateaus",
+    "depthRange": "50–170 m",
+    "harvestingNodes": [
+      "Limestone Outcrop",
+      "Sandstone Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Destroyed Lifepods (2)",
+      "Large Wrecks (5)",
+      "Small Wrecks (6)"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Grassy_Plateaus",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/bf/Grassy_Plateaus_Biome.png",
+    "blurb": "Gently rolling plains carpeted in blood grass and dotted with coral, bordering the Safe Shallows and home to Stalkers and small wrecks."
+  },
+  "inactive lava zone": {
+    "title": "Inactive Lava Zone",
+    "depthRange": "900–1300 m",
+    "harvestingNodes": [
+      "Shale Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Alien Thermal Plant",
+      "Lava Castle"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Inactive_Lava_Zone",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/3d/Lava_9.gif",
+    "blurb": "A scorching deep biome of cooled lava and magma surrounding the Primary Containment Facility, patrolled by the Sea Dragon Leviathan."
+  },
+  "jellyshroom caves": {
+    "title": "Jellyshroom Caves",
+    "depthRange": "180–300 m",
+    "harvestingNodes": [
+      "Shale Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Degasi Seabase"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Jellyshroom_Cave",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1c/2016-02-07_00009.jpg",
+    "blurb": "A cavern biome glowing with giant jellyshroom mushrooms, hiding the first Degasi seabase and the dangerous Crabsnakes."
+  },
+  "kelp forest": {
+    "title": "Kelp Forest",
+    "depthRange": "0–160 m",
+    "harvestingNodes": [
+      "Limestone Outcrop",
+      "Sandstone Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Destroyed Lifepod",
+      "Large Wrecks (2)"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Kelp_Forest",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/76/KelpForestTrue.png",
+    "blurb": "An arctic kelp forest of towering creepvine sheltering fauna and harvestable resources."
+  },
+  "lava lakes": {
+    "title": "Lava Lakes",
+    "depthRange": "1300–1500 m",
+    "harvestingNodes": [],
+    "pointsOfInterest": [
+      "Primary Containment Facility"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Lava_Lakes",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/56/ALZ1.jpg",
+    "blurb": "The deepest biome, a molten chamber holding the alien Primary Containment Facility and the giant Sea Emperor Leviathan."
+  },
+  "lost river": {
+    "title": "Lost River",
+    "depthRange": "550–1000 m",
+    "harvestingNodes": [
+      "Limestone Outcrop",
+      "Sandstone Outcrop",
+      "Shale Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Disease Research Facility",
+      "Gargantuan Fossil",
+      "Ghost Forest Arch Cache",
+      "Lost River Laboratory"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Lost_River",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/ca/Lost_RIver_Infobox_PIc.png",
+    "blurb": "A haunting deep biome of ghostly bioluminescence and brine rivers, strewn with giant skeletons and leading down to the lava zones."
+  },
+  "mountain island": {
+    "title": "Mountain Island",
+    "depthRange": "Above sea level",
+    "harvestingNodes": [
+      "Shale Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Mountain Island Arch Cache",
+      "Quarantine Enforcement Platform"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Mountain_Island",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d1/MountainIslandHeaderImage.png",
+    "blurb": "A mountainous island concealing an Alien Thermal Plant and guarded by the Quarantine Enforcement Platform that downed the Aurora."
+  },
+  "mountains": {
+    "title": "Mountains",
+    "depthRange": "0–500 m",
+    "harvestingNodes": [
+      "Sandstone Outcrop",
+      "Shale Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Alien Arch Platform",
+      "Alien Vent Entrance Point",
+      "Large Wrecks (2)",
+      "Thermal Vents (10)"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Mountains",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/34/Mountains_Biome.png",
+    "blurb": "An underwater biome of steep peaks rising toward the Mountain Island, patrolled by a Reaper Leviathan."
+  },
+  "mushroom forest": {
+    "title": "Mushroom Forest",
+    "depthRange": "75–250 m (Northwestern); 125–200 m (Northeastern)",
+    "harvestingNodes": [
+      "Limestone Outcrop",
+      "Purple Pinecone",
+      "Sandstone Outcrop",
+      "Shale Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Alien Vent Entrance Point (Northeastern)",
+      "Destroyed Lifepod (Northwestern)",
+      "Large Wreck (Northwestern)",
+      "Mushroom Forest Arch Cache (Northwestern)"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Mushroom_Forest",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e2/MushroomEastTrue.png",
+    "blurb": "A biome of giant mushroom-like trees with sprawling fungal canopies, rich in resource outcrops and dotted with wrecks and Degasi clues."
+  },
+  "safe shallows": {
+    "title": "Safe Shallows",
+    "depthRange": "0–80 m",
+    "harvestingNodes": [
+      "Limestone Outcrop",
+      "Sandstone Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Large Wrecks (2)",
+      "Lava Geysers (2)",
+      "Lifepod 5",
+      "Small Wrecks (7)"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Safe_Shallows",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e5/SafeShallowsTrue.png",
+    "blurb": "The shallow, sunlit starting biome teeming with harmless fauna, coral, and the basic resources needed to begin survival."
+  },
+  "sea treader path": {
+    "title": "Sea Treader Path",
+    "depthRange": null,
+    "harvestingNodes": [],
+    "pointsOfInterest": [],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Sea_Treader%27s_Path",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d9/STPTrue.png",
+    "blurb": "A trail of churned seabed left by the migrating Sea Treader Leviathans, whose passing unearths shale and other resource outcrops."
+  },
+  "sparse reef": {
+    "title": "Sparse Reef",
+    "depthRange": "40–310 m",
+    "harvestingNodes": [
+      "Limestone Outcrop",
+      "Shale Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Alien Vent Entrance Point"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Sparse_Reef",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/36/Sparse_Reef_Biome.png",
+    "blurb": "A relatively barren reef of rocky pillars and scattered coral, dotted with mineral outcrops and small wrecks."
+  },
+  "underwater islands": {
+    "title": "Underwater Islands",
+    "depthRange": "35–500 m",
+    "harvestingNodes": [
+      "Limestone Outcrop",
+      "Sandstone Outcrop",
+      "Shale Outcrop"
+    ],
+    "pointsOfInterest": [
+      "Alien Vent Entrance Point",
+      "Large Wreck",
+      "Lava Geysers (8)",
+      "Thermal Vents (1)"
+    ],
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Underwater_Islands",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/9d/UnderIslandsInfobox.png",
+    "blurb": "A surreal biome of massive islands floating in the water column, suspended above the deep and rich in resources."
+  }
+}

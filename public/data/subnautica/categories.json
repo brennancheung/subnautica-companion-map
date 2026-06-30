@@ -1,0 +1,162 @@
+{
+  "groups": [
+    {
+      "id": 690,
+      "title": "Locations",
+      "color": "#1B5575",
+      "order": 10,
+      "categories": [
+        {
+          "id": 3082,
+          "title": "Abandoned Base",
+          "icon": "abandoned_base",
+          "order": 1,
+          "count": 5
+        },
+        {
+          "id": 3083,
+          "title": "Alien Structure",
+          "icon": "alien_structure",
+          "order": 1,
+          "count": 23
+        },
+        {
+          "id": 3078,
+          "title": "Cave Entrance",
+          "icon": "cave_entrance",
+          "order": 1,
+          "count": 4
+        },
+        {
+          "id": 3081,
+          "title": "Lifepod",
+          "icon": "lifepod",
+          "order": 1,
+          "count": 10
+        },
+        {
+          "id": 3076,
+          "title": "Point of Interest",
+          "icon": "point_of_interest",
+          "order": 1,
+          "count": 6
+        },
+        {
+          "id": 3079,
+          "title": "Thermal Activity",
+          "icon": "thermal_activity",
+          "order": 1,
+          "count": 42
+        },
+        {
+          "id": 3104,
+          "title": "Transition",
+          "icon": "transition",
+          "order": 1,
+          "count": 26
+        },
+        {
+          "id": 3080,
+          "title": "Wreck",
+          "icon": "wreck",
+          "order": 1,
+          "count": 24
+        }
+      ]
+    },
+    {
+      "id": 692,
+      "title": "Biological",
+      "color": "#C65F33",
+      "order": 10,
+      "categories": [
+        {
+          "id": 3087,
+          "title": "Carnivore",
+          "icon": "carnivore",
+          "order": 1,
+          "count": 49
+        },
+        {
+          "id": 3090,
+          "title": "Egg",
+          "icon": "egg",
+          "order": 1,
+          "count": 5
+        },
+        {
+          "id": 3088,
+          "title": "Herbivore",
+          "icon": "herbivore",
+          "order": 1,
+          "count": 4
+        },
+        {
+          "id": 3089,
+          "title": "Leviathan",
+          "icon": "leviathon",
+          "order": 1,
+          "count": 34
+        }
+      ]
+    },
+    {
+      "id": 693,
+      "title": "Tech",
+      "color": "#3BA4C5",
+      "order": 10,
+      "categories": [
+        {
+          "id": 3093,
+          "title": "Data Box",
+          "icon": "data_box",
+          "order": 1,
+          "count": 49
+        },
+        {
+          "id": 3099,
+          "title": "Electronics",
+          "icon": "electronics",
+          "order": 1,
+          "count": 10
+        },
+        {
+          "id": 3092,
+          "title": "Fragment",
+          "icon": "fragment",
+          "order": 1,
+          "count": 77
+        },
+        {
+          "id": 3095,
+          "title": "Upgrade Module",
+          "icon": "upgrade_module",
+          "order": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": 694,
+      "title": "Communications",
+      "color": "#F3AA2C",
+      "order": 10,
+      "categories": [
+        {
+          "id": 3105,
+          "title": "Data Terminal",
+          "icon": "data_terminal",
+          "order": 1,
+          "count": 19
+        },
+        {
+          "id": 3100,
+          "title": "PDA",
+          "icon": "pda",
+          "order": 1,
+          "count": 53
+        }
+      ]
+    }
+  ]
+}

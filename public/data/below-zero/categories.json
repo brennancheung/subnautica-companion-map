@@ -1,0 +1,206 @@
+{
+  "groups": [
+    {
+      "id": 700,
+      "title": "Locations",
+      "color": "#1B5575",
+      "order": 10,
+      "categories": [
+        {
+          "id": 3122,
+          "title": "Alien Structure",
+          "icon": "alien_structure",
+          "order": 1,
+          "count": 25
+        },
+        {
+          "id": 3145,
+          "title": "Alterra Structure",
+          "icon": "abandoned_base",
+          "order": 1,
+          "count": 31
+        },
+        {
+          "id": 3117,
+          "title": "Cave Entrance",
+          "icon": "cave_entrance",
+          "order": 1,
+          "count": 73
+        },
+        {
+          "id": 3115,
+          "title": "Point of Interest",
+          "icon": "point_of_interest",
+          "order": 1,
+          "count": 28
+        },
+        {
+          "id": 3118,
+          "title": "Thermal Activity",
+          "icon": "thermal_activity",
+          "order": 1,
+          "count": 64
+        },
+        {
+          "id": 3143,
+          "title": "Transition",
+          "icon": "transition",
+          "order": 1,
+          "count": 22
+        },
+        {
+          "id": 3119,
+          "title": "Wreck",
+          "icon": "wreck",
+          "order": 1,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": 701,
+      "title": "Raw Materials",
+      "color": "#3EA892",
+      "order": 10,
+      "categories": [
+        {
+          "id": 3125,
+          "title": "Edible",
+          "icon": "edible",
+          "order": 1,
+          "count": 13
+        },
+        {
+          "id": 3123,
+          "title": "Resource Deposit",
+          "icon": "resource_deposit",
+          "order": 1,
+          "count": 77
+        }
+      ]
+    },
+    {
+      "id": 702,
+      "title": "Biological",
+      "color": "#C65F33",
+      "order": 10,
+      "categories": [
+        {
+          "id": 3126,
+          "title": "Carnivore",
+          "icon": "carnivore",
+          "order": 1,
+          "count": 28
+        },
+        {
+          "id": 3129,
+          "title": "Egg",
+          "icon": "egg",
+          "order": 1,
+          "count": 6
+        },
+        {
+          "id": 3128,
+          "title": "Leviathan",
+          "icon": "leviathon",
+          "order": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": 703,
+      "title": "Tech",
+      "color": "#3BA4C5",
+      "order": 10,
+      "categories": [
+        {
+          "id": 3132,
+          "title": "Data Box",
+          "icon": "data_box",
+          "order": 1,
+          "count": 18
+        },
+        {
+          "id": 3138,
+          "title": "Electronics",
+          "icon": "electronics",
+          "order": 1,
+          "count": 25
+        },
+        {
+          "id": 3135,
+          "title": "Equipment",
+          "icon": "equipment",
+          "order": 1,
+          "count": 20
+        },
+        {
+          "id": 3131,
+          "title": "Fragment",
+          "icon": "fragment",
+          "order": 1,
+          "count": 67
+        },
+        {
+          "id": 3146,
+          "title": "Jukebox Disk",
+          "icon": "transmission",
+          "order": 1,
+          "count": 9
+        },
+        {
+          "id": 3137,
+          "title": "Material",
+          "icon": "material",
+          "order": 1,
+          "count": 5
+        },
+        {
+          "id": 3136,
+          "title": "Tool",
+          "icon": "tool",
+          "order": 1,
+          "count": 9
+        },
+        {
+          "id": 3134,
+          "title": "Upgrade Module",
+          "icon": "upgrade_module",
+          "order": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": 704,
+      "title": "Communications",
+      "color": "#F3AA2C",
+      "order": 10,
+      "categories": [
+        {
+          "id": 3139,
+          "title": "PDA",
+          "icon": "pda",
+          "order": 1,
+          "count": 66
+        }
+      ]
+    },
+    {
+      "id": 705,
+      "title": "Other",
+      "color": "#7C9FA5",
+      "order": 10,
+      "categories": [
+        {
+          "id": 3141,
+          "title": "Other",
+          "icon": "other",
+          "order": 1,
+          "count": 4
+        }
+      ]
+    }
+  ]
+}

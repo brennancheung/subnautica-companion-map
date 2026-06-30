@@ -1,0 +1,224 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #06141f;
+  --bg-panel: #0c2030;
+  --bg-panel-2: #102a3c;
+  --border: #1c3d52;
+  --text: #d7e8f2;
+  --text-dim: #7fa3b8;
+  --accent: #2dd4e8;
+  --accent-2: #19f3bc;
+  --warn: #f5a623;
+  --danger: #ef5a6f;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--bg-panel);
+  --color-panel2: var(--bg-panel-2);
+  --color-edge: var(--border);
+  --color-ink: var(--text);
+  --color-dim: var(--text-dim);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  overflow: hidden;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+/* ---------- Leaflet overrides (dark) ---------- */
+.leaflet-container {
+  background: #04101a;
+  font-family: inherit;
+  outline: none;
+}
+.leaflet-bar a,
+.leaflet-control-zoom a {
+  background: var(--bg-panel);
+  color: var(--text);
+  border-color: var(--border);
+}
+.leaflet-bar a:hover {
+  background: var(--bg-panel-2);
+}
+.leaflet-control-attribution {
+  background: rgba(6, 20, 31, 0.7) !important;
+  color: var(--text-dim) !important;
+}
+.leaflet-control-attribution a {
+  color: var(--accent) !important;
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: var(--bg-panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+.leaflet-popup-content {
+  margin: 10px 12px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.leaflet-popup-close-button {
+  color: var(--text-dim) !important;
+}
+
+.poi-tooltip {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+/* ---------- Custom teardrop pin markers ---------- */
+.poi-pin {
+  background: none;
+  border: none;
+}
+.poi-pin .pin-svg {
+  display: block;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.55));
+  transition: transform 0.12s ease;
+  transform-origin: 50% 100%;
+}
+.poi-pin:hover .pin-svg {
+  transform: scale(1.18);
+}
+.poi-pin.is-found {
+  opacity: 0.4;
+}
+.poi-pin.is-found .pin-svg {
+  filter: grayscale(0.55) drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5));
+}
+.poi-pin.is-selected {
+  z-index: 1000 !important;
+}
+.poi-pin.is-selected .pin-svg {
+  transform: scale(1.34);
+  filter: drop-shadow(0 0 5px var(--accent)) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.6));
+}
+@keyframes pinPulse {
+  0%, 100% { filter: drop-shadow(0 0 2px var(--accent-2)) drop-shadow(0 2px 3px rgba(0, 0, 0, 0.6)); }
+  50% { filter: drop-shadow(0 0 8px var(--accent-2)) drop-shadow(0 2px 3px rgba(0, 0, 0, 0.6)); }
+}
+.poi-pin.is-tracked,
+.poi-pin.is-highlight {
+  z-index: 900 !important;
+}
+.poi-pin.is-tracked .pin-svg,
+.poi-pin.is-highlight .pin-svg {
+  animation: pinPulse 1.4s ease-in-out infinite;
+}
+
+/* ---------- Biome polygon labels ---------- */
+.biome-label {
+  background: none !important;
+  border: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  overflow: visible;
+}
+.biome-label .bl {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #eef8ff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 0 6px rgba(0, 0, 0, 0.8);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ---------- Rich spawn-point tooltip (tracked locations) ---------- */
+.leaflet-tooltip.spawn-tip {
+  padding: 0;
+  background: var(--bg-panel);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 210px;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.6);
+  white-space: normal;
+}
+.spawn-tip .st-img {
+  display: block;
+  width: 210px;
+  height: 96px;
+  object-fit: cover;
+  background: var(--bg-panel-2);
+}
+.spawn-tip .st-body {
+  padding: 6px 9px 8px;
+}
+.spawn-tip .st-title {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text);
+}
+.spawn-tip .st-wreck {
+  font-size: 11px;
+  color: var(--accent);
+  margin-top: 1px;
+}
+.spawn-tip .st-sub {
+  font-size: 10.5px;
+  color: var(--text-dim);
+  margin-top: 1px;
+}
+.leaflet-tooltip.spawn-tip::before {
+  border-top-color: var(--accent) !important;
+  border-bottom-color: var(--accent) !important;
+}
+
+/* utility */
+.panel-scroll {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.btn {
+  border: 1px solid var(--border);
+  background: var(--bg-panel-2);
+  color: var(--text);
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.12s, border-color 0.12s;
+}
+.btn:hover {
+  background: #16384c;
+  border-color: var(--accent);
+}
+.btn-accent {
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  border-color: var(--accent);
+  color: var(--accent);
+}
