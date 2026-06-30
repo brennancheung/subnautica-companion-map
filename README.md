@@ -1,5 +1,7 @@
 # Subnautica Companion Map
 
+**▶ Live demo: [subnautica-map.vercel.app](https://subnautica-map.vercel.app)**
+
 A fast, single-player companion map for **Subnautica** and **Subnautica: Below Zero**.
 Every wreck, fragment, databox, PDA, leviathan, and resource on an interactive map — with
 a **blueprint tracker**, **crafting recipes**, a **progression guide**, a **biome encyclopedia**,
