@@ -130,4 +130,12 @@ Subnautica is a trademark of Unknown Worlds Entertainment; this project is not a
 endorsed by them, Map Genie, or subnautica​map.io. If you own any of the above and would like the
 bundled data or assets removed, please open an issue.
 
-The original code in this repository is provided as-is for personal use.
+## License
+
+The **original source code** in this repository is licensed under the [MIT License](LICENSE).
+
+MIT covers the code only. It does **not** cover the bundled data in `public/data/` or the third-party
+marker/biome assets, which are not mine to relicense — those remain under their respective sources'
+terms (see **Data sources & attribution** above): Map Genie's content is proprietary; wiki-derived text
+and biome photos are CC-BY-SA; the recipe extractor is MIT. If you reuse this project, keep the code's
+MIT notice and respect each data source's terms (and attribution) for anything under `public/data/`.
