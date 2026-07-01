@@ -324,6 +324,37 @@ function FlyController() {
   return null;
 }
 
+/**
+ * Clicking empty water (outside every biome) clears the current selection and
+ * closes its right panel. Leaflet routes clicks on interactive layers (biome
+ * fills, markers) away from the map's own "click", so this mostly fires on bare
+ * tiles — but the `biomeAt` guard keeps it correct regardless.
+ */
+function MapClickController() {
+  const map = useMap();
+  const biomeGeo = useStore((s) => s.biomeGeo);
+  const selectBiome = useStore((s) => s.selectBiome);
+  const selectPoi = useStore((s) => s.selectPoi);
+  const setRightPanel = useStore((s) => s.setRightPanel);
+
+  useEffect(() => {
+    const onClick = (e: L.LeafletMouseEvent) => {
+      const b = biomeAt(biomeGeo, e.latlng.lat, e.latlng.lng);
+      if (b) return; // inside a biome — its polygon click handles selection
+      selectBiome(null);
+      selectPoi(null);
+      const panel = useStore.getState().rightPanel;
+      if (panel === "detail" || panel === "biome" || panel === "entity") setRightPanel(null);
+    };
+    map.on("click", onClick);
+    return () => {
+      map.off("click", onClick);
+    };
+  }, [map, biomeGeo, selectBiome, selectPoi, setRightPanel]);
+
+  return null;
+}
+
 export default function MapView() {
   const game = useStore((s) => s.game);
   const mapConfig = useStore((s) => s.mapConfig);
@@ -356,6 +387,7 @@ export default function MapView() {
       <PoiLayer />
       <HoverController />
       <FlyController />
+      <MapClickController />
     </MapContainer>
   );
 }

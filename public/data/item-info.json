@@ -1,0 +1,3010 @@
+{
+  "accumulator": {
+    "blurb": null,
+    "displayName": "Accumulator",
+    "image": null,
+    "key": "accumulator",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cut_Content"
+  },
+  "acid mushroom": {
+    "blurb": "Acid Mushrooms are a hazardous species of flora. They are used as a raw material to manufacture Batteries.",
+    "displayName": "Acid Mushroom",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/11/Acid_Mushroom_Flora.png/revision/latest/scale-to-width-down/400?cb=20151018170635",
+    "key": "acid mushroom",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Acid_Mushroom"
+  },
+  "advanced wiring kit": {
+    "blurb": "The Advanced Wiring Kit is a crafted item in the electronics tree of the Fabricator. Advanced Wiring Kits can only be crafted after the player has crafted a Computer Chip.",
+    "displayName": "Advanced Wiring Kit",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/92/Advanced_Wiring_Kit.png/revision/latest?cb=20190425010909",
+    "key": "advanced wiring kit",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Advanced_Wiring_Kit_(Subnautica)"
+  },
+  "aerogel": {
+    "blurb": "Aerogel is a very light, porous gel in which the liquid component of the gel has been replaced with a gas. This results in a substance with incredible heat insulation.",
+    "displayName": "Aerogel",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/66/Aerogel.png/revision/latest?cb=20260501093124",
+    "key": "aerogel",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Aerogel_(Subnautica)"
+  },
+  "air bladder": {
+    "blurb": "The Air Bladder is a tool crafted with the Fabricator.",
+    "displayName": "Air Bladder",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/86/Air_Bladder.png/revision/latest?cb=20190425040252",
+    "key": "air bladder",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Air_Bladder_(Subnautica)"
+  },
+  "alien containment": {
+    "blurb": "The Alien Containment is a large, cylindrical aquarium which can be filled with Fauna that have been caught or hatched by the player. It is built using the Habitat Builder only inside the center of a Multipurpose Room or a Large Room.",
+    "displayName": "Alien Containment",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/63/Alien_Containment.png/revision/latest?cb=20190425043809",
+    "key": "alien containment",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Alien_Containment_(Subnautica)"
+  },
+  "amoeboid": {
+    "blurb": "The Amoeboid is a passive, immobile fauna species that dwells exclusively in the Lost River, found abundantly in almost all areas of it, usually in groups. Amoeboids cannot be interacted with, although they can be scanned or grabbed with a propulsion cannon.",
+    "displayName": "Amoeboid",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e0/Amoeboid_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170912205819",
+    "key": "amoeboid",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Amoeboid"
+  },
+  "ampeel": {
+    "blurb": "Ampeels are an aggressive fauna species found dwelling in the Bulb Zone and the Blood Kelp Zone, as individuals or in small groups of two to four, or maybe even five if you are unlucky enough.",
+    "displayName": "Ampeel",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/9e/Ampeel_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170219234749",
+    "key": "ampeel",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ampeel"
+  },
+  "an unusual doll": {
+    "blurb": "An Unusual Doll is a scannable Miscellaneous Item found in Lifepod 7, having been one of the oddities created by the Lifepod's malfunctioning Fabricator. The player can scan the Unusual Doll, allowing them to create one using the Habitat Builder in their base.",
+    "displayName": "An Unusual Doll",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/39/Markiplier_Doll.png/revision/latest?cb=20170715162803",
+    "key": "an unusual doll",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/An_Unusual_Doll"
+  },
+  "an unusual doll 2": {
+    "blurb": null,
+    "displayName": "An Unusual Doll 2",
+    "image": null,
+    "key": "an unusual doll 2",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/An_Unusual_Doll_2"
+  },
+  "ancient floater": {
+    "blurb": "Ancient Floaters are very old Floaters found attached to the Floating Island and Underwater Islands, creating these unique environments by suspending the huge masses of rock in place. Ancient Floaters are noninteractive and are flatter than their smaller kin.",
+    "displayName": "Ancient Floater",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1c/Ancient_Floater_Fauna.png/revision/latest/scale-to-width-down/400?cb=20201213224200",
+    "key": "ancient floater",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ancient_Floater"
+  },
+  "aquarium": {
+    "blurb": "The Aquarium is an Appliance that can be built inside the Cyclops or a Seabase module using a Habitat Builder.",
+    "displayName": "Aquarium",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e1/Aquarium.png/revision/latest?cb=20260501105354",
+    "key": "aquarium",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Aquarium_(Subnautica)"
+  },
+  "arctic peeper": {
+    "blurb": "The Arctic Peeper is a passive fauna species Subnautica: Below Zero.",
+    "displayName": "Arctic Peeper",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/2/2e/Arctic_Peeper_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210806153146",
+    "key": "arctic peeper",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Arctic_Peeper"
+  },
+  "arctic ray": {
+    "blurb": "The Arctic Ray is a mid-sized predatory fauna species. It only preys on small fish and is therefore passive towards the player.",
+    "displayName": "Arctic Ray",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/3f/Arctic_Ray_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210806153354",
+    "key": "arctic ray",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Arctic_Ray"
+  },
+  "argentite outcrop": {
+    "blurb": "The Argentite Outcrop is a Harvesting Node that contains the raw materials Titanium and Silver Ore.",
+    "displayName": "Argentite Outcrop",
+    "image": null,
+    "key": "argentite outcrop",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Argentite_Outcrop"
+  },
+  "arrow ray": {
+    "blurb": "The Arrow Ray is a small fauna species.",
+    "displayName": "Arrow Ray",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/fc/Arrow_Ray_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210806155346",
+    "key": "arrow ray",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Arrow_Ray"
+  },
+  "bar table": {
+    "blurb": "The Bar Table is a Miscellaneous Item that can be constructed inside the Cyclops or a Seabase module using the Habitat Builder.",
+    "displayName": "Bar Table",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/fd/Bar_Table.png/revision/latest?cb=20190425044533",
+    "key": "bar table",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Bar_Table_(Subnautica)"
+  },
+  "base corridor": {
+    "blurb": null,
+    "displayName": "Base Corridor",
+    "image": null,
+    "key": "base corridor",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Base_Corridor"
+  },
+  "base corridor glass": {
+    "blurb": null,
+    "displayName": "Base Corridor Glass",
+    "image": null,
+    "key": "base corridor glass",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Base_Corridor_Glass"
+  },
+  "base door": {
+    "blurb": null,
+    "displayName": "Base Door",
+    "image": null,
+    "key": "base door",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Base_Door"
+  },
+  "base wall": {
+    "blurb": null,
+    "displayName": "Base Wall",
+    "image": null,
+    "key": "base wall",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Base_Wall"
+  },
+  "base-attached air pump": {
+    "blurb": null,
+    "displayName": "Base-attached Air Pump",
+    "image": null,
+    "key": "base-attached air pump",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Pipes"
+  },
+  "basic double bed": {
+    "blurb": null,
+    "displayName": "Basic Double Bed",
+    "image": null,
+    "key": "basic double bed",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Beds"
+  },
+  "basic plant pot": {
+    "blurb": null,
+    "displayName": "Basic Plant Pot",
+    "image": null,
+    "key": "basic plant pot",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Plant_Pots"
+  },
+  "battery": {
+    "blurb": "Batteries are electronic items crafted using a Fabricator.",
+    "displayName": "Battery",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/6d/Battery.png/revision/latest?cb=20260501105410",
+    "key": "battery",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Battery_(Subnautica)"
+  },
+  "battery charger": {
+    "blurb": "The Battery Charger is an Appliance that recharges Batteries. It can be built using the Habitat Builder and placed in a Cyclops or a Seabase module.",
+    "displayName": "Battery Charger",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b8/Battery_Charger.png/revision/latest?cb=20190425044025",
+    "key": "battery charger",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Battery_Charger_(Subnautica)"
+  },
+  "beacon": {
+    "blurb": "A Beacon is a deployable tool that is crafted by using the Fabricator. It requires a blueprint to be crafted, which can be unlocked by scanning its Fragments.",
+    "displayName": "Beacon",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b3/Beacon.png/revision/latest?cb=20260501105415",
+    "key": "beacon",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Beacon_(Subnautica)"
+  },
+  "bench": {
+    "blurb": "The Bench is a Miscellaneous Item which can be constructed with the Habitat Builder. It allows the player to rest, stopping Food & Water level depletion.",
+    "displayName": "Bench",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f7/Bench.png/revision/latest?cb=20260501093301",
+    "key": "bench",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Bench_(Subnautica)"
+  },
+  "benzene": {
+    "blurb": "Benzene is a solvent and an oil source crafted with the Fabricator. The player can only craft this item after they have learned its blueprint by picking up Blood Oil.",
+    "displayName": "Benzene",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/9b/Benzene.png/revision/latest?cb=20260501105419",
+    "key": "benzene",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Benzene_(Subnautica)"
+  },
+  "bikeman hull plate": {
+    "blurb": null,
+    "displayName": "Bikeman Hull Plate",
+    "image": null,
+    "key": "bikeman hull plate",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Bikeman_Hull_Plate"
+  },
+  "bioreactor": {
+    "blurb": "The Bioreactor is constructed with the Habitat Builder and composts organic matter into Energy. It has a 4&times;4 inventory grid to place organic items into, and items placed inside it cannot be removed once placed.",
+    "displayName": "Bioreactor",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1e/Bioreactor.png/revision/latest?cb=20260501105432",
+    "key": "bioreactor",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Bioreactor_(Subnautica)"
+  },
+  "biter": {
+    "blurb": "Biters are a small, aggressive fauna species, mostly dwelling in the Grassy Plateaus, Mountains, and the Jellyshroom Cave.",
+    "displayName": "Biter",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/bd/Biter_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170911163756",
+    "key": "biter",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Biter"
+  },
+  "bladderfish": {
+    "blurb": "The Bladderfish is a small, passive fauna species. It can be caught and is edible, mostly populating in the Safe Shallows and the Grand Reef.",
+    "displayName": "Bladderfish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f4/Bladderfish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20150920111323",
+    "key": "bladderfish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Bladderfish_(Subnautica)"
+  },
+  "bleach": {
+    "blurb": "Bleach is a material that is crafted using a Fabricator. It is used to fabricate Disinfected Water, presumably by killing pathogens in the seawater.",
+    "displayName": "Bleach",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/ea/Bleach.png/revision/latest?cb=20260501093431",
+    "key": "bleach",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Bleach"
+  },
+  "bleeder": {
+    "blurb": "The Bleeder is a parasitic fauna species mainly dwelling in the Aurora, with some populations instead residing in the Deep Sparse Reef.",
+    "displayName": "Bleeder",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/9d/Bleeder_Fauna.png/revision/latest/scale-to-width-down/400?cb=20160928231641",
+    "key": "bleeder",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Bleeder"
+  },
+  "blighter": {
+    "blurb": "The Blighter is a close relative of the Biter that has adapted to deeper waters. The Blighter can be found around the Blood Kelp Caves and Blood Kelp Zone.",
+    "displayName": "Blighter",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1d/Blighter_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170911163742",
+    "key": "blighter",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Blighter"
+  },
+  "blood crawler": {
+    "blurb": "The Blood Crawler is an aggressive fauna species mainly found in the Blood Kelp Caves. It can also be found in lesser numbers in the lower areas of the Lost River's Ghost Forest.",
+    "displayName": "Blood Crawler",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/eb/Blood_Crawler_Fauna.png/revision/latest/scale-to-width-down/378?cb=20170618182816",
+    "key": "blood crawler",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Blood_Crawler"
+  },
+  "blood oil": {
+    "blurb": "Blood Oil is a Raw Material and seed abundantly found in the Blood Kelp Zone and Blood Kelp Caves areas.",
+    "displayName": "Blood Oil",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/7b/Blood_Oil.png/revision/latest?cb=20260501155756",
+    "key": "blood oil",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Blood_Oil"
+  },
+  "blue tablet": {
+    "blurb": "The Blue Tablet can be found in the Alien Thermal Plant, and is used to access the Primary Containment Facility. One Blue Tablet is needed to gain entrance to the facility, and a second one is used to unlock the Moonpool room.",
+    "displayName": "Blue Tablet",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/3d/Blue_Tablet.png/revision/latest?cb=20190425035940",
+    "key": "blue tablet",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Blue_Tablet"
+  },
+  "boneshark": {
+    "blurb": "The Boneshark is a large, highly aggressive fauna species. It is a fierce, active predator that primarily dwells in the Underwater Islands, Crag Field and Bulb Zone Biomes.",
+    "displayName": "Boneshark",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/0/0e/Boneshark_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170911163729",
+    "key": "boneshark",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Boneshark"
+  },
+  "boomerang": {
+    "blurb": "The Boomerang is a small passive fauna species. It is extremely common and found in many Biomes.",
+    "displayName": "Boomerang",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/6e/Boomerang_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170619213921",
+    "key": "boomerang",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Boomerang_(Subnautica)"
+  },
+  "brinewing": {
+    "blurb": "The Brinewing is a small, predatory fauna species.",
+    "displayName": "Brinewing",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/97/Brinewing_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210806165602",
+    "key": "brinewing",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Brinewing"
+  },
+  "brute shark": {
+    "blurb": "The Brute Shark is an aggressive fauna species found in the Twisty Bridges and its caves, Tree Spires and Lilypad Islands.",
+    "displayName": "Brute Shark",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/56/Brute_Shark_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210806170020",
+    "key": "brute shark",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Brute_Shark"
+  },
+  "bulb bush sample": {
+    "blurb": "The Bulb Bush Sample is a raw material that can be obtained from a Bulb Bush.",
+    "displayName": "Bulb Bush Sample",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c2/Bulb_Bush_Sample.png/revision/latest?cb=20190422223915",
+    "key": "bulb bush sample",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Bulb_Bush_Sample"
+  },
+  "bulkhead": {
+    "blurb": "The Bulkhead is a Seabase module. It is constructed with the Habitat Builder and can be placed inside seabases at the ends of I Compartments.",
+    "displayName": "Bulkhead",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/0/0e/Bulkhead.png/revision/latest?cb=20260501093655",
+    "key": "bulkhead",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Bulkhead_(Subnautica)"
+  },
+  "calaverite outcrop": {
+    "blurb": "The Calaverite Outcrop is a Harvesting Node that contains Raw Materials such as Titanium and Gold.",
+    "displayName": "Calaverite Outcrop",
+    "image": null,
+    "key": "calaverite outcrop",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Calaverite_Outcrop"
+  },
+  "camera drone": {
+    "blurb": "The Camera Drone is a controllable drone that is used in conjunction with the Scanner Room. They are made using the upgrade fabricator found in the Scanner Room.",
+    "displayName": "Camera Drone",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e3/Camera_Drone.png/revision/latest?cb=20190425035235",
+    "key": "camera drone",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Camera_Drone_(Subnautica)"
+  },
+  "cave crawler": {
+    "blurb": "The Cave Crawler is an aggressive fauna species that can be found on the Aurora, in the Underwater Islands, on the Mountain Island, in the Dunes and the Floating Island.",
+    "displayName": "Cave Crawler",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/43/Cave_Crawler_Fauna.png/revision/latest/scale-to-width-down/400?cb=20150920145443",
+    "key": "cave crawler",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cave_Crawler"
+  },
+  "cave sulfur": {
+    "blurb": "Cave Sulfur is a sulfur-based raw material which can be found in Sulfur Plants after the residing Crashfish has left. The PDA description states it has the chemical formula SO4Tr.",
+    "displayName": "Cave Sulfur",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/5d/Cave_Sulfur.png/revision/latest?cb=20190425034411",
+    "key": "cave sulfur",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cave_Sulfur"
+  },
+  "centrifuge": {
+    "blurb": null,
+    "displayName": "Centrifuge",
+    "image": null,
+    "key": "centrifuge",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cut_Content"
+  },
+  "chelicerate": {
+    "blurb": "The Chelicerate (pronounced /ˈkelɪsəreɪt/ \"keh-li-ser-ate\") is an aggressive leviathan class fauna species of Subnautica: Below Zero. It resides mostly in the Tree Spires, but it can also be found in the Purple Vents and the East Arctic.",
+    "displayName": "Chelicerate",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/a/ad/Chelicerate_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210806172627",
+    "key": "chelicerate",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Chelicerate"
+  },
+  "chic plant pot": {
+    "blurb": null,
+    "displayName": "Chic Plant Pot",
+    "image": null,
+    "key": "chic plant pot",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Plant_Pots"
+  },
+  "coffee vending machine": {
+    "blurb": "The Coffee Vending Machine is a Miscellaneous Item found in Wrecks.",
+    "displayName": "Coffee Vending Machine",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/78/Coffee_Vending_Machine.png/revision/latest?cb=20190425044612",
+    "key": "coffee vending machine",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Coffee_Vending_Machine_(Subnautica)"
+  },
+  "command chair": {
+    "blurb": null,
+    "displayName": "Command Chair",
+    "image": null,
+    "key": "command chair",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Chairs"
+  },
+  "compass": {
+    "blurb": "The Compass is a crafted piece of equipment made using the Fabricator. It is used as a basic navigational device with cardinal direction indicators.",
+    "displayName": "Compass",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/92/Compass.png/revision/latest?cb=20260501094444",
+    "key": "compass",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Compass_(Subnautica)"
+  },
+  "composite plant pot": {
+    "blurb": null,
+    "displayName": "Composite Plant Pot",
+    "image": null,
+    "key": "composite plant pot",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Plant_Pots"
+  },
+  "computer chip": {
+    "blurb": "The Computer Chip is a crafted item in the electronics section of the Fabricator.",
+    "displayName": "Computer Chip",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/6f/Computer_Chip.png/revision/latest?cb=20190425010935",
+    "key": "computer chip",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Computer_Chip_(Subnautica)"
+  },
+  "cooked bladderfish": {
+    "blurb": "The Bladderfish is a small, passive fauna species. It can be caught and is edible, mostly populating in the Safe Shallows and the Grand Reef.",
+    "displayName": "Cooked Bladderfish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f4/Bladderfish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20150920111323",
+    "key": "cooked bladderfish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Bladderfish_(Subnautica)"
+  },
+  "cooked boomerang": {
+    "blurb": "The Boomerang is a small passive fauna species. It is extremely common and found in many Biomes.",
+    "displayName": "Cooked Boomerang",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/6e/Boomerang_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170619213921",
+    "key": "cooked boomerang",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Boomerang_(Subnautica)"
+  },
+  "cooked eyeye": {
+    "blurb": "The Eyeye is a small, passive, herbivorous fauna species. It can be caught and is edible.",
+    "displayName": "Cooked Eyeye",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d2/Eyeye_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170702042401",
+    "key": "cooked eyeye",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Eyeye"
+  },
+  "cooked garryfish": {
+    "blurb": "The Garryfish is a small, passive Fauna species, usually found in the Safe Shallows and around the Underwater Islands.",
+    "displayName": "Cooked Garryfish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c0/Garryfish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170513152329",
+    "key": "cooked garryfish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Garryfish"
+  },
+  "cooked holefish": {
+    "blurb": "The Holefish is a small, passive fauna species, usually found near and within cavernous areas. It is catchable and edible.",
+    "displayName": "Cooked Holefish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/13/Holefish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170603143541",
+    "key": "cooked holefish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Holefish"
+  },
+  "cooked hoopfish": {
+    "blurb": "The Hoopfish is a common, passive fauna species that can be found in many Biomes.",
+    "displayName": "Cooked Hoopfish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/72/Hoopfish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170830224011",
+    "key": "cooked hoopfish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Hoopfish_(Subnautica)"
+  },
+  "cooked hoverfish": {
+    "blurb": "The Hoverfish is a small, passive, herbivorous fauna species. It resides mainly in the Kelp Forest, where it slowly swims around the Creepvines or hovers above patches of seagrass.",
+    "displayName": "Cooked Hoverfish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1e/Hoverfish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170830223755",
+    "key": "cooked hoverfish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Hoverfish"
+  },
+  "cooked magmarang": {
+    "blurb": "The Magmarang is a small, passive fauna species and subspecies of the Boomerang.",
+    "displayName": "Cooked Magmarang",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b4/Magmarang_Fauna.png/revision/latest/scale-to-width-down/400?cb=20160804040015",
+    "key": "cooked magmarang",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Magmarang"
+  },
+  "cooked oculus": {
+    "blurb": "The Oculus is a small, passive fauna species only found in the Jellyshroom Cave. It is catchable and edible, raw, cooked or cured.",
+    "displayName": "Cooked Oculus",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d5/Oculus_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170801013546",
+    "key": "cooked oculus",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Oculus"
+  },
+  "cooked peeper": {
+    "blurb": "The Peeper is a small, yet fast, passive fauna species that could be considered the mascot of Subnautica. It is easily identified by its large, bright yellow eyes.",
+    "displayName": "Cooked Peeper",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/be/Peeper_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170807124915",
+    "key": "cooked peeper",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Peeper"
+  },
+  "cooked red eyeye": {
+    "blurb": "The Red Eyeye is a passive fauna species and close relative of the Eyeye. It is found in the Inactive Lava Zone and Lava Lakes.",
+    "displayName": "Cooked Red Eyeye",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c4/Red_Eyeye_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170705182451",
+    "key": "cooked red eyeye",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Red_Eyeye"
+  },
+  "cooked reginald": {
+    "blurb": "The Reginald is a common, passive, herbivorous fauna species.",
+    "displayName": "Cooked Reginald",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/8a/Reginald_Fauna.png/revision/latest/scale-to-width-down/400?cb=20180105215608",
+    "key": "cooked reginald",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Reginald"
+  },
+  "cooked spadefish": {
+    "blurb": "The Spadefish is a small — but larger than other edible fish — passive fauna species. They are very common and can be found in many biomes.",
+    "displayName": "Cooked Spadefish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/54/Spadefish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170830224754",
+    "key": "cooked spadefish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Spadefish"
+  },
+  "cooked spinefish": {
+    "blurb": "The Spinefish is a small, passive relative of the Hoopfish. It resides in the Blood Kelp Zone and the Lost River.",
+    "displayName": "Cooked Spinefish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1d/Spinefish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170614170904",
+    "key": "cooked spinefish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Spinefish_(Subnautica)"
+  },
+  "copper ore": {
+    "blurb": "Copper Ore is a Raw Material found inside Limestone Outcrops, along with Titanium or inside the Barnacle along with Silver Ore.",
+    "displayName": "Copper Ore",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/78/Copper_Ore.png/revision/latest?cb=20190425034415",
+    "key": "copper ore",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Copper_Ore_(Subnautica)"
+  },
+  "copper wire": {
+    "blurb": "Copper Wire is an item found in the electronics section of the Fabricator. It is used in many crafting recipes such as the Compass and Seaglide.",
+    "displayName": "Copper Wire",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/43/Copper_Wire.png/revision/latest?cb=20260501105520",
+    "key": "copper wire",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Copper_Wire_(Subnautica)"
+  },
+  "coral tube sample": {
+    "blurb": "The Coral Tube Sample is a raw material gained by harvesting a Giant Coral Tube or a Coral Shell Plate with the Survival Knife.",
+    "displayName": "Coral Tube Sample",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/3f/Coral_Tube_Sample.png/revision/latest?cb=20190425034404",
+    "key": "coral tube sample",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Coral_Tube_Sample"
+  },
+  "counter": {
+    "blurb": "The Counter is a Miscellaneous Item which can be constructed inside a base module using the Habitat Builder.",
+    "displayName": "Counter",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/47/Lab_Counter.png/revision/latest?cb=20190425044748",
+    "key": "counter",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Counter_(Subnautica)"
+  },
+  "crabsnake": {
+    "blurb": "The Crabsnake is a large, aggressive fauna species found exclusively in the Jellyshroom Cave, where they reside in the Jellyshrooms. It will attack the player on approach with a grab attack, rendering them immobile and dealing 35 damage.",
+    "displayName": "Crabsnake",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f7/Crabsnake_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170729202832",
+    "key": "crabsnake",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Crabsnake"
+  },
+  "crabsquid": {
+    "blurb": "The Crabsquid is a large, aggressive fauna species. It can be found in the Northern Blood Kelp Zone, the Deep Grand Reef and the Lost River.",
+    "displayName": "Crabsquid",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b0/Crabsquid_Fauna.png/revision/latest/scale-to-width-down/400?cb=20180207022308",
+    "key": "crabsquid",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Crabsquid"
+  },
+  "crashfish": {
+    "blurb": "The Crashfish is a fauna species that defends its territory by rushing at intruders and exploding, killing itself and dealing considerable damage. It is never found swimming freely, feeding or hunting, instead always lurking inside its symbiotic partner, the Sulfur Plant.",
+    "displayName": "Crashfish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/2/21/Crashfish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170603143556",
+    "key": "crashfish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Crashfish_(Subnautica)"
+  },
+  "creature decoy": {
+    "blurb": "The Creature Decoy is a deployable tool, crafted using the Fabricator. It acts as a distraction device to attract hostile creatures to it when deployed, giving the player the opportunity to escape whilst the creatures are distracted.",
+    "displayName": "Creature Decoy",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/0/08/Creature_Decoy.png/revision/latest?cb=20190425010239",
+    "key": "creature decoy",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Creature_Decoy"
+  },
+  "creepvine sample": {
+    "blurb": "Creepvine Samples are a Raw Material that can be harvested by using a Survival Knife on Creepvine plants.",
+    "displayName": "Creepvine Sample",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/65/Creepvine_Sample.png/revision/latest?cb=20190424180348",
+    "key": "creepvine sample",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Creepvine_Sample_(Subnautica)"
+  },
+  "creepvine seed": {
+    "blurb": null,
+    "displayName": "Creepvine Seed",
+    "image": null,
+    "key": "creepvine seed",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Creepvine_Seed"
+  },
+  "creepvine seed cluster": {
+    "blurb": "Creepvine Seed Clusters are a harvestable Raw Material found growing on Creepvines in the Kelp Forest. They grow together on Creepvines in clusters of seven total.",
+    "displayName": "Creepvine Seed Cluster",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/0/0c/Creepvine_Seed_Cluster.png/revision/latest?cb=20190424180355",
+    "key": "creepvine seed cluster",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Creepvine_Seed_Cluster_(Subnautica)"
+  },
+  "crimson ray": {
+    "blurb": "The Crimson Ray is a large, passive ray species and a close relative of the Ghostray. It lives exclusively in the Inactive Lava Zone and Lava Lakes.",
+    "displayName": "Crimson Ray",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c8/Crimson_Ray_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170715225742",
+    "key": "crimson ray",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Crimson_Ray"
+  },
+  "cryptosuchus": {
+    "blurb": "The Cryptosuchus (pronounced /ˈkrɪptosjuːkəs/ \"krip-to-su-kus\") is an aggressive, aquatic Fauna species.",
+    "displayName": "Cryptosuchus",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c5/Cryptosuchus_Fauna.png/revision/latest/scale-to-width-down/400?cb=20210806181813",
+    "key": "cryptosuchus",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cryptosuchus"
+  },
+  "crystalline sulfur": {
+    "blurb": "Crystalline Sulfur is a raw material that functions as an oxidant and reducing agent. They appear as rough, irregular crystals that are primarily yellow with faint stripes of white throughout.",
+    "displayName": "Crystalline Sulfur",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/ea/Crystalline_Sulfur.png/revision/latest?cb=20190425034542",
+    "key": "crystalline sulfur",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Crystalline_Sulfur_(Subnautica)"
+  },
+  "cuddlefish": {
+    "blurb": "The Cuddlefish is a friendly species of fauna that can only be obtained by hatching one of 5 Cuddlefish Eggs hidden in various locations. It takes about 20 real-life minutes to hatch.",
+    "displayName": "Cuddlefish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/bb/Cuddlefish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170908001737",
+    "key": "cuddlefish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cuddlefish"
+  },
+  "cured bladderfish": {
+    "blurb": "The Bladderfish is a small, passive fauna species. It can be caught and is edible, mostly populating in the Safe Shallows and the Grand Reef.",
+    "displayName": "Cured Bladderfish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f4/Bladderfish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20150920111323",
+    "key": "cured bladderfish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Bladderfish_(Subnautica)"
+  },
+  "cured boomerang": {
+    "blurb": "The Boomerang is a small passive fauna species. It is extremely common and found in many Biomes.",
+    "displayName": "Cured Boomerang",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/6e/Boomerang_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170619213921",
+    "key": "cured boomerang",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Boomerang_(Subnautica)"
+  },
+  "cured eyeye": {
+    "blurb": "The Eyeye is a small, passive, herbivorous fauna species. It can be caught and is edible.",
+    "displayName": "Cured Eyeye",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d2/Eyeye_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170702042401",
+    "key": "cured eyeye",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Eyeye"
+  },
+  "cured garryfish": {
+    "blurb": "The Garryfish is a small, passive Fauna species, usually found in the Safe Shallows and around the Underwater Islands.",
+    "displayName": "Cured Garryfish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c0/Garryfish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170513152329",
+    "key": "cured garryfish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Garryfish"
+  },
+  "cured holefish": {
+    "blurb": "The Holefish is a small, passive fauna species, usually found near and within cavernous areas. It is catchable and edible.",
+    "displayName": "Cured Holefish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/13/Holefish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170603143541",
+    "key": "cured holefish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Holefish"
+  },
+  "cured hoopfish": {
+    "blurb": "The Hoopfish is a common, passive fauna species that can be found in many Biomes.",
+    "displayName": "Cured Hoopfish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/72/Hoopfish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170830224011",
+    "key": "cured hoopfish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Hoopfish_(Subnautica)"
+  },
+  "cured hoverfish": {
+    "blurb": "The Hoverfish is a small, passive, herbivorous fauna species. It resides mainly in the Kelp Forest, where it slowly swims around the Creepvines or hovers above patches of seagrass.",
+    "displayName": "Cured Hoverfish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1e/Hoverfish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170830223755",
+    "key": "cured hoverfish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Hoverfish"
+  },
+  "cured magmarang": {
+    "blurb": "The Magmarang is a small, passive fauna species and subspecies of the Boomerang.",
+    "displayName": "Cured Magmarang",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b4/Magmarang_Fauna.png/revision/latest/scale-to-width-down/400?cb=20160804040015",
+    "key": "cured magmarang",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Magmarang"
+  },
+  "cured oculus": {
+    "blurb": "The Oculus is a small, passive fauna species only found in the Jellyshroom Cave. It is catchable and edible, raw, cooked or cured.",
+    "displayName": "Cured Oculus",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d5/Oculus_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170801013546",
+    "key": "cured oculus",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Oculus"
+  },
+  "cured peeper": {
+    "blurb": "The Peeper is a small, yet fast, passive fauna species that could be considered the mascot of Subnautica. It is easily identified by its large, bright yellow eyes.",
+    "displayName": "Cured Peeper",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/be/Peeper_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170807124915",
+    "key": "cured peeper",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Peeper"
+  },
+  "cured red eyeye": {
+    "blurb": "The Red Eyeye is a passive fauna species and close relative of the Eyeye. It is found in the Inactive Lava Zone and Lava Lakes.",
+    "displayName": "Cured Red Eyeye",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c4/Red_Eyeye_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170705182451",
+    "key": "cured red eyeye",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Red_Eyeye"
+  },
+  "cured reginald": {
+    "blurb": "The Reginald is a common, passive, herbivorous fauna species.",
+    "displayName": "Cured Reginald",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/8a/Reginald_Fauna.png/revision/latest/scale-to-width-down/400?cb=20180105215608",
+    "key": "cured reginald",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Reginald"
+  },
+  "cured spadefish": {
+    "blurb": "The Spadefish is a small — but larger than other edible fish — passive fauna species. They are very common and can be found in many biomes.",
+    "displayName": "Cured Spadefish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/54/Spadefish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170830224754",
+    "key": "cured spadefish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Spadefish"
+  },
+  "cured spinefish": {
+    "blurb": "The Spinefish is a small, passive relative of the Hoopfish. It resides in the Blood Kelp Zone and the Lost River.",
+    "displayName": "Cured Spinefish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1d/Spinefish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170614170904",
+    "key": "cured spinefish",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Spinefish_(Subnautica)"
+  },
+  "current generator": {
+    "blurb": null,
+    "displayName": "Current Generator",
+    "image": null,
+    "key": "current generator",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cut_Content"
+  },
+  "cyclops": {
+    "blurb": "The Cyclops is a player-controlled submarine that is constructed using the Mobile Vehicle Bay. It is equipped with a vehicle bay capable of storing a Seamoth or Prawn Suit and can be modified with a range of different upgrades.",
+    "displayName": "Cyclops",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/a/a9/Cyclops.png/revision/latest?cb=20260501101900",
+    "key": "cyclops",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cyclops"
+  },
+  "cyclops decoy tube upgrade": {
+    "blurb": "The Cyclops Decoy Tube Upgrade Module is an upgrade for the Cyclops that, when installed, increases the capacity of the Cyclops Decoy Tube from the default one slot, to five slots, allowing the submarine to carry five Creature Decoys at a time.",
+    "displayName": "Cyclops Decoy Tube Upgrade",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1e/Cyclops_Decoy_Tube_Upgrade.png/revision/latest?cb=20260501105553",
+    "key": "cyclops decoy tube upgrade",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cyclops_Decoy_Tube_Upgrade"
+  },
+  "cyclops depth module mk1": {
+    "blurb": "The Cyclops Depth Module MK1 is an Upgrade Module that increases the dive depth of the Cyclops by 400 meters, upgrading the submarine's crush depth from 500m to 900m. It can be installed by placing the module inside a console in the submarine's engine room.",
+    "displayName": "Cyclops Depth Module MK1",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/71/Cyclops_Depth_Module_MK1.png/revision/latest?cb=20190425041121",
+    "key": "cyclops depth module mk1",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cyclops_Depth_Module_MK1"
+  },
+  "cyclops depth module mk2": {
+    "blurb": "The Cyclops Depth Module MK2 is an Upgrade Module that increases the maximum depth of the Cyclops by 800 meters, upgrading the submarine's crush depth to 1300m.",
+    "displayName": "Cyclops Depth Module MK2",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/7d/Cyclops_Depth_Module_MK2.png/revision/latest?cb=20190425041136",
+    "key": "cyclops depth module mk2",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cyclops_Depth_Module_MK2"
+  },
+  "cyclops depth module mk3": {
+    "blurb": "The Cyclops Depth Module MK3 is an Upgrade Module that increases the maximum depth of the Cyclops by 1200 meters upgrading the submarine's crush depth from 500m to 1700m.",
+    "displayName": "Cyclops Depth Module MK3",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/de/Cyclops_Depth_Module_MK3.png/revision/latest?cb=20190425041302",
+    "key": "cyclops depth module mk3",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cyclops_Depth_Module_MK3"
+  },
+  "cyclops docking bay repair module": {
+    "blurb": "The Cyclops Docking Bay Repair Module is an upgrade module for the Cyclops that allows for a docked Seamoth or Prawn Suit to be repaired over time.",
+    "displayName": "Cyclops Docking Bay Repair Module",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/fa/Cyclops_Docking_Bay_Repair_Module.png/revision/latest?cb=20190425041148",
+    "key": "cyclops docking bay repair module",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cyclops_Docking_Bay_Repair_Module"
+  },
+  "cyclops engine efficiency module": {
+    "blurb": "The Cyclops Engine Efficiency Module is an upgrade module that increases the engine efficiency of the Cyclops to 300%. It does not affect the energy usage rate of anything besides moving the Cyclops (other modules, attached devices, or recharging vehicles).",
+    "displayName": "Cyclops Engine Efficiency Module",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/bc/Power_Efficiency_Upgrade_Module.png/revision/latest?cb=20190425041202",
+    "key": "cyclops engine efficiency module",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cyclops_Engine_Efficiency_Module"
+  },
+  "cyclops fire suppression system": {
+    "blurb": "The Cyclops Fire Suppression System is an upgrade module for the Cyclops. It can be crafted at the Cyclops Upgrade Fabricator after its blueprint has been retrieved from a Data Box.",
+    "displayName": "Cyclops Fire Suppression System",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/2/27/Cyclops_Fire_Suppression_System.png/revision/latest?cb=20190425041214",
+    "key": "cyclops fire suppression system",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cyclops_Fire_Suppression_System"
+  },
+  "cyclops shield generator": {
+    "blurb": "The Cyclops Shield Generator is an upgrade for the Cyclops. Inserting the module into one of the Cyclops' upgrade slots allows the vessel to generate an indestructible energy shield over its hull to defend against hostile fauna.",
+    "displayName": "Cyclops Shield Generator",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/0/05/Cyclops_Shield_Generator.png/revision/latest?cb=20190425041221",
+    "key": "cyclops shield generator",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cyclops_Shield_Generator"
+  },
+  "cyclops sonar upgrade": {
+    "blurb": "The Cyclops Sonar Upgrade is an upgrade for the Cyclops, it functions similarly to the Seamoth Sonar, but can be toggled on and off. Every ping, 10 energy will be drained from the Cyclops (0.5% when using the default power cells), and it pings every five seconds while active.",
+    "displayName": "Cyclops Sonar Upgrade",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c9/Cyclops_Sonar_Upgrade.png/revision/latest?cb=20190425041228",
+    "key": "cyclops sonar upgrade",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cyclops_Sonar_Upgrade"
+  },
+  "cyclops thermal reactor module": {
+    "blurb": "The Cyclops Thermal Reactor Module is an upgrade module that functions identically to the Prawn Suit Thermal Reactor.",
+    "displayName": "Cyclops Thermal Reactor Module",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/36/Cyclops_Thermal_Reactor_Module.png/revision/latest?cb=20190425041236",
+    "key": "cyclops thermal reactor module",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cyclops_Thermal_Reactor_Module"
+  },
+  "deep shroom": {
+    "blurb": "The Deep Shroom is a hazardous flora species found in abundance in the Blood Kelp Zones and their caves, in small clusters, and in the Lost River and the Sea Treader's Tunnel Caves.",
+    "displayName": "Deep Shroom",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/2/23/Deep_Shroom_Flora.png/revision/latest/scale-to-width-down/400?cb=20160809124555",
+    "key": "deep shroom",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Deep_Shroom"
+  },
+  "desk": {
+    "blurb": "The Desk is a Miscellaneous Item that can be constructed by the Habitat Builder. It is currently serves as a decoration for Seabases and the Cyclops.",
+    "displayName": "Desk",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/6a/Desk.png/revision/latest?cb=20260501105626",
+    "key": "desk",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Desk_(Subnautica)"
+  },
+  "dev test item": {
+    "blurb": null,
+    "displayName": "Dev Test Item",
+    "image": null,
+    "key": "dev test item",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Dev_Test_Item"
+  },
+  "diamond": {
+    "blurb": "Diamond is a raw material found in Shale Outcrops, and in raw crystal form on the seabed.",
+    "displayName": "Diamond",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/ea/Diamond.png/revision/latest?cb=20260501105631",
+    "key": "diamond",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Diamond_(Subnautica)"
+  },
+  "diamond blade": {
+    "blurb": null,
+    "displayName": "Diamond Blade",
+    "image": null,
+    "key": "diamond blade",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cut_Content"
+  },
+  "diorama hull plate": {
+    "blurb": null,
+    "displayName": "Diorama Hull Plate",
+    "image": null,
+    "key": "diorama hull plate",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Diorama_Hull_Plate"
+  },
+  "discus fish": {
+    "blurb": "The Discus Fish is a passive fauna species.",
+    "displayName": "Discus Fish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e4/Discus_Fish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20210806191017",
+    "key": "discus fish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Discus_Fish"
+  },
+  "disinfected water": {
+    "blurb": "Disinfected Water is a food item that replenishes the player's H2O levels, similar to its less-filling counterparts, Coffee Americano, Reclaimed Water and Filtered Water as well as its more-filling counterpart, the Large Filtered Water.",
+    "displayName": "Disinfected Water",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/13/Disinfected_Water_In-game.png/revision/latest/scale-to-width-down/400?cb=20201028162515",
+    "key": "disinfected water",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Disinfected_Water_(Subnautica)"
+  },
+  "eat my diction hull plate": {
+    "blurb": null,
+    "displayName": "Eat My Diction Hull Plate",
+    "image": null,
+    "key": "eat my diction hull plate",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Eat_My_Diction_Hull_Plate"
+  },
+  "enameled glass": {
+    "blurb": "Enameled Glass is a material crafted using the Fabricator. Its crafting recipe unlocks after the player acquires the Blueprint for either the Observatory or Cyclops, or picks up a Stalker Tooth.",
+    "displayName": "Enameled Glass",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/14/Enameled_Glass.png/revision/latest?cb=20190424235222",
+    "key": "enameled glass",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Enameled_Glass_(Subnautica)"
+  },
+  "engine efficiency module": {
+    "blurb": "The Engine Efficiency Module is an Upgrade Module which increases the power efficiency of the Seamoth and Prawn Suit.",
+    "displayName": "Engine Efficiency Module",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/85/Seamoth_Power_Efficiency_Module.png/revision/latest?cb=20190425040803",
+    "key": "engine efficiency module",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Engine_Efficiency_Module"
+  },
+  "exterior growbed": {
+    "blurb": "The Exterior Growbed is an Appliance that can be constructed with the Habitat Builder. Its main purpose is to allow the player to plant underwater and terrestrial flora outside of their bases, with the express purpose of farming them.",
+    "displayName": "Exterior Growbed",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/ed/Exterior_Growbed.png/revision/latest?cb=20190425043519",
+    "key": "exterior growbed",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Exterior_Growbed_(Subnautica)"
+  },
+  "eye jelly": {
+    "blurb": "The Eye Jelly is a medium-sized fauna species that appears in Subnautica: Below Zero.",
+    "displayName": "Eye Jelly",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/0/08/Eye_Jelly_Fauna.png/revision/latest/scale-to-width-down/400?cb=20210806195514",
+    "key": "eye jelly",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Eye_Jelly"
+  },
+  "eye stalk seed": {
+    "blurb": "The Eye Stalk is a Flora species found scattered throughout a few of the deeper biomes, as well as the Kelp Forest Caves. It is mostly decoration for the game, being used in only one crafting recipe.",
+    "displayName": "Eye Stalk Seed",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/54/Eye_Stalk_Flora.png/revision/latest/scale-to-width-down/400?cb=20170410191124",
+    "key": "eye stalk seed",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Eye_Stalk"
+  },
+  "eyeye": {
+    "blurb": "The Eyeye is a small, passive, herbivorous fauna species. It can be caught and is edible.",
+    "displayName": "Eyeye",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d2/Eyeye_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170702042401",
+    "key": "eyeye",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Eyeye"
+  },
+  "fabricator": {
+    "blurb": "The Fabricator is an appliance that can be used to craft Food & Water, Equipment, Tools, and Deployables from Raw Materials, Basic Materials, Advanced Materials, and Electronics.",
+    "displayName": "Fabricator",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/66/Fabricator.png/revision/latest?cb=20260501102309",
+    "key": "fabricator",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Fabricator_(Subnautica)"
+  },
+  "feather fish": {
+    "blurb": "The Feather Fish is a small, edible fauna species.",
+    "displayName": "Feather Fish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/51/Feather_Fish_02_Fauna.png/revision/latest/scale-to-width-down/400?cb=20190326233635",
+    "key": "feather fish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Feather_Fish"
+  },
+  "feather fish (red)": {
+    "blurb": "The Red Feather Fish is a small, edible fauna species and close relative of the purple Feather Fish.",
+    "displayName": "Feather Fish (Red)",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c3/Red_Feather_Fish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20210807020439",
+    "key": "feather fish (red)",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Red_Feather_Fish"
+  },
+  "fevered pepper": {
+    "blurb": "The Fevered Pepper is a plant that can be collected from the Fevered Pepper Tree, which are located in the Arctic Spires and Glacial Basin. It can be grown in indoor growbeds.",
+    "displayName": "Fevered Pepper",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/64/1x2_land_plant_bg.png/revision/latest?cb=20210806132133",
+    "key": "fevered pepper",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Fevered_Pepper"
+  },
+  "fiber mesh": {
+    "blurb": "The Fiber Mesh is a Basic Material made from Creepvine Samples.",
+    "displayName": "Fiber Mesh",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/fa/Fiber_Mesh.png/revision/latest?cb=20190424235231",
+    "key": "fiber mesh",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Fiber_Mesh_(Subnautica)"
+  },
+  "filtered water": {
+    "blurb": "Filtered Water is a consumable item that replenishes player's H2O levels. It's craftable with the Fabricator.",
+    "displayName": "Filtered Water",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/cc/Filtered_Water.png/revision/latest?cb=20190425033117",
+    "key": "filtered water",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Filtered_Water_(Subnautica)"
+  },
+  "filtration machine": {
+    "blurb": null,
+    "displayName": "Filtration Machine",
+    "image": null,
+    "key": "filtration machine",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Filtration_Machine"
+  },
+  "fins": {
+    "blurb": "Fins are a piece of Equipment crafted by using the Fabricator. The player must equip them in the feet slot of the paperdoll UI for the player to benefit from them.",
+    "displayName": "Fins",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/ce/Fins.png/revision/latest?cb=20260501105805",
+    "key": "fins",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Fins_(Subnautica)"
+  },
+  "fire extinguisher": {
+    "blurb": "The Fire Extinguisher is a piece of Equipment that is used to combat fires using CO2 cartridges.",
+    "displayName": "Fire Extinguisher",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/0/0a/Fire_Extinguisher.png/revision/latest?cb=20190425012410",
+    "key": "fire extinguisher",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Fire_Extinguisher"
+  },
+  "first aid kit": {
+    "blurb": "The First Aid Kit is a piece of Equipment that is used for restoring health in Survival Mode. It is crafted using the Fabricator.",
+    "displayName": "First Aid Kit",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/50/First_Aid_Kit.png/revision/latest?cb=20200521204944",
+    "key": "first aid kit",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/First_Aid_Kit_(Subnautica)"
+  },
+  "flare": {
+    "blurb": "Flares are tools that are crafted with the Fabricator.",
+    "displayName": "Flare",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/54/Flare.png/revision/latest?cb=20260501102335",
+    "key": "flare",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Flare_(Subnautica)"
+  },
+  "flashlight": {
+    "blurb": "The Flashlight is a tool crafted by using the Fabricator.",
+    "displayName": "Flashlight",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/4d/Flashlight.png/revision/latest?cb=20260501102348",
+    "key": "flashlight",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Flashlight_(Subnautica)"
+  },
+  "floater": {
+    "blurb": "Floaters are the juvenile form of the Ancient Floaters. Floaters are a passive, interactive fauna species found in the Safe Shallows and Grassy Plateaus.",
+    "displayName": "Floater",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/fa/Floater.png/revision/latest?cb=20260501105850",
+    "key": "floater",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Floater"
+  },
+  "floating air pump": {
+    "blurb": null,
+    "displayName": "Floating Air Pump",
+    "image": null,
+    "key": "floating air pump",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Pipes"
+  },
+  "floodlight": {
+    "blurb": "The Floodlight is an appliance that emits light in one direction. It can be crafted on the seabed or near Seabases by using the Habitat Builder.",
+    "displayName": "Floodlight",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1b/Floodlight.png/revision/latest?cb=20260501102410",
+    "key": "floodlight",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Floodlight_(Subnautica)"
+  },
+  "flowering spore": {
+    "blurb": "Flowering Spores are resources that can found in the Deep Lilypads Cave floating around. It is used to craft Benzene.",
+    "displayName": "Flowering Spore",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/65/Flowering_Spore_Icon.png/revision/latest?cb=20210806202156",
+    "key": "flowering spore",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Flowering_Spore"
+  },
+  "foundation": {
+    "blurb": "The Foundation is a Seabase component intended for other modules to be built on top of. The Foundation is constructed with the Habitat Builder, requiring two Titanium and two Lead.",
+    "displayName": "Foundation",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/3b/Foundation.png/revision/latest?cb=20260501105911",
+    "key": "foundation",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Foundation_(Subnautica)"
+  },
+  "frost vase plant": {
+    "blurb": "The Frost Vase Plant is a flora species found in shallow water.",
+    "displayName": "Frost Vase Plant",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/fa/Frost_Vase_Plant_Flora.png/revision/latest/scale-to-width-down/266?cb=20210806202758",
+    "key": "frost vase plant",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Frost_Vase_Plant"
+  },
+  "fungal sample": {
+    "blurb": "The Fungal Sample is a raw material that can be obtained from the Tree Mushroom in Mushroom Forests. The PDA description states that the sample contains fungal enzymes.",
+    "displayName": "Fungal Sample",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/95/Fungal_Sample.png/revision/latest?cb=20190425034607",
+    "key": "fungal sample",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Fungal_Sample"
+  },
+  "galena outcrop": {
+    "blurb": "The Galena Outcrop is a Harvesting Node that contains Raw Materials such as Lead and Titanium.",
+    "displayName": "Galena Outcrop",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/eb/Lead_Outcrop.png/revision/latest/scale-to-width-down/400?cb=20210806230802",
+    "key": "galena outcrop",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Galena_Outcrop"
+  },
+  "garryfish": {
+    "blurb": "The Garryfish is a small, passive Fauna species, usually found in the Safe Shallows and around the Underwater Islands.",
+    "displayName": "Garryfish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c0/Garryfish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170513152329",
+    "key": "garryfish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Garryfish"
+  },
+  "gas pod": {
+    "blurb": "Gas Pods are released by Gasopods as a form of defense, which the player can pick up before they explode. They are used to craft the Gas Torpedo that can be loaded into the Torpedo System and Prawn Suit Torpedo Arm.",
+    "displayName": "Gas Pod",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/a/ac/Gas_Pod.png/revision/latest?cb=20190425034616",
+    "key": "gas pod",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Gas_Pod"
+  },
+  "gas torpedo": {
+    "blurb": "The Gas Torpedo is an item used as ammunition for the Seamoth's Torpedo System and the Prawn Suit Torpedo Arm for the Prawn Suit only. As such, it cannot be detonated when fired from the Propulsion Cannon.",
+    "displayName": "Gas Torpedo",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d5/Seamoth_Gas_Torpedo.png/revision/latest?cb=20170628112446",
+    "key": "gas torpedo",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Gas_Torpedo_(Subnautica)"
+  },
+  "gasopod": {
+    "blurb": "The Gasopod is a fairly large, defensive, herbivorous fauna species. It can be found in the Safe Shallows, Crash Zone Mesas, and the Dunes vents, slowly cruising through the water.",
+    "displayName": "Gasopod",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/ba/Gasopod_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170726021633",
+    "key": "gasopod",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Gasopod"
+  },
+  "gel sack": {
+    "blurb": "The Gel Sack is an edible flora species that can also be used to craft Aerogel.",
+    "displayName": "Gel Sack",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b9/Gel_Sack_Flora.png/revision/latest/scale-to-width-down/400?cb=20170701144534",
+    "key": "gel sack",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Gel_Sack_(Subnautica)"
+  },
+  "ghost leviathan": {
+    "blurb": "The Ghost Leviathan is a leviathan class fauna species and adult form of the Ghost Leviathan Juveniles. It is the second largest aggressive creature of Subnautica (the largest being the Sea Dragon Leviathan and the third being the Ghost Leviathan Juvenile).",
+    "displayName": "Ghost Leviathan",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/5d/Ghost_Leviathan_Fauna.png/revision/latest/scale-to-width-down/400?cb=20191026180809",
+    "key": "ghost leviathan",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ghost_Leviathan"
+  },
+  "ghost weed seed": {
+    "blurb": "The Ghost Weed is a flora species found in deep biomes. The ghost weed is most commonly found in the Lost River but can also be found in large numbers in both Blood Kelp Zones, while a very limited amount of specimens can be found in the Bulb Zone and the Mountains.",
+    "displayName": "Ghost Weed Seed",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d6/Ghost_Weed_Flora.png/revision/latest/scale-to-width-down/400?cb=20170905220048",
+    "key": "ghost weed seed",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ghost_Weed"
+  },
+  "ghostray": {
+    "blurb": "The Ghostray is a passive fauna species, that spawns in various areas around the Lost River.",
+    "displayName": "Ghostray",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/2/2d/Ghostray_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170715225753",
+    "key": "ghostray",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ghostray"
+  },
+  "gilathiss hull plate": {
+    "blurb": "Giveaway Items are placeable items built using the Habitat Builder. They can only be placed inside of the Cyclops or Seabases.",
+    "displayName": "Gilathiss Hull Plate",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f0/20160717142341_1.jpg/revision/latest/scale-to-width-down/400?cb=20160717132622",
+    "key": "gilathiss hull plate",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Giveaway_Items"
+  },
+  "glass": {
+    "blurb": "Glass is a Material crafted with the Fabricator.",
+    "displayName": "Glass",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/15/Glass.png/revision/latest?cb=20260501102545",
+    "key": "glass",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Glass_(Subnautica)"
+  },
+  "glass compartment": {
+    "blurb": "The Glass Compartment is a Seabase module made of glass that has the appearance of the letter \"I\". It provides less hull integrity than a I Compartment but provides a more visually appealing design.",
+    "displayName": "Glass Compartment",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e0/Glass_Compartment.png/revision/latest?cb=20190425042941",
+    "key": "glass compartment",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/I_Glass_Compartment_(Subnautica)"
+  },
+  "glow whale": {
+    "blurb": "The Glow Whale is a passive leviathan class fauna species of Subnautica: Below Zero.",
+    "displayName": "Glow Whale",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/79/Glow_Whale_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210806214521",
+    "key": "glow whale",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Glow_Whale"
+  },
+  "gold": {
+    "blurb": "Gold is a raw material found in Shale and Sandstone Outcrops. It is a highly conductive metal that is used in electronics and computer manufacturing.",
+    "displayName": "Gold",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/10/Gold.png/revision/latest?cb=20260501102551",
+    "key": "gold",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Gold_(Subnautica)"
+  },
+  "gravsphere": {
+    "blurb": "The Grav Trap is a deployable device crafted using the Fabricator. The Grav Trap can only be crafted after its blueprint has been acquired by scanning its Fragments.",
+    "displayName": "Gravsphere",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/5d/Grav_Trap.png/revision/latest?cb=20190425010606",
+    "key": "gravsphere",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Grav_Trap_(Subnautica)"
+  },
+  "habitat builder": {
+    "blurb": "The Alterra handheld Habitat Builder is a tool crafted using the Fabricator.",
+    "displayName": "Habitat Builder",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/5c/Habitat_Builder.png/revision/latest?cb=20190425040309",
+    "key": "habitat builder",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Habitat_Builder_(Subnautica)"
+  },
+  "hatch": {
+    "blurb": "The Hatch is a Seabase component intended to allow the player to enter and exit Seabase modules and the Alien Containment. On land, it becomes a bulkhead and will create stairs if necessary.",
+    "displayName": "Hatch",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/55/Hatch.png/revision/latest?cb=20260501102624",
+    "key": "hatch",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Hatch_(Subnautica)"
+  },
+  "hatching enzymes": {
+    "blurb": "Hatching Enzymes are the item necessary for hatching the Sea Emperor Babies. Its blueprint is unlocked after the player has activated the Aquarium Arch.",
+    "displayName": "Hatching Enzymes",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/8c/Hatching_Enzymes.png/revision/latest?cb=20200121182232",
+    "key": "hatching enzymes",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Hatching_Enzymes"
+  },
+  "high capacity o₂ tank": {
+    "blurb": "The High Capacity O₂ Tank is an upgrade to the Standard O₂ Tank that is crafted at the Fabricator, being the only upgrade not requiring a Modification Station. It can only be crafted after the player has acquired a Standard O₂ Tank.",
+    "displayName": "High Capacity O₂ Tank",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b1/High_Capacity_Tank.png/revision/latest?cb=20190425024041",
+    "key": "high capacity o₂ tank",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/High_Capacity_O%E2%82%82_Tank_(Subnautica)"
+  },
+  "hivemind": {
+    "blurb": "The Hivemind is a Fauna species found extensively in the Lilypads Crevice.",
+    "displayName": "Hivemind",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e5/Hivemind_Fauna.png/revision/latest/scale-to-width-down/400?cb=20210806220557",
+    "key": "hivemind",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Hivemind"
+  },
+  "holefish": {
+    "blurb": "The Holefish is a small, passive fauna species, usually found near and within cavernous areas. It is catchable and edible.",
+    "displayName": "Holefish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/13/Holefish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170603143541",
+    "key": "holefish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Holefish"
+  },
+  "hoopfish": {
+    "blurb": "The Hoopfish is a common, passive fauna species that can be found in many Biomes.",
+    "displayName": "Hoopfish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/72/Hoopfish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170830224011",
+    "key": "hoopfish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Hoopfish_(Subnautica)"
+  },
+  "hoverfish": {
+    "blurb": "The Hoverfish is a small, passive, herbivorous fauna species. It resides mainly in the Kelp Forest, where it slowly swims around the Creepvines or hovers above patches of seagrass.",
+    "displayName": "Hoverfish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1e/Hoverfish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170830223755",
+    "key": "hoverfish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Hoverfish"
+  },
+  "hull reinforcement": {
+    "blurb": "The Hull Reinforcement is an upgrade module that can be crafted in the Vehicle Upgrade Console. It is available in Subnautica only, not in Below Zero.",
+    "displayName": "Hull Reinforcement",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/46/Seamoth_Hull_Reinforcement.png/revision/latest?cb=20190425040810",
+    "key": "hull reinforcement",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Hull_Reinforcement"
+  },
+  "hull reinforcement module": {
+    "blurb": "The Cyclops Depth Module MK1 is an Upgrade Module that increases the dive depth of the Cyclops by 400 meters, upgrading the submarine's crush depth from 500m to 900m. It can be installed by placing the module inside a console in the submarine's engine room.",
+    "displayName": "Hull Reinforcement Module",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/71/Cyclops_Depth_Module_MK1.png/revision/latest?cb=20190425041121",
+    "key": "hull reinforcement module",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cyclops_Depth_Module_MK1"
+  },
+  "hull reinforcement module 2": {
+    "blurb": null,
+    "displayName": "Hull Reinforcement Module 2",
+    "image": null,
+    "key": "hull reinforcement module 2",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Hull_Reinforcement_Module_2"
+  },
+  "hull reinforcement module 3": {
+    "blurb": null,
+    "displayName": "Hull Reinforcement Module 3",
+    "image": null,
+    "key": "hull reinforcement module 3",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Hull_Reinforcement_Module_3"
+  },
+  "hydrochloric acid": {
+    "blurb": "Hydrochloric Acid is a material crafted using a Fabricator. It is a necessary component to make Polyaniline, which is essential for upgrade modules.",
+    "displayName": "Hydrochloric Acid",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/9a/Hydrochloric_Acid.png/revision/latest?cb=20190424234435",
+    "key": "hydrochloric acid",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Hydrochloric_Acid_(Subnautica)"
+  },
+  "i compartment": {
+    "blurb": "The I Compartment is the most basic Seabase module. It is constructed with the Habitat Builder and can be placed on top of a Foundation, although it is possible to build off the foundation.",
+    "displayName": "I Compartment",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/2/23/Basic_Compartment.png/revision/latest?cb=20190425042924",
+    "key": "i compartment",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/I_Compartment_(Subnautica)"
+  },
+  "ice worm": {
+    "blurb": "The Ice Worm is an aggressive leviathan class fauna species that tunnels beneath the surface of the ice. They are ambush predators, drawn towards the vibrations produced by movement and certain machinery on the ice's surface.",
+    "displayName": "Ice Worm",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/91/Ice_Worm_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/225?cb=20240618224952",
+    "key": "ice worm",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ice_Worm"
+  },
+  "indie game promoter hull plate": {
+    "blurb": "Giveaway Items are placeable items built using the Habitat Builder. They can only be placed inside of the Cyclops or Seabases.",
+    "displayName": "Indie Game Promoter Hull Plate",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f0/20160717142341_1.jpg/revision/latest/scale-to-width-down/400?cb=20160717132622",
+    "key": "indie game promoter hull plate",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Giveaway_Items"
+  },
+  "indoor growbed": {
+    "blurb": "The Indoor Growbed is an Appliance that allows the player to plant and grow land-based Flora inside of their Seabase by placing the flora's respective seeds in it.",
+    "displayName": "Indoor Growbed",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/5b/Indoor_Growbed.png/revision/latest?cb=20190425044234",
+    "key": "indoor growbed",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Indoor_Growbed_(Subnautica)"
+  },
+  "ion battery": {
+    "blurb": "The Ion Battery is an electronic item crafted using the Fabricator. It functions identically to a normal Battery, but holds five times as much Energy (500 instead of 100), at the cost of taking five times longer to fully charge due to its increased capacity.",
+    "displayName": "Ion Battery",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/9d/Ion_Battery.png/revision/latest?cb=20190425011222",
+    "key": "ion battery",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ion_Battery_(Subnautica)"
+  },
+  "ion cube": {
+    "blurb": "Ion Cubes are a piece of technology created by the Precursors. They can contain massive amounts of energy equivalent to a 'small nuclear detonation' in a stable state.",
+    "displayName": "Ion Cube",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/a/a9/IonCrystalItemNew.png/revision/latest?cb=20190425040011",
+    "key": "ion cube",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ion_Cube_(Subnautica)"
+  },
+  "ion power cell": {
+    "blurb": "Ion Power Cells are electronic items crafted using the Fabricator.",
+    "displayName": "Ion Power Cell",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/45/Ion_Power_Cell.png/revision/latest?cb=20190425011229",
+    "key": "ion power cell",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ion_Power_Cell_(Subnautica)"
+  },
+  "jack's septic tank": {
+    "blurb": "Giveaway Items are placeable items built using the Habitat Builder. They can only be placed inside of the Cyclops or Seabases.",
+    "displayName": "Jack's Septic Tank",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f0/20160717142341_1.jpg/revision/latest/scale-to-width-down/400?cb=20160717132622",
+    "key": "jack's septic tank",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Giveaway_Items"
+  },
+  "jacksepticeye hull plate": {
+    "blurb": null,
+    "displayName": "JackSepticEye Hull Plate",
+    "image": null,
+    "key": "jacksepticeye hull plate",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/JackSepticEye_Hull_Plate"
+  },
+  "jellyray": {
+    "blurb": "The Jellyray is a passive fauna species that lives primarily in the Mushroom Forest and Deep Grand Reef.",
+    "displayName": "Jellyray",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d2/Jellyray_Fauna.png/revision/latest/scale-to-width-down/400?cb=20150920153103",
+    "key": "jellyray",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Jellyray"
+  },
+  "juvenile ventgarden": {
+    "blurb": "The Juvenile Vent Garden is a leviathan class fauna species found in the Tree Spires. It is the juvenile form of the Vent Garden.",
+    "displayName": "Juvenile Ventgarden",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/88/Juvenile_Ventgarden_Fauna.png/revision/latest/scale-to-width-down/296?cb=20210806225231",
+    "key": "juvenile ventgarden",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Juvenile_Ventgarden"
+  },
+  "kyanite": {
+    "blurb": "Kyanite is a raw material that appears as an angular blue gemstone. It can be found clustered together in a large crystalline formation in both Lava Zones, or alone inside the Lava Castle.",
+    "displayName": "Kyanite",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e4/Kyanite.png/revision/latest?cb=20260501102945",
+    "key": "kyanite",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Kyanite_(Subnautica)"
+  },
+  "l compartment": {
+    "blurb": "The L Compartment is a Seabase module that has the appearance of the letter \"L\".",
+    "displayName": "L Compartment",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/3c/L_Compartment.png/revision/latest?cb=20260501102942",
+    "key": "l compartment",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/L_Compartment_(Subnautica)"
+  },
+  "l glass compartment": {
+    "blurb": "The L Glass Compartment is a Seabase module that has the appearance of a slightly shorn letter \"L\". It provides less hull integrity than an L Compartment but provides a more visually appealing design.",
+    "displayName": "L Glass Compartment",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f4/L_Glass_Compartment.png/revision/latest?cb=20190425042947",
+    "key": "l glass compartment",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/L_Glass_Compartment_(Subnautica)"
+  },
+  "ladder": {
+    "blurb": "The Ladder is a Seabase component intended to allow the player to climb vertically between adjacent seabase modules.",
+    "displayName": "Ladder",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/63/Ladder.png/revision/latest?cb=20260501102943",
+    "key": "ladder",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ladder_(Subnautica)"
+  },
+  "laser cutter": {
+    "blurb": "The Laser Cutter is a tool crafted at the Fabricator. Fragments of the Laser Cutter must be scanned in order for its blueprint to be unlocked.",
+    "displayName": "Laser Cutter",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/33/Laser_Cutter.png/revision/latest?cb=20190425040317",
+    "key": "laser cutter",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Laser_Cutter_(Subnautica)"
+  },
+  "lava larva": {
+    "blurb": "The Lava Larva is a mid-sized, parasitic fauna species which resides within the Lava Zones.",
+    "displayName": "Lava Larva",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/cb/Lava_Larva_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170908002837",
+    "key": "lava larva",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Lava_Larva"
+  },
+  "lava lizard": {
+    "blurb": "The Lava Lizard is a mid-sized, aggressive fauna species, dominating the areas of the Inactive Lava Zone and the Lava Lakes, as well as inhabiting the Lava Castle's interior.",
+    "displayName": "Lava Lizard",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/4f/Lava_Lizard_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170127184600",
+    "key": "lava lizard",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Lava_Lizard"
+  },
+  "lead": {
+    "blurb": "Lead is a raw material acquired from Sandstone Outcrops, and can also be found as a large resource deposit. They appear as aggregates of roughly uniform, cubic crystalline mineral formations.",
+    "displayName": "Lead",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e8/Lead.png/revision/latest?cb=20260501110239",
+    "key": "lead",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Lead_(Subnautica)"
+  },
+  "light stick": {
+    "blurb": "The Light Stick is a tool that provides light for its surroundings.",
+    "displayName": "Light Stick",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/a/ad/LED_Light.png/revision/latest?cb=20190425040323",
+    "key": "light stick",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Light_Stick_(Subnautica)"
+  },
+  "lightweight high capacity tank": {
+    "blurb": "The Lightweight High Capacity Tank (henceforth LW-HCT) is an equipment upgrade for the High Capacity O₂ Tank, giving the same +90 units of oxygen (for a total of 135), but with a slightly lower Swimming Speed penalty, -0.1 m/s underwater and -0.13 m/s on the surface, rather…",
+    "displayName": "Lightweight High Capacity Tank",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/81/Plasteel_Tank.png/revision/latest?cb=20190425024056",
+    "key": "lightweight high capacity tank",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Lightweight_High_Capacity_Tank"
+  },
+  "lily paddler": {
+    "blurb": "The Lily Paddler is a defensive, herbivorous fauna species.",
+    "displayName": "Lily Paddler",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/4f/Lily_Paddler_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210806231355",
+    "key": "lily paddler",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Lily_Paddler"
+  },
+  "limestone outcrop": {
+    "blurb": "The Limestone Outcrop is a Harvesting Node that contains Raw Materials, either Copper or Titanium. It can be found on the seabed and walls of many different Biomes.",
+    "displayName": "Limestone Outcrop",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b1/LimestoneNewInGame1.png/revision/latest/scale-to-width-down/400?cb=20170422143731",
+    "key": "limestone outcrop",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Limestone_Outcrop_(Subnautica)"
+  },
+  "lithium": {
+    "blurb": "Lithium is a raw material found in many Biomes. Lithium can be found in single form both above and below water, as well as in shale outcrops.",
+    "displayName": "Lithium",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/cf/Lithium.png/revision/latest?cb=20260501103121",
+    "key": "lithium",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Lithium_(Subnautica)"
+  },
+  "lithium ion battery": {
+    "blurb": null,
+    "displayName": "Lithium Ion Battery",
+    "image": null,
+    "key": "lithium ion battery",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cut_Content"
+  },
+  "locker": {
+    "blurb": "The Locker is a larger version of the Wall Locker with a 6&times;8 (48) storage capacity. It is constructed with the Habitat Builder and can be placed inside a Seabase module or inside the Cyclops.",
+    "displayName": "Locker",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/19/Locker.png/revision/latest?cb=20260501103146",
+    "key": "locker",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Locker_(Subnautica)"
+  },
+  "loot sensor fragment": {
+    "blurb": null,
+    "displayName": "Loot Sensor Fragment",
+    "image": null,
+    "key": "loot sensor fragment",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Loot_Sensor_Fragment"
+  },
+  "loot sensor lithium": {
+    "blurb": null,
+    "displayName": "Loot Sensor Lithium",
+    "image": null,
+    "key": "loot sensor lithium",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Loot_Sensor_Lithium"
+  },
+  "loot sensor metal": {
+    "blurb": null,
+    "displayName": "Loot Sensor Metal",
+    "image": null,
+    "key": "loot sensor metal",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Loot_Sensor_Metal"
+  },
+  "lordminion hull plate": {
+    "blurb": null,
+    "displayName": "LordMinion Hull Plate",
+    "image": null,
+    "key": "lordminion hull plate",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/LordMinion_Hull_Plate"
+  },
+  "lubricant": {
+    "blurb": "Lubricant is a Basic Material crafted using a Fabricator. It is used in various recipes.",
+    "displayName": "Lubricant",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/77/Lubricant.png/revision/latest?cb=20260501103151",
+    "key": "lubricant",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Lubricant_(Subnautica)"
+  },
+  "magmarang": {
+    "blurb": "The Magmarang is a small, passive fauna species and subspecies of the Boomerang.",
+    "displayName": "Magmarang",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b4/Magmarang_Fauna.png/revision/latest/scale-to-width-down/400?cb=20160804040015",
+    "key": "magmarang",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Magmarang"
+  },
+  "magnetite": {
+    "blurb": "Magnetite is a raw material, of which the item form is found abundantly in the Mountains and Mountains Caves, as well as within the Jellyshroom Cave and Lost River.",
+    "displayName": "Magnetite",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c8/Magnetite.png/revision/latest?cb=20260501103234",
+    "key": "magnetite",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Magnetite_(Subnautica)"
+  },
+  "markiplier hull plate": {
+    "blurb": null,
+    "displayName": "Markiplier Hull Plate",
+    "image": null,
+    "key": "markiplier hull plate",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Markiplier_Hull_Plate"
+  },
+  "marla": {
+    "blurb": null,
+    "displayName": "Marla",
+    "image": null,
+    "key": "marla",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Marla"
+  },
+  "medical kit fabricator": {
+    "blurb": "The Medical Kit Fabricator is an appliance that can create First Aid Kits.",
+    "displayName": "Medical Kit Fabricator",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/65/Medical_Kit_Fabricator.png/revision/latest?cb=20200902071926",
+    "key": "medical kit fabricator",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Medical_Kit_Fabricator"
+  },
+  "mercury ore": {
+    "blurb": null,
+    "displayName": "Mercury Ore",
+    "image": null,
+    "key": "mercury ore",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cut_Content"
+  },
+  "mesmer": {
+    "blurb": "The Mesmer is an aggressive life form belonging to the Fauna category.",
+    "displayName": "Mesmer",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b3/Mesmer_Fauna.png/revision/latest/scale-to-width-down/400?cb=20160222223827",
+    "key": "mesmer",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Mesmer"
+  },
+  "metal salvage": {
+    "blurb": "Metal Salvage is a raw material found scattered on the seabed, usually in Biomes close to the Aurora. The PDA states it is illegal to salvage larger pieces of Alterra Corporation ships, although these salvages are okay.",
+    "displayName": "Metal Salvage",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/a/a4/Metal_Salvage.png/revision/latest?cb=20190425034841",
+    "key": "metal salvage",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Metal_Salvage_(Subnautica)"
+  },
+  "mobile vehicle bay": {
+    "blurb": "The Mobile Vehicle Bay is a deployable item that allows the player to construct vehicles. It can be crafted by using the Fabricator.",
+    "displayName": "Mobile Vehicle Bay",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/30/Mobile_Vehicle_Bay.png/revision/latest?cb=20190425010636",
+    "key": "mobile vehicle bay",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Mobile_Vehicle_Bay_(Subnautica)"
+  },
+  "modification station": {
+    "blurb": "The Modification Station is an Appliance that can be placed inside the Cyclops or inside a Seabase module. The Modification Station can upgrade tools, equipment and vehicle modules.",
+    "displayName": "Modification Station",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/6d/Modification_Station.png/revision/latest?cb=20190425044252",
+    "key": "modification station",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Modification_Station_(Subnautica)"
+  },
+  "moonpool": {
+    "blurb": "The Moonpool is a Seabase module which is constructed with the Habitat Builder. It functions as a dock and charging station for a Seamoth or Prawn Suit and is the only room where the Vehicle Upgrade Console can be placed.",
+    "displayName": "Moonpool",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/39/Moon_Pool.png/revision/latest?cb=20190425043245",
+    "key": "moonpool",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Moonpool_(Subnautica)"
+  },
+  "multipurpose room": {
+    "blurb": "The Multipurpose Room is a Seabase Module. It is a large drum-shaped module with an octagonal interior, which by default is empty.",
+    "displayName": "Multipurpose Room",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/68/Multipurpose_Room.png/revision/latest?cb=20190425043237",
+    "key": "multipurpose room",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Multipurpose_Room_(Subnautica)"
+  },
+  "muyskerm hull plate": {
+    "blurb": null,
+    "displayName": "Muyskerm Hull Plate",
+    "image": null,
+    "key": "muyskerm hull plate",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Muyskerm_Hull_Plate"
+  },
+  "nanowires": {
+    "blurb": null,
+    "displayName": "Nanowires",
+    "image": null,
+    "key": "nanowires",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cut_Content"
+  },
+  "neptune boosters": {
+    "blurb": null,
+    "displayName": "Neptune Boosters",
+    "image": null,
+    "key": "neptune boosters",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Neptune_Boosters"
+  },
+  "neptune cockpit": {
+    "blurb": null,
+    "displayName": "Neptune Cockpit",
+    "image": null,
+    "key": "neptune cockpit",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Neptune_Cockpit"
+  },
+  "neptune fuel reserve": {
+    "blurb": null,
+    "displayName": "Neptune Fuel Reserve",
+    "image": null,
+    "key": "neptune fuel reserve",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Neptune_Fuel_Reserve"
+  },
+  "neptune gantry": {
+    "blurb": null,
+    "displayName": "Neptune Gantry",
+    "image": null,
+    "key": "neptune gantry",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Neptune_Gantry"
+  },
+  "neptune launch platform": {
+    "blurb": null,
+    "displayName": "Neptune Launch Platform",
+    "image": null,
+    "key": "neptune launch platform",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Neptune_Launch_Platform"
+  },
+  "nickel ore": {
+    "blurb": "Nickel Ore is a raw material that is found exclusively in the Lost River and some parts of the Inactive Lava Zone. It can be found as a Large Resource Deposit and as loose chunks of ore on the seabed.",
+    "displayName": "Nickel Ore",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f3/Nickel_Ore.png/revision/latest?cb=20190425034819",
+    "key": "nickel ore",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Nickel_Ore_(Subnautica)"
+  },
+  "noot fish": {
+    "blurb": "The Noot Fish is a small predatory, and edible fauna species.",
+    "displayName": "Noot Fish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/5c/Noot_Fish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20210807002557",
+    "key": "noot fish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Noot_Fish"
+  },
+  "nuclear reactor": {
+    "blurb": "The Nuclear Reactor processes Uraninite Crystal-based Reactor Rods into Energy for use by a Seabase. The Nuclear Reactor is constructed with the Habitat Builder, and can only be placed in the centers of a Multipurpose Room or Large Room.",
+    "displayName": "Nuclear Reactor",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/99/Nuclear_Reactor.png/revision/latest?cb=20190425043844",
+    "key": "nuclear reactor",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Nuclear_Reactor_(Subnautica)"
+  },
+  "nuclear waste disposal": {
+    "blurb": "The Nuclear Waste Disposal is a Miscellaneous Item built with the Habitat Builder. Its Blueprint is acquired by scanning Nuclear Waste Disposals found among the wreckage in the Aurora and Wrecks.",
+    "displayName": "Nuclear Waste Disposal",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/85/Lab_Trash_Can.png/revision/latest?cb=20190425044807",
+    "key": "nuclear waste disposal",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Nuclear_Waste_Disposal_(Subnautica)"
+  },
+  "observatory": {
+    "blurb": "The Observatory is a Habitat Compartments module which is used to observe the ocean and life forms in their natural habitat.",
+    "displayName": "Observatory",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b4/Observatory.png/revision/latest?cb=20260501103546",
+    "key": "observatory",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Observatory_(Subnautica)"
+  },
+  "oculus": {
+    "blurb": "The Oculus is a small, passive fauna species only found in the Jellyshroom Cave. It is catchable and edible, raw, cooked or cured.",
+    "displayName": "Oculus",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d5/Oculus_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170801013546",
+    "key": "oculus",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Oculus"
+  },
+  "office chair": {
+    "blurb": null,
+    "displayName": "Office Chair",
+    "image": null,
+    "key": "office chair",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Chairs"
+  },
+  "orange tablet": {
+    "blurb": "The Orange Tablet is the rarest Alien Tablet. It can be found in the Deep Grand Reef Degasi Seabase on a desk.",
+    "displayName": "Orange Tablet",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/7c/Orange_Tablet.png/revision/latest?cb=20190425035734",
+    "key": "orange tablet",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Orange_Tablet"
+  },
+  "pathfinder tool": {
+    "blurb": "The Pathfinder Tool is a tool that the player can use to find their way back during cave exploration. It is crafted using the Fabricator once you cut some creepvine with your knife.",
+    "displayName": "Pathfinder Tool",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/13/Pathfinder_Tool.png/revision/latest?cb=20260501103609",
+    "key": "pathfinder tool",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Pathfinder_Tool_(Subnautica)"
+  },
+  "peeper": {
+    "blurb": "The Peeper is a small, yet fast, passive fauna species that could be considered the mascot of Subnautica. It is easily identified by its large, bright yellow eyes.",
+    "displayName": "Peeper",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/be/Peeper_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170807124915",
+    "key": "peeper",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Peeper"
+  },
+  "pengling": {
+    "blurb": "The Pengling is a small predatory fauna species and the juvenile form of the Pengwing. They are capable of being picked up by the player, and are the only non-Food creature that can be placed in an Aquarium or Seatruck Aquarium Module.",
+    "displayName": "Pengling",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/63/Pengling.png/revision/latest/scale-to-width-down/320?cb=20190127223654",
+    "key": "pengling",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Pengling"
+  },
+  "pengwing": {
+    "blurb": "The Pengwing is a small predatory fauna species and the adult form of the Pengling.",
+    "displayName": "Pengwing",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f4/Pengwing_Fauna.png/revision/latest/scale-to-width-down/225?cb=20210807010927",
+    "key": "pengwing",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Pengwing"
+  },
+  "picture frame": {
+    "blurb": "The Picture Frame is a decorative Miscellaneous Item that is constructed with the Habitat Builder and placed inside a Cyclops or a Seabase module. It allows the player to display pictures that they have taken with their PDA.",
+    "displayName": "Picture Frame",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e1/Picture_Frame.png/revision/latest?cb=20260501110412",
+    "key": "picture frame",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Picture_Frame_(Subnautica)"
+  },
+  "pinnacarid": {
+    "blurb": "The Pinnacarid is a friendly fauna species in Subnautica: Below Zero A small, intelligent and social predator species that effectively fills the role filled by seals on Earth. They are a predator of small fish and are friendly towards the Player.",
+    "displayName": "Pinnacarid",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/4d/Pinnacarid_Fauna.png/revision/latest?cb=20190127223654",
+    "key": "pinnacarid",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Pinnacarid"
+  },
+  "pipe": {
+    "blurb": null,
+    "displayName": "Pipe",
+    "image": null,
+    "key": "pipe",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Pipes"
+  },
+  "plant shelf": {
+    "blurb": "The Plant Shelf is an Interior Module that allows the player to plant and grow land-based Flora from the walls of the Seabase and Cyclops.",
+    "displayName": "Plant Shelf",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c2/Plant_Shelf.png/revision/latest?cb=20190425044300",
+    "key": "plant shelf",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Plant_Shelf_(Subnautica)"
+  },
+  "plasteel ingot": {
+    "blurb": "Plasteel Ingots are a crafted item in the materials tree of the Fabricator. The player can only craft Plasteel Ingots after they have completed the Seamoth, Prawn Suit or Cyclops blueprints.",
+    "displayName": "Plasteel Ingot",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/fc/Plasteel_Ingot.png/revision/latest?cb=20190424235344",
+    "key": "plasteel ingot",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Plasteel_Ingot_(Subnautica)"
+  },
+  "polyaniline": {
+    "blurb": "Polyaniline is a high conductance polymer. It is an advanced material that can be crafted with the Fabricator.",
+    "displayName": "Polyaniline",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/82/Polyaniline.png/revision/latest?cb=20260501103704",
+    "key": "polyaniline",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Polyaniline_(Subnautica)"
+  },
+  "power cell": {
+    "blurb": "The Power Cell is an electronics item that can be crafted in the Fabricator. Power Cells can only be crafted after the player has crafted a Battery.",
+    "displayName": "Power Cell",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/9a/Power_Cell.png/revision/latest?cb=20190425011344",
+    "key": "power cell",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Power_Cell_(Subnautica)"
+  },
+  "power cell charger": {
+    "blurb": "The Power Cell Charger is an Appliance that can be built using the Habitat Builder and placed in a Cyclops or Seabase. It is used to recharge Power Cells.",
+    "displayName": "Power Cell Charger",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/16/Power_Cell_Charger.png/revision/latest?cb=20190425044353",
+    "key": "power cell charger",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Power_Cell_Charger_(Subnautica)"
+  },
+  "power glide": {
+    "blurb": null,
+    "displayName": "Power Glide",
+    "image": null,
+    "key": "power glide",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Power_Glide"
+  },
+  "power transmitter": {
+    "blurb": "The Power Transmitter is a Power module that extends the range of a power source. It is constructed with the Habitat Builder and can be placed on the seabed.",
+    "displayName": "Power Transmitter",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/fb/Power_Transmitter.png/revision/latest?cb=20190425043537",
+    "key": "power transmitter",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Power_Transmitter_(Subnautica)"
+  },
+  "prawn suit": {
+    "blurb": "The Pressure Re-Active Waterproof Nano Suit Mk.III (abbv. Prawn Suit Mk.III) is a bipedal mechanical walker, designed for use in challenging and extreme-pressure environments.",
+    "displayName": "Prawn Suit",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/42/Prawn_Suit.png/revision/latest?cb=20190425045054",
+    "key": "prawn suit",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Prawn_Suit_(Subnautica)"
+  },
+  "prawn suit depth module mk1": {
+    "blurb": "The Prawn Suit Depth Module MK1 is an upgrade module for the Prawn Suit which increases the vehicle's crush depth from 900m to 1300m. It can be added by placing the module in the upgrade panel, located on the left side of the Prawn Suit.",
+    "displayName": "Prawn Suit Depth Module MK1",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/ff/Prawn_Suit_Pressure_Compensator_Mark_1.png/revision/latest?cb=20190425041616",
+    "key": "prawn suit depth module mk1",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Prawn_Suit_Depth_Module_MK1_(Subnautica)"
+  },
+  "prawn suit depth module mk2": {
+    "blurb": "The Prawn Suit Depth Module MK2 is an upgrade module for the Prawn Suit that increases the vehicle's crush depth from 900m to 1700m. It can be installed by placing the module in the upgrade panel, located on the left side of the Prawn Suit.",
+    "displayName": "Prawn Suit Depth Module MK2",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/80/Prawn_Suit_Depth_Module_MK2.png/revision/latest?cb=20190425041619",
+    "key": "prawn suit depth module mk2",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Prawn_Suit_Depth_Module_MK2_(Subnautica)"
+  },
+  "prawn suit drill arm": {
+    "blurb": "The Prawn Suit Drill Arm is an upgrade for the Prawn Suit which replaces one of the arms with a drill arm. It is used to mine resources from large resource deposits, automatically placing the resources it drills into the storage compartment(s) on the Prawn Suit's back.",
+    "displayName": "Prawn Suit Drill Arm",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/6b/Exosuit_Drill_Arm.png/revision/latest?cb=20190425041806",
+    "key": "prawn suit drill arm",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Prawn_Suit_Drill_Arm_(Subnautica)"
+  },
+  "prawn suit grappling arm": {
+    "blurb": "The Prawn Suit Grappling Arm is an upgrade module for the Prawn Suit which replaces an arm with a grappling hook which can be fired and will latch onto surfaces to pull the Prawn Suit towards it.",
+    "displayName": "Prawn Suit Grappling Arm",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/2/2e/Exosuit_Grappling_Arm_Module.png/revision/latest?cb=20190425041813",
+    "key": "prawn suit grappling arm",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Prawn_Suit_Grappling_Arm_(Subnautica)"
+  },
+  "prawn suit jump jet upgrade": {
+    "blurb": "The Prawn Suit Jump Jet Upgrade is an upgrade module for the Prawn Suit which greatly increases the power of the thrusters when equipped, giving faster acceleration and a much longer-lasting boost.",
+    "displayName": "Prawn Suit Jump Jet Upgrade",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/75/Exosuit_Jet_Jump_Upgrade.png/revision/latest?cb=20190425042200",
+    "key": "prawn suit jump jet upgrade",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Prawn_Suit_Jump_Jet_Upgrade_(Subnautica)"
+  },
+  "prawn suit propulsion cannon": {
+    "blurb": "The Prawn Suit Propulsion Cannon is an upgrade for the Prawn Suit. It appears as a larger version of the regular propulsion cannon, and can be fitted as an arm on the Prawn Suit.",
+    "displayName": "Prawn Suit Propulsion Cannon",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/45/Propulsion_Cannon_for_Exosuit.png/revision/latest?cb=20190425041857",
+    "key": "prawn suit propulsion cannon",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Prawn_Suit_Propulsion_Cannon_(Subnautica)"
+  },
+  "prawn suit thermal reactor": {
+    "blurb": "The Prawn Suit Thermal Reactor is an upgrade for the Prawn Suit that generates power in areas that are 30°C or higher.",
+    "displayName": "Prawn Suit Thermal Reactor",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e3/Exosuit_Thermal_Reactor_Module.png/revision/latest?cb=20190425042211",
+    "key": "prawn suit thermal reactor",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Prawn_Suit_Thermal_Reactor_(Subnautica)"
+  },
+  "prawn suit torpedo arm": {
+    "blurb": "The Prawn Suit Torpedo Arm is an upgrade for the Prawn Suit. When equipped, it replaces one of the Prawn Suit's standard arms with a magazine-fed double-barrelled torpedo launcher.",
+    "displayName": "Prawn Suit Torpedo Arm",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b1/Prawn_Suit_Torpedo_Arm.png/revision/latest?cb=20190425041824",
+    "key": "prawn suit torpedo arm",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Prawn_Suit_Torpedo_Arm_(Subnautica)"
+  },
+  "preston's plant leaf": {
+    "blurb": "The Preston's Plant is a terrestrial flora species that can be found exclusively in Marguerit's Greenhouse in the East Arctic. Fruit can be harvested from it, and as a bonus, the player can feed the fruit to Snow Stalkers and their offspring.",
+    "displayName": "Preston's Plant Leaf",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/cf/Preston%27s_Plant_Flora.png/revision/latest/scale-to-width-down/337?cb=20210807013617",
+    "key": "preston's plant leaf",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Preston's_Plant"
+  },
+  "propulsion cannon": {
+    "blurb": "The Propulsion Cannon is a tool used to lift and remotely move around objects nominally weighing up to 25 kg, at a range of up to 20 m, including many things the player could not lift by hand.",
+    "displayName": "Propulsion Cannon",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/63/Propulsion_Cannon.png/revision/latest?cb=20190425040434",
+    "key": "propulsion cannon",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Propulsion_Cannon_(Subnautica)"
+  },
+  "purple pinecone": {
+    "blurb": "The Purple Pinecone is a very rare flora species that acts as a harvesting node. It can be harvested for salt deposits without the use of any tools.",
+    "displayName": "Purple Pinecone",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/fe/Purple_Pinecone_Flora.png/revision/latest/scale-to-width-down/400?cb=20170625232157",
+    "key": "purple pinecone",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Purple_Pinecone"
+  },
+  "purple tablet": {
+    "blurb": "The Purple Tablet is usually the first Alien Tablet to be found, and is very frequently used in a number of locations. There are currently eight working tablets found in the game.",
+    "displayName": "Purple Tablet",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/eb/Purple_Tablet.png/revision/latest?cb=20190425035915",
+    "key": "purple tablet",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Purple_Tablet"
+  },
+  "quartz": {
+    "blurb": "Quartz is a raw material found on the seabed of many Biomes and in most Caves.",
+    "displayName": "Quartz",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/cf/Quartz.png/revision/latest?cb=20260501110525",
+    "key": "quartz",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Quartz_(Subnautica)"
+  },
+  "quilted double bed": {
+    "blurb": null,
+    "displayName": "Quilted Double Bed",
+    "image": null,
+    "key": "quilted double bed",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Beds"
+  },
+  "rabbit ray": {
+    "blurb": "The Rabbit Ray is a passive fauna species which dwells mainly in the Kelp Forest and Safe Shallows, but can often be found in the Crash Zone. It is named after its two large orange ears.",
+    "displayName": "Rabbit Ray",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/99/Rabbit_Ray_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170905220049",
+    "key": "rabbit ray",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Rabbit_Ray"
+  },
+  "radiation suit": {
+    "blurb": "The Radiation Suit is a piece of Equipment which prevents player damage from Radiation. The blueprint is unlocked automatically after the Aurora has exploded.",
+    "displayName": "Radiation Suit",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/3f/Radiation_Suit.png/revision/latest?cb=20190425024333",
+    "key": "radiation suit",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Radiation_Suit"
+  },
+  "radio": {
+    "blurb": "The Radio is an item that can be constructed with the Habitat Builder. One is also found in Lifepod 5, but it needs to be fixed with the Repair Tool in order to function.",
+    "displayName": "Radio",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/31/Radio.png/revision/latest?cb=20260501110527",
+    "key": "radio",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Radio"
+  },
+  "reactor rod": {
+    "blurb": "The Reactor Rod is an electronic item crafted using a Fabricator. It is used to power Nuclear Reactors.",
+    "displayName": "Reactor Rod",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/0/04/Reactor_Rod.png/revision/latest?cb=20190425011351",
+    "key": "reactor rod",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Reactor_Rod_(Subnautica)"
+  },
+  "reaper leviathan": {
+    "blurb": "The Reaper Leviathan is an aggressive leviathan class fauna species usually found swimming in large open areas, such as the Crash Zone, Dunes, and Mountains. It is the third-largest aggressive creature in the game and fifth largest overall.",
+    "displayName": "Reaper Leviathan",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/eb/Reaper_Leviathan_Fauna.png/revision/latest/scale-to-width-down/400?cb=20191026175551",
+    "key": "reaper leviathan",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Reaper_Leviathan"
+  },
+  "rebreather": {
+    "blurb": "The Rebreather is a piece of equipment which is crafted using the Fabricator. Its purpose is to negate the Oxygen consumption penalty that occurs when diving below 100m, keeping it at a consistent rate of one unit per second regardless of depth.",
+    "displayName": "Rebreather",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/bb/Rebreather.png/revision/latest?cb=20260501110556",
+    "key": "rebreather",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Rebreather_(Subnautica)"
+  },
+  "red eyeye": {
+    "blurb": "The Red Eyeye is a passive fauna species and close relative of the Eyeye. It is found in the Inactive Lava Zone and Lava Lakes.",
+    "displayName": "Red Eyeye",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c4/Red_Eyeye_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170705182451",
+    "key": "red eyeye",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Red_Eyeye"
+  },
+  "reefback advanced structure": {
+    "blurb": "The Reefback Leviathan is a passive leviathan class fauna species. It is the third largest passive life form.",
+    "displayName": "Reefback Advanced Structure",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/72/Reefback_Leviathan_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170715180947",
+    "key": "reefback advanced structure",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Reefback_Leviathan"
+  },
+  "reefback dna": {
+    "blurb": "The Reefback Leviathan is a passive leviathan class fauna species. It is the third largest passive life form.",
+    "displayName": "Reefback DNA",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/72/Reefback_Leviathan_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170715180947",
+    "key": "reefback dna",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Reefback_Leviathan"
+  },
+  "reefback leviathan": {
+    "blurb": "The Reefback Leviathan is a passive leviathan class fauna species. It is the third largest passive life form.",
+    "displayName": "Reefback Leviathan",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/72/Reefback_Leviathan_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170715180947",
+    "key": "reefback leviathan",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Reefback_Leviathan"
+  },
+  "reefback shell": {
+    "blurb": "The Reefback Leviathan is a passive leviathan class fauna species. It is the third largest passive life form.",
+    "displayName": "Reefback Shell",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/72/Reefback_Leviathan_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170715180947",
+    "key": "reefback shell",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Reefback_Leviathan"
+  },
+  "reginald": {
+    "blurb": "The Reginald is a common, passive, herbivorous fauna species.",
+    "displayName": "Reginald",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/8a/Reginald_Fauna.png/revision/latest/scale-to-width-down/400?cb=20180105215608",
+    "key": "reginald",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Reginald"
+  },
+  "reinforced dive suit": {
+    "blurb": "The Reinforced Dive Suit is a piece of equipment crafted in the Fabricator using specially armored fibers. It takes up four slots (2x2) in the player's inventory.",
+    "displayName": "Reinforced Dive Suit",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/2/29/Reinforced_Dive_Suit.png/revision/latest?cb=20190425024420",
+    "key": "reinforced dive suit",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Reinforced_Dive_Suit_(Subnautica)"
+  },
+  "reinforcement": {
+    "blurb": "The Reinforcement is a Seabase compartment that increases its respective base's hull integrity. Each Reinforcement adds 7 units to the Seabase's hull integrity.",
+    "displayName": "Reinforcement",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/3b/Reinforcement.png/revision/latest?cb=20260501104017",
+    "key": "reinforcement",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Reinforcement_(Subnautica)"
+  },
+  "repair tool": {
+    "blurb": "The Repair Tool is a tool used to repair damage on vehicles, Seabases, Lifepod 5's Radio and the secondary systems, damaged doors in the Aurora and its drive core. It is powered with a Battery.",
+    "displayName": "Repair Tool",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/ea/Repair_Tool.png/revision/latest?cb=20190425040419",
+    "key": "repair tool",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Repair_Tool_(Subnautica)"
+  },
+  "repulsion cannon": {
+    "blurb": "The Repulsion Cannon is a tool and a sidegrade to the Propulsion Cannon that can be crafted at the Modification Station.",
+    "displayName": "Repulsion Cannon",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/7a/Repulsion_Cannon.png/revision/latest?cb=20190425040504",
+    "key": "repulsion cannon",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Repulsion_Cannon"
+  },
+  "ribbon plant": {
+    "blurb": "The Ribbon Plant is a flora species required to craft batteries.",
+    "displayName": "Ribbon Plant",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/ee/Ribbon_Plant_Flora.png/revision/latest/scale-to-width-down/320?cb=20210807021554",
+    "key": "ribbon plant",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ribbon_Plant"
+  },
+  "river prowler": {
+    "blurb": "The River Prowler is a large, aggressive fauna species that dwells exclusively in the Lost River.",
+    "displayName": "River Prowler",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b3/River_Prowler_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170617165437",
+    "key": "river prowler",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/River_Prowler"
+  },
+  "rock": {
+    "blurb": "The Rock is a harvesting node that contains Raw Materials, like Copper Ore, Titanium, Gold and Silver Ore.",
+    "displayName": "Rock",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/0/0b/Rock.png/revision/latest/scale-to-width-down/400?cb=20210807022036",
+    "key": "rock",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Rock"
+  },
+  "rock puncher": {
+    "blurb": "The Rock Puncher is a large, aggressive species of Fauna. The Rock Puncher was first designed for the original game which takes place in The Crater but was scrapped, eventually being revived for Below Zero.",
+    "displayName": "Rock Puncher",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/ed/Rock_Puncher_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210807022001",
+    "key": "rock puncher",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Rock_Puncher"
+  },
+  "rockgrub": {
+    "blurb": "The Rockgrub is a very small, passive fauna species that mostly dwells in cavernous areas.",
+    "displayName": "Rockgrub",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e6/Rockgrub_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170106222303",
+    "key": "rockgrub",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Rockgrub_(Subnautica)"
+  },
+  "root globule": {
+    "blurb": "Root Pustules are a raw material found growing on the Kelp Roots in the Arctic Kelp Caves. Root Pustules are a high valued fuel source for the Bioreactor.",
+    "displayName": "Root Globule",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/bf/Root_Globule_Icon.png/revision/latest?cb=20210807023458",
+    "key": "root globule",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Root_Pustule"
+  },
+  "ruby": {
+    "blurb": "Ruby is a raw material commonly found throughout the Grand Reef, Lost River, and the Deep Sparse Reef. It is used for advanced vehicle construction and modification, and ocurrs abundantly on thermal vents.",
+    "displayName": "Ruby",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b8/Aluminum_Oxide_Crystal.png/revision/latest?cb=20190425034945",
+    "key": "ruby",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ruby_(Subnautica)"
+  },
+  "salt deposit": {
+    "blurb": "Salt Deposits are raw materials commonly found on the seabed.",
+    "displayName": "Salt Deposit",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/4c/Salt_Deposit.png/revision/latest?cb=20190425034959",
+    "key": "salt deposit",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Salt_Deposit_(Subnautica)"
+  },
+  "sand shark": {
+    "blurb": "The Sand Shark is a fauna species dwelling mostly in the Grassy Plateaus, Crash Zone, and the Dunes. They prefer to stay close to, or beneath the seafloor and never wander near the surface.",
+    "displayName": "Sand Shark",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/bb/Sand_Shark_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170901190905",
+    "key": "sand shark",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Sand_Shark"
+  },
+  "sandstone outcrop": {
+    "blurb": "The Sandstone Outcrop is a Harvesting Node that contains Raw Materials such as Silver Ore and Gold.",
+    "displayName": "Sandstone Outcrop",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/4f/SandstoneNewInGame1.png/revision/latest/scale-to-width-down/400?cb=20170422144142",
+    "key": "sandstone outcrop",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Sandstone_Outcrop"
+  },
+  "scanner": {
+    "blurb": "The Scanner is a tool capable of scanning Fragments, lifeforms, technology, flora, the Player's body, and other objects scattered around the map, which get added to the Databank.",
+    "displayName": "Scanner",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/78/Scanner.png/revision/latest?cb=20260501110744",
+    "key": "scanner",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Scanner_(Subnautica)"
+  },
+  "scanner room": {
+    "blurb": "The Scanner Room is a Seabase module. It is constructed with the Habitat Builder and allows the player to generate a 3D map of the surrounding Biome, scan for resources, and conduct scouting via controllable Camera Drones.",
+    "displayName": "Scanner Room",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/bf/Scanner_Room.png/revision/latest?cb=20190425043304",
+    "key": "scanner room",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Scanner_Room_(Subnautica)"
+  },
+  "scanner room hud chip": {
+    "blurb": "The Scanner Room HUD Chip is a crafted piece of Equipment made using the Fabricator inside the Scanner Room. It is used to display Raw Materials, Wrecks, Harvesting Nodes, and Data Boxes located by scanner rooms within 500m of the player on the HUD.",
+    "displayName": "Scanner Room HUD Chip",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/99/Scanner_Room_HUD_Chip.png/revision/latest?cb=20190425035254",
+    "key": "scanner room hud chip",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Scanner_Room_HUD_Chip_(Subnautica)"
+  },
+  "scanner room range upgrade": {
+    "blurb": "The Scanner Room Range Upgrade is an upgrade module for the Scanner Room.",
+    "displayName": "Scanner Room Range Upgrade",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d3/Scanner_Room_Range_Upgrade.png/revision/latest?cb=20190425035309",
+    "key": "scanner room range upgrade",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Scanner_Room_Range_Upgrade_(Subnautica)"
+  },
+  "scanner room speed upgrade": {
+    "blurb": "The Scanner Room Speed Upgrade is an Upgrade Module for the Scanner Room, which decreases the time the Scanner Room takes to scan nodes, as the name implies. Each upgrade reduces the base scan time of fourteen seconds by three seconds.",
+    "displayName": "Scanner Room Speed Upgrade",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/a/ae/Scanner_Room_Speed_Upgrade.png/revision/latest?cb=20190425035310",
+    "key": "scanner room speed upgrade",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Scanner_Room_Speed_Upgrade_(Subnautica)"
+  },
+  "sea crown seed": {
+    "blurb": "The Sea Crown is one of the rarest types of harvestable flora in Subnautica, with only a small number in existence. Overall, it is the third rarest type of flora in Subnautica, behind the Giant Cove Tree and Fern Palm.",
+    "displayName": "Sea Crown Seed",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1b/Sea_Crown_Flora.png/revision/latest/scale-to-width-down/400?cb=20151019202118",
+    "key": "sea crown seed",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Sea_Crown"
+  },
+  "sea emperor leviathan": {
+    "blurb": "The Sea Emperor Leviathan is the largest known living Leviathan class fauna found within the crater in Subnautica. It is sapient and telepathic, but unlike most Leviathans, it is not aggressive.",
+    "displayName": "Sea Emperor Leviathan",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/4e/Sea_Emperor_Leviathan_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170830225350",
+    "key": "sea emperor leviathan",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Sea_Emperor_Leviathan"
+  },
+  "sea monkey": {
+    "blurb": "The Sea Monkey is a medium-sized, intelligent fauna species with a habit of stealing interesting objects.",
+    "displayName": "Sea Monkey",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/64/Sea_Monkey_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210807030726",
+    "key": "sea monkey",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Sea_Monkey"
+  },
+  "sea monkey baby": {
+    "blurb": "The Sea Monkey Baby is a small passive fauna species and the juvenile form of the Sea Monkey.",
+    "displayName": "Sea Monkey Baby",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b7/Sea_Monkey_Fauna_Baby.png/revision/latest/scale-to-width-down/400?cb=20190218224800",
+    "key": "sea monkey baby",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Sea_Monkey_Baby"
+  },
+  "sea treader leviathan": {
+    "blurb": "The Sea Treader Leviathan is a passive leviathan class creature. It can be found in small herds on the seafloor, primarily in the Sea Treader's Path but also in the Grand Reef.",
+    "displayName": "Sea Treader Leviathan",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/da/Sea_Treader_Leviathan_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170801235324",
+    "key": "sea treader leviathan",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Sea_Treader_Leviathan"
+  },
+  "seaglide": {
+    "blurb": "The Seaglide is a handheld deployable vehicle which increases the user's top speed when held. It can be crafted by using the Fabricator.",
+    "displayName": "Seaglide",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/6a/Seaglide.png/revision/latest?cb=20260501104143",
+    "key": "seaglide",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Seaglide_(Subnautica)"
+  },
+  "seamoth": {
+    "blurb": "The Seamoth is a small, versatile one-person submersible and spacecraft capable of sustained high-speed travel over considerable distances.",
+    "displayName": "Seamoth",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d6/Seamoth.png/revision/latest?cb=20260501110814",
+    "key": "seamoth",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Seamoth"
+  },
+  "seamoth depth module mk1": {
+    "blurb": "The Seamoth Depth Module MK1 is an upgrade module that increases the dive depth of the Seamoth to 300 meters. It can be added by placing the module in the upgrade panel, located on the left side of the Seamoth.",
+    "displayName": "Seamoth Depth Module MK1",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b3/Seamoth_Depth_Module_MK1.png/revision/latest?cb=20190425042442",
+    "key": "seamoth depth module mk1",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Seamoth_Depth_Module_MK1"
+  },
+  "seamoth depth module mk2": {
+    "blurb": "The Seamoth Depth Module MK2 is an upgrade module that increases the dive depth of the Seamoth to 500 meters. It can be added by placing the module in the upgrade panel, located on the left side of the Seamoth.",
+    "displayName": "Seamoth Depth Module MK2",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/a/af/Seamoth_Depth_Module_MK2.png/revision/latest?cb=20190425042449",
+    "key": "seamoth depth module mk2",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Seamoth_Depth_Module_MK2"
+  },
+  "seamoth depth module mk3": {
+    "blurb": "The Seamoth Depth Module MK3 is an upgrade module that increases the maximum dive depth of the Seamoth to 900 meters.",
+    "displayName": "Seamoth Depth Module MK3",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/56/Seamoth_Depth_Module_MK3.png/revision/latest?cb=20190425042504",
+    "key": "seamoth depth module mk3",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Seamoth_Depth_Module_MK3"
+  },
+  "seamoth perimeter defense system": {
+    "blurb": "The Seamoth Perimeter Defense System is a defense-oriented Upgrade Module for the Seamoth. The module is crafted in the Vehicle Upgrade Console and must be applied to the Seamoth's upgrade panel to function.",
+    "displayName": "Seamoth Perimeter Defense System",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e1/Seamoth_Perimeter_Defense_System.png/revision/latest?cb=20190425042521",
+    "key": "seamoth perimeter defense system",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Seamoth_Perimeter_Defense_System"
+  },
+  "seamoth reinforcement module": {
+    "blurb": null,
+    "displayName": "Seamoth Reinforcement Module",
+    "image": null,
+    "key": "seamoth reinforcement module",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Seamoth_Reinforcement_Module"
+  },
+  "seamoth solar charger": {
+    "blurb": "The Seamoth Solar Charger is an Upgrade Module that enables the player to recharge their Seamoth's battery while in the sun.",
+    "displayName": "Seamoth Solar Charger",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/a/a1/Seamoth_Solar_Charger.png/revision/latest?cb=20190425042527",
+    "key": "seamoth solar charger",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Seamoth_Solar_Charger"
+  },
+  "seamoth sonar": {
+    "blurb": "The Seamoth Sonar is a Seamoth Upgrade Module that assists in underwater navigation. Activation sends out sound pings whose reflections against the landscape are detected and collectively organized into red \"grids\" that visualize the environment.",
+    "displayName": "Seamoth Sonar",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/dc/Seamoth_Sonar.png/revision/latest?cb=20190425042531",
+    "key": "seamoth sonar",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Seamoth_Sonar"
+  },
+  "shadow leviathan": {
+    "blurb": "The Shadow Leviathan is a species of Leviathan-class predator found in the Crystal Caves and the Fabricator Caverns. It is the main threat of these cave systems and it will relentlessly hunt down its prey.",
+    "displayName": "Shadow Leviathan",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/3e/Shadow_Leviathan_Fauna.png/revision/latest/scale-to-width-down/400?cb=20210807054719",
+    "key": "shadow leviathan",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Shadow_Leviathan"
+  },
+  "shale outcrop": {
+    "blurb": "The Shale Outcrop is a harvesting node that contains raw materials. It can be found on the seabed or be temporarily unearthed by Sea Treader Leviathans.",
+    "displayName": "Shale Outcrop",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/ea/ShaleNewInGameKoosh.png/revision/latest/scale-to-width-down/400?cb=20170422141305",
+    "key": "shale outcrop",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Shale_Outcrop"
+  },
+  "shuttlebug": {
+    "blurb": "Shuttlebugs are a small, passive fauna species. They commonly populate caves, but can also be found in some surface areas, such as the Crag Field, Crash Zone, and Dunes.",
+    "displayName": "Shuttlebug",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/55/Shuttlebug_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170127190121",
+    "key": "shuttlebug",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Shuttlebug"
+  },
+  "sign": {
+    "blurb": "The Sign is a Miscellaneous Item that can be placed inside a Seabase or Cyclops, on a wall or mid-corridor. It is constructed with the Habitat Builder.",
+    "displayName": "Sign",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/5d/Sign.png/revision/latest?cb=20260501110838",
+    "key": "sign",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Sign_(Subnautica)"
+  },
+  "silicone rubber": {
+    "blurb": "Silicone Rubber is a material crafted with a Fabricator.",
+    "displayName": "Silicone Rubber",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d0/Silicone_Rubber.png/revision/latest?cb=20190424235338",
+    "key": "silicone rubber",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Silicone_Rubber_(Subnautica)"
+  },
+  "silver ore": {
+    "blurb": "Silver Ore is a raw material found by breaking Sandstone Outcrops or by harvesting Barnacles. It is a conductive material that is required for making a number of electronics.",
+    "displayName": "Silver Ore",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/97/Silver_Ore.png/revision/latest?cb=20190425035009",
+    "key": "silver ore",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Silver_Ore_(Subnautica)"
+  },
+  "single bed": {
+    "blurb": null,
+    "displayName": "Single Bed",
+    "image": null,
+    "key": "single bed",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Beds"
+  },
+  "single wall shelf": {
+    "blurb": "The Single Wall Shelf is a Miscellaneous Item which can be constructed on Seabase walls using the Habitat Builder.",
+    "displayName": "Single Wall Shelf",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1a/Single_Wall_Shelf.png/revision/latest?cb=20190425044843",
+    "key": "single wall shelf",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Single_Wall_Shelf_(Subnautica)"
+  },
+  "skyray": {
+    "blurb": "The Skyray is a small, passive fauna species. It can be found flying around over the water or in locations with large landmasses such as the Aurora, the Floating Island, or the Mountain Island.",
+    "displayName": "Skyray",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/6b/Skyray_Fauna.png/revision/latest/scale-to-width-down/400?cb=20150920175041",
+    "key": "skyray",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Skyray_(Subnautica)"
+  },
+  "snow stalker": {
+    "blurb": "The Snow Stalker is a large terrestrial predator present in Subnautica: Below Zero. It is a relative of the aquatic Stalker native to the Crater.",
+    "displayName": "Snow Stalker",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/ec/Snowstalker_Fauna.png/revision/latest/scale-to-width-down/400?cb=20190314040249",
+    "key": "snow stalker",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Snow_Stalker"
+  },
+  "snow stalker baby": {
+    "blurb": "The Snow Stalker Baby is the juvenile form of the Snow Stalker. It can be found in the Glacial Basin, almost always alongside adults.",
+    "displayName": "Snow Stalker Baby",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/90/Snow_Stalker_Baby_Fauna.png/revision/latest/scale-to-width-down/400?cb=20210807060731",
+    "key": "snow stalker baby",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Snow_Stalker_Baby"
+  },
+  "snow stalker fur": {
+    "blurb": "Snow Stalker Fur is the fur of Snow Stalkers. It is acquired by interacting with Snow Stalkers while operating a Spy Pengling, or is found in some caves around Glacial Basin.",
+    "displayName": "Snow Stalker Fur",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/fb/Snow_Stalker_Fur_Icon.png/revision/latest?cb=20210807060809",
+    "key": "snow stalker fur",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Snow_Stalker_Fur"
+  },
+  "snowball": {
+    "blurb": "Snowballs are a throwable item that can be gathered from any land biome.",
+    "displayName": "Snowball",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/0/03/Snowball_Icon.png/revision/latest?cb=20210807060951",
+    "key": "snowball",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Snowball"
+  },
+  "solar panel": {
+    "blurb": "The Solar Panel is a generator crafted with the Habitat Builder that converts sunlight into Energy. It is the only power generator available by default and is best used on Seabases close to the surface, being relatively ineffective in deeper biomes.",
+    "displayName": "Solar Panel",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/5d/Solar_Panel.png/revision/latest?cb=20190425043550",
+    "key": "solar panel",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Solar_Panel_(Subnautica)"
+  },
+  "spadefish": {
+    "blurb": "The Spadefish is a small — but larger than other edible fish — passive fauna species. They are very common and can be found in many biomes.",
+    "displayName": "Spadefish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/54/Spadefish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170830224754",
+    "key": "spadefish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Spadefish"
+  },
+  "special hull plate": {
+    "blurb": null,
+    "displayName": "Special Hull Plate",
+    "image": null,
+    "key": "special hull plate",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Special_Hull_Plate"
+  },
+  "specimen analyzer": {
+    "blurb": null,
+    "displayName": "Specimen Analyzer",
+    "image": null,
+    "key": "specimen analyzer",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cut_Content"
+  },
+  "spikey trap": {
+    "blurb": "The Spikey Trap is an immobile, aggressive fauna species.",
+    "displayName": "Spikey Trap",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f0/Spike_Trap_Yellow.png/revision/latest/scale-to-width-down/345?cb=20210807062608",
+    "key": "spikey trap",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Spikey_Trap"
+  },
+  "spinefish": {
+    "blurb": "The Spinefish is a small, passive relative of the Hoopfish. It resides in the Blood Kelp Zone and the Lost River.",
+    "displayName": "Spinefish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/1/1d/Spinefish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20170614170904",
+    "key": "spinefish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Spinefish_(Subnautica)"
+  },
+  "spinner fish": {
+    "blurb": "The Spinner Fish is a fauna species of Subnautica: Below Zero. It was originally shown in concept art for the first Subnautica, but has now been repurposed as a Below Zero creature.",
+    "displayName": "Spinner Fish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/0/09/Spinner_Fish_Fauna.png/revision/latest/scale-to-width-down/400?cb=20210807063025",
+    "key": "spinner fish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Spinner_Fish"
+  },
+  "spiral plant clipping": {
+    "blurb": "The Spiral Plant is a flora species that is found inside Ventgardens and the Deep Purple Vents. When knifed, it gives 1 Spiral Plant Clipping per slash.",
+    "displayName": "Spiral Plant Clipping",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/ce/Spiral_Plant_Flora.png/revision/latest/scale-to-width-down/240?cb=20210807063344",
+    "key": "spiral plant clipping",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Spiral_Plant"
+  },
+  "spotlight": {
+    "blurb": "The Spotlight is an item that can be constructed with the Habitat Builder. One must be scanned in order to construct it.",
+    "displayName": "Spotlight",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/32/Spotlight.png/revision/latest?cb=20260501104407",
+    "key": "spotlight",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Spotlight"
+  },
+  "squidshark": {
+    "blurb": "The Squidshark is a highly aggressive fauna species that can be found in the Deep Lilypads Cave, Deep Twisty Bridges and the Lilypad Islands.",
+    "displayName": "Squidshark",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/70/Squidshark_Fauna.png/revision/latest/scale-to-width-down/400?cb=20210807064435",
+    "key": "squidshark",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Squidshark"
+  },
+  "stalker": {
+    "blurb": "The Stalker is an aggressive Fauna species mostly found populating the Kelp Forest, and occasionally the Crash Zone. It is a relative of the land-based Snow Stalker native to Sector Zero.",
+    "displayName": "Stalker",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f4/Stalker_Fauna.png/revision/latest/scale-to-width-down/400?cb=20180207022303",
+    "key": "stalker",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Stalker"
+  },
+  "stalker teeth": {
+    "blurb": "Stalker Teeth are a Raw Material sometimes dropped by Stalkers when they pick up an object, usually Titanium or Metal Salvage. The item can not be obtained by killing Stalkers.",
+    "displayName": "Stalker Teeth",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/94/Stalker_Tooth.png/revision/latest?cb=20190425035125",
+    "key": "stalker teeth",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Stalker_Teeth"
+  },
+  "standard o₂ tank": {
+    "blurb": "The Standard O2 Tank is a crafted piece of Equipment which boosts the player's Oxygen supply by 30 units for a total of 75 units. It is crafted at the Fabricator.",
+    "displayName": "Standard O₂ Tank",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/cb/Standard_O%E2%82%82_Tank.png/revision/latest?cb=20260501111033",
+    "key": "standard o₂ tank",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Standard_O%E2%82%82_Tank_(Subnautica)"
+  },
+  "starship cargo crate": {
+    "blurb": null,
+    "displayName": "Starship Cargo Crate",
+    "image": null,
+    "key": "starship cargo crate",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Starship_Cargo_Crate"
+  },
+  "starship circuit box": {
+    "blurb": null,
+    "displayName": "Starship Circuit Box",
+    "image": null,
+    "key": "starship circuit box",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Starship_Circuit_Box"
+  },
+  "starship monitor": {
+    "blurb": null,
+    "displayName": "Starship Monitor",
+    "image": null,
+    "key": "starship monitor",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Starship_Monitor"
+  },
+  "stasis rifle": {
+    "blurb": "The Stasis Rifle is a tool that can be crafted with the Fabricator. It takes up four slots in the player's Inventory.",
+    "displayName": "Stasis Rifle",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/c1/Stasis_Rifle.png/revision/latest?cb=20190425040618",
+    "key": "stasis rifle",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Stasis_Rifle"
+  },
+  "stillsuit": {
+    "blurb": "The Water Filtration Suit is a piece of equipment crafted using the Fabricator. It takes up four slots (2x2) in the player's inventory.",
+    "displayName": "Stillsuit",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/42/Water_Filtration_Suit.png/revision/latest?cb=20190425030351",
+    "key": "stillsuit",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Water_Filtration_Suit_(Subnautica)"
+  },
+  "storage module": {
+    "blurb": "The Storage Module is an Upgrade Module that gives the Seamoth a 4&times;4 Storage locker, and increases the default Prawn Suit storage by 6 spaces.",
+    "displayName": "Storage Module",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e7/Storage_Module.png/revision/latest?cb=20190425040816",
+    "key": "storage module",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Storage_Module_(Subnautica)"
+  },
+  "survival knife": {
+    "blurb": "The Survival Knife is a basic tool crafted by using the Fabricator. It sports a double edged blade on top of a silicone handle, with a hole in the middle.",
+    "displayName": "Survival Knife",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/6e/Survival_Knife.png/revision/latest?cb=20190425040709",
+    "key": "survival knife",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Survival_Knife_(Subnautica)"
+  },
+  "swim charge fins": {
+    "blurb": "The Swim Charge Fins are a piece of equipment and an item upgrade for the Fins that can be assembled using the Modification Station. The Swim Charge Fins blueprint can be acquired from a data box.",
+    "displayName": "Swim Charge Fins",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b7/Swim_Charge_Fins.png/revision/latest?cb=20190425030359",
+    "key": "swim charge fins",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Swim_Charge_Fins_(Subnautica)"
+  },
+  "swivel chair": {
+    "blurb": null,
+    "displayName": "Swivel Chair",
+    "image": null,
+    "key": "swivel chair",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Chairs"
+  },
+  "symbiote": {
+    "blurb": "The Symbiote is an aggressive fauna species known for living in a symbiotic relationship with the Titan Holefish.",
+    "displayName": "Symbiote",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/94/Symbiote_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210807070802",
+    "key": "symbiote",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Symbiote"
+  },
+  "synthetic fibers": {
+    "blurb": "Synthetic Fibers are an advanced material that can be crafted by using the Fabricator. They are a high-strength form of Fiber Mesh used in the fabrication of advanced diving suits.",
+    "displayName": "Synthetic Fibers",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/86/Synthetic_Fibers.png/revision/latest?cb=20190424234539",
+    "key": "synthetic fibers",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Synthetic_Fibers_(Subnautica)"
+  },
+  "t compartment": {
+    "blurb": "The T Compartment is a Seabase module shaped like a \"T\".",
+    "displayName": "T Compartment",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/89/T_Compartment.png/revision/latest?cb=20260501104737",
+    "key": "t compartment",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/T_Compartment_(Subnautica)"
+  },
+  "table coral sample": {
+    "blurb": "The Table Coral Sample is a raw material that can be harvested from Table Corals. Together with Copper Wire and Gold, they are used to manufacture the Computer Chip.",
+    "displayName": "Table Coral Sample",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/0/0a/Table_Coral_Sample.png/revision/latest?cb=20190425035137",
+    "key": "table coral sample",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Table_Coral_Sample_(Subnautica)"
+  },
+  "terraformer": {
+    "blurb": null,
+    "displayName": "Terraformer",
+    "image": null,
+    "key": "terraformer",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cut_Content"
+  },
+  "thermal plant": {
+    "blurb": "The Thermal Plant is a generator crafted with the Habitat Builder that converts nearby high Temperatures (>25°C) into Energy. It requires 2 parts scanned to obtain the ingredient list for this object.",
+    "displayName": "Thermal Plant",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/a/a2/Thermal_Plant.png/revision/latest?cb=20190425043605",
+    "key": "thermal plant",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Thermal_Plant_(Subnautica)"
+  },
+  "thermoblade": {
+    "blurb": "The Thermoblade is a tool and an upgrade to the Survival Knife. It is crafted by using the Modification Station.",
+    "displayName": "Thermoblade",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/4b/Thermoblade.png/revision/latest?cb=20260501104803",
+    "key": "thermoblade",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Thermoblade_(Subnautica)"
+  },
+  "thermometer": {
+    "blurb": null,
+    "displayName": "Thermometer",
+    "image": null,
+    "key": "thermometer",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cut_Content"
+  },
+  "titan holefish": {
+    "blurb": "The Titan Holefish is a large fauna species. It lives in a symbiotic relationship with the Symbiote.",
+    "displayName": "Titan Holefish",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/cf/Titan_Holefish_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/355?cb=20210807074005",
+    "key": "titan holefish",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Titan_Holefish"
+  },
+  "titanium": {
+    "blurb": "Titanium is a raw material that is heavily used in crafting. It is used to craft almost all Alterra technology, including Equipment, Tools, Vehicles and Seabase modules.",
+    "displayName": "Titanium",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/c/cc/Titanium.png/revision/latest?cb=20260501104833",
+    "key": "titanium",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Titanium_(Subnautica)"
+  },
+  "titanium ingot": {
+    "blurb": "Titanium Ingots are a crafted item in the materials tree of the Fabricator.",
+    "displayName": "Titanium Ingot",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/61/Titanium_Ingot.png/revision/latest?cb=20190424235351",
+    "key": "titanium ingot",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Titanium_Ingot_(Subnautica)"
+  },
+  "torpedo system": {
+    "blurb": "There are two systems that can launch Torpedoes:",
+    "displayName": "Torpedo System",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/9d/Seamoth_Torpedo_System.png/revision/latest?cb=20190425042539",
+    "key": "torpedo system",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Torpedo_System"
+  },
+  "transfuser": {
+    "blurb": "This page serves to chronicle any significant content that was cut from the final version of Subnautica. It features multiple cut tools, base structures, creatures, and items.",
+    "displayName": "Transfuser",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b0/Precursor_Computer_Variants.png/revision/latest/scale-to-width-down/400?cb=20170116161223",
+    "key": "transfuser",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Cut_Content_(Subnautica)"
+  },
+  "trash can": {
+    "blurb": "The Trash Can is a Miscellaneous Item constructed using the Habitat Builder and is scanned from Trash Cans found among wreckages.",
+    "displayName": "Trash Can",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/8/8d/Trash_Cans.png/revision/latest?cb=20190425044921",
+    "key": "trash can",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Trash_Can_(Subnautica)"
+  },
+  "triops": {
+    "blurb": "The Triops is a small, edible fauna species which can be found in the deepest biomes of Sector Zero.",
+    "displayName": "Triops",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/7e/Triops_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210807075217",
+    "key": "triops",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Triops"
+  },
+  "trivalve": {
+    "blurb": "The Trivalve is a small fauna species that appears in Subnautica: Below Zero. Trivalve eggs are somewhat rare, as only 6 can be found.",
+    "displayName": "Trivalve",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/4/48/Trivalve_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210807075553",
+    "key": "trivalve",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Trivalve"
+  },
+  "ultra glide fins": {
+    "blurb": "The Ultra Glide Fins are a piece of equipment and an item upgrade for the Fins that can be fabricated using the Modification Station after the blueprint is retrieved from a data box.",
+    "displayName": "Ultra Glide Fins",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/6/64/Ultra_Glide_Fins.png/revision/latest?cb=20190425030402",
+    "key": "ultra glide fins",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ultra_Glide_Fins"
+  },
+  "ultra high capacity tank": {
+    "blurb": "The Ultra High Capacity Tank is a piece of equipment which is an upgrade to the High Capacity O₂ Tank. It can be crafted at the Modification Station after retrieving its blueprint from a Data Box.",
+    "displayName": "Ultra High Capacity Tank",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/ee/Ultra_High_Capacity_Tank.png/revision/latest?cb=20260501104909",
+    "key": "ultra high capacity tank",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ultra_High_Capacity_Tank_(Subnautica)"
+  },
+  "uraninite crystal": {
+    "blurb": "Uraninite Crystals are a raw material used to create a single component, the Reactor Rod. They can be found both in raw form on the seabed and as a large resource deposit.",
+    "displayName": "Uraninite Crystal",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/5/51/Uraninite_Crystal.png/revision/latest?cb=20190425035152",
+    "key": "uraninite crystal",
+    "kind": "mineral",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Uraninite_Crystal_(Subnautica)"
+  },
+  "vehicle upgrade console": {
+    "blurb": "The Vehicle Upgrade Console is a Seabase module that allows the player to upgrade and customize the Seamoth and Prawn Suit. It is constructed with the Habitat Builder and can only be constructed inside a Moonpool.",
+    "displayName": "Vehicle Upgrade Console",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/39/Vehicle_Upgrade_Console.png/revision/latest?cb=20170626154816",
+    "key": "vehicle upgrade console",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Vehicle_Upgrade_Console_(Subnautica)"
+  },
+  "vending machine": {
+    "blurb": "The Vending Machine is a Miscellaneous Item built with the Habitat Builder. It can be used to obtain three different looking types of Snacks, each of which provides the same nutrition.",
+    "displayName": "Vending Machine",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/d3/Vending_Machine.png/revision/latest?cb=20190425044928",
+    "key": "vending machine",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Vending_Machine_(Subnautica)"
+  },
+  "ventgarden": {
+    "blurb": "The Vent Garden is a leviathan class fauna species. There are currently two Vent Gardens in game, both found in the Tree Spires.",
+    "displayName": "Ventgarden",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f5/Ventgarden_Fauna.png/revision/latest/scale-to-width-down/253?cb=20210807081526",
+    "key": "ventgarden",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Ventgarden"
+  },
+  "vertical connector": {
+    "blurb": "The Vertical Connector is a Seabase component that allows the player to climb vertically between adjacent Seabase modules. A Ladder has to be constructed inside the Vertical Connector to use it.",
+    "displayName": "Vertical Connector",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/b/b9/Vertical_Connector.png/revision/latest?cb=20190425043312",
+    "key": "vertical connector",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Vertical_Connector_(Subnautica)"
+  },
+  "void chelicerate": {
+    "blurb": "The Chelicerate (pronounced /ˈkelɪsəreɪt/ \"keh-li-ser-ate\") is an aggressive leviathan class fauna species of Subnautica: Below Zero. It resides mostly in the Tree Spires, but it can also be found in the Purple Vents and the East Arctic.",
+    "displayName": "Void Chelicerate",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/a/ad/Chelicerate_Fauna_%28BZ%29.png/revision/latest/scale-to-width-down/400?cb=20210806172627",
+    "key": "void chelicerate",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Chelicerate"
+  },
+  "wall locker": {
+    "blurb": "The Wall Locker is a smaller version of the Locker which provides storage. It is constructed with the Habitat Builder and can be placed inside the Cyclops or a Seabase module.",
+    "displayName": "Wall Locker",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/3e/Wall_Locker.png/revision/latest?cb=20190425044405",
+    "key": "wall locker",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Wall_Locker_(Subnautica)"
+  },
+  "wall planter": {
+    "blurb": "The Wall Planter is a Miscellaneous Item that can be placed within a Seabase.",
+    "displayName": "Wall Planter",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e7/Wall_Planter.png/revision/latest?cb=20190425044947",
+    "key": "wall planter",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Wall_Planter_(Subnautica)"
+  },
+  "wall shelves": {
+    "blurb": "Wall Shelves are a Miscellaneous Item that can be constructed on Seabase walls using the Habitat Builder.",
+    "displayName": "Wall Shelves",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/3/3b/Wall_Shelves.png/revision/latest?cb=20190425044954",
+    "key": "wall shelves",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Wall_Shelves_(Subnautica)"
+  },
+  "warper": {
+    "blurb": "The Warper, or the Self-Warping Quarantine Enforcer Unit as named by the Precursors, is a bio-mechanical life form created by the Precursor race, belonging to the Fauna category.",
+    "displayName": "Warper",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/ed/Warper_Fauna.png/revision/latest/scale-to-width-down/360?cb=20170616171307",
+    "key": "warper",
+    "kind": "fauna",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Warper"
+  },
+  "water filtration machine": {
+    "blurb": "The Water Filtration Machine is an Interior Piece that makes water and salt. It is made with the Habitat Builder inside either a Multipurpose Room or Large Room.",
+    "displayName": "Water Filtration Machine",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/f/f3/Water_Filtration_Machine.png/revision/latest?cb=20190425043850",
+    "key": "water filtration machine",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Water_Filtration_Machine_(Subnautica)"
+  },
+  "waterproof locker": {
+    "blurb": "The Waterproof Locker is a deployable storage container. It is crafted using the Fabricator.",
+    "displayName": "Waterproof Locker",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/9/92/Waterproof_Locker.png/revision/latest?cb=20190425010614",
+    "key": "waterproof locker",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Waterproof_Locker_(Subnautica)"
+  },
+  "whirlpool torpedo": {
+    "blurb": null,
+    "displayName": "Whirlpool Torpedo",
+    "image": null,
+    "key": "whirlpool torpedo",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Vortex_Torpedo"
+  },
+  "window": {
+    "blurb": "The Window is a Seabase component intended to allow the player to view the outside world from within Seabase modules. They are constructed with the Habitat Builder and lower the integrity value by one unit.",
+    "displayName": "Window",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/d/dc/Window.png/revision/latest?cb=20260501105058",
+    "key": "window",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Window_(Subnautica)"
+  },
+  "wiring kit": {
+    "blurb": "The Wiring Kit is a crafted item found in the electronics tree of the Fabricator. It is mainly used to craft Seabase interior modules, and is included in some Equipment and Tool recipes.",
+    "displayName": "Wiring Kit",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/7/7b/Wiring_Kit.png/revision/latest?cb=20190425011405",
+    "key": "wiring kit",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Wiring_Kit_(Subnautica)"
+  },
+  "x compartment": {
+    "blurb": "The X Compartment is a Seabase module. It is a corridor with four exits shaped like an \"X\".",
+    "displayName": "X Compartment",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/ea/X_Compartment.png/revision/latest?cb=20260501105126",
+    "key": "x compartment",
+    "kind": "item",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/X_Compartment_(Subnautica)"
+  },
+  "young cotton anemone": {
+    "blurb": "The Young Cotton Anemone can be found in the Deep Lilypads Cave. These plants grow in clusters throughout the biome.",
+    "displayName": "Young Cotton Anemone",
+    "image": "https://static.wikia.nocookie.net/subnautica/images/e/e6/Young_Cotton_Anemone_Flora.png/revision/latest/scale-to-width-down/400?cb=20210807084502",
+    "key": "young cotton anemone",
+    "kind": "flora",
+    "wikiUrl": "https://subnautica.fandom.com/wiki/Young_Cotton_Anemone"
+  }
+}

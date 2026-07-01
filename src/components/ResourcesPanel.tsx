@@ -2,25 +2,38 @@
 
 import { useMemo, useState } from "react";
 import { useStore } from "@/lib/store";
+import { normKey } from "@/lib/entityKb";
 import type { ResourceEntry } from "@/lib/types";
 
-function ResourceRow({ r, regionName }: { r: ResourceEntry; regionName: (id: number) => string | null }) {
+function ResourceRow({
+  r,
+  regionName,
+  onSelect,
+}: {
+  r: ResourceEntry;
+  regionName: (id: number) => string | null;
+  onSelect: (key: string) => void;
+}) {
   const where = [
     ...r.obtainedFrom,
     ...r.regionIds.map(regionName).filter((x): x is string => Boolean(x)),
   ];
   return (
-    <div className="rounded-md border border-[var(--border)] bg-[var(--bg-panel-2)] px-2.5 py-2">
+    <button
+      onClick={() => onSelect(normKey(r.name))}
+      className="w-full rounded-md border border-[var(--border)] bg-[var(--bg-panel-2)] px-2.5 py-2 text-left hover:border-[var(--accent)]"
+    >
       <div className="text-[13px] font-medium text-[var(--text)]">{r.name}</div>
       {where.length > 0 && (
         <div className="mt-0.5 text-[11px] text-[var(--text-dim)]">{[...new Set(where)].join(", ")}</div>
       )}
-    </div>
+    </button>
   );
 }
 
 export default function ResourcesPanel() {
   const data = useStore((s) => s.data);
+  const selectEntity = useStore((s) => s.selectEntity);
   const [q, setQ] = useState("");
 
   const regionName = useMemo(() => {
@@ -61,7 +74,7 @@ export default function ResourcesPanel() {
           </div>
           <div className="flex flex-col gap-1.5">
             {sec.items.map((r) => (
-              <ResourceRow key={r.id} r={r} regionName={regionName} />
+              <ResourceRow key={r.id} r={r} regionName={regionName} onSelect={selectEntity} />
             ))}
           </div>
         </div>

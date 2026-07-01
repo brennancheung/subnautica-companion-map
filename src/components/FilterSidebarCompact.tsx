@@ -2,6 +2,7 @@
 
 import { useMemo } from "react";
 import { useStore } from "@/lib/store";
+import { normKey } from "@/lib/entityKb";
 import { useFoundByCategory } from "@/lib/useProgress";
 import CategoryIcon from "@/components/CategoryIcon";
 
@@ -29,6 +30,7 @@ export default function FilterSidebarCompact() {
   const search = useStore((s) => s.search);
   const setSearch = useStore((s) => s.setSearch);
   const setRightPanel = useStore((s) => s.setRightPanel);
+  const selectEntity = useStore((s) => s.selectEntity);
 
   const poiToCategory = useMemo(() => {
     const m = new Map<number, number>();
@@ -155,8 +157,16 @@ export default function FilterSidebarCompact() {
               items.length === 0 ? null : (
                 <div key={title} className="mb-1.5">
                   <div className="text-[10px] uppercase tracking-wide text-[var(--warn)]">{title}</div>
-                  <div className="text-[11px] leading-snug text-[var(--text-dim)]">
-                    {items.map((r) => r.name).join(" · ")}
+                  <div className="mt-0.5 flex flex-wrap gap-1">
+                    {items.map((r) => (
+                      <button
+                        key={r.id}
+                        onClick={() => selectEntity(normKey(r.name))}
+                        className="rounded border border-[var(--border)] bg-[var(--bg-panel-2)] px-1 py-0.5 text-[10px] leading-none text-[var(--text-dim)] hover:border-[var(--accent)] hover:text-[var(--text)]"
+                      >
+                        {r.name}
+                      </button>
+                    ))}
                   </div>
                 </div>
               ),

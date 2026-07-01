@@ -5,6 +5,7 @@ import type {
   GameData,
   GameSlug,
   Item,
+  ItemInfoMap,
   MapConfig,
   Poi,
   ProgressionStage,
@@ -28,13 +29,14 @@ export async function loadMapConfig(): Promise<MapConfig> {
 }
 
 export async function loadSemantic(): Promise<SemanticData> {
-  const [recipes, items, blueprints, progression] = await Promise.all([
+  const [recipes, items, blueprints, progression, itemInfo] = await Promise.all([
     fetchJson<Recipes>("/data/recipes.json", {}),
     fetchJson<Item[]>("/data/items.json", []),
     fetchJson<Blueprint[]>("/data/blueprints.json", []),
     fetchJson<ProgressionStage[]>("/data/progression.json", []),
+    fetchJson<ItemInfoMap>("/data/item-info.json", {}),
   ]);
-  return { recipes, items, blueprints, progression };
+  return { recipes, items, blueprints, progression, itemInfo };
 }
 
 export async function loadGameData(game: GameSlug): Promise<GameData> {

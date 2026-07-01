@@ -12,8 +12,20 @@ import type {
 import { loadGameData, loadMapConfig, loadSemantic } from "./dataLoader";
 import { buildBiomeGeo, fitCoordTransform } from "./geo";
 
-export type RightPanel = "detail" | "blueprints" | "progression" | "resources" | "biome" | null;
+export type RightPanel = "detail" | "blueprints" | "progression" | "resources" | "biome" | "entity" | null;
 export type FilterMode = "classic" | "compact";
+
+/** Panels that are reachable as a standalone tab (no map selection backing them). */
+export type TabPanel = "blueprints" | "progression" | "resources";
+
+/** Serializable slice of navigation state that maps to/from the URL query string. */
+export interface UrlState {
+  game?: GameSlug;
+  poi?: number;
+  biome?: number;
+  item?: string;
+  panel?: TabPanel;
+}
 
 export interface CategoryRef {
   category: Category;
@@ -59,6 +71,7 @@ interface AppState {
   // selection / panels
   selectedPoiId: number | null;
   selectedBiomeId: number | null;
+  selectedEntityKey: string | null;
   rightPanel: RightPanel;
   flyToPoiId: number | null;
   flyTarget: [number, number] | null;
@@ -80,7 +93,10 @@ interface AppState {
   setFilterMode: (m: FilterMode) => void;
   selectPoi: (id: number | null) => void;
   selectBiome: (id: number | null) => void;
+  selectEntity: (key: string | null) => void;
   setRightPanel: (p: RightPanel) => void;
+  /** Restore navigation state from the URL (used on load + browser back/forward). */
+  applyUrlState: (st: UrlState) => Promise<void>;
   flyToPoi: (id: number) => void;
   consumeFlyTo: () => void;
   highlightLocations: (ids: number[]) => void;
@@ -129,9 +145,10 @@ export const useStore = create<AppState>((set, get) => ({
   hideFound: false,
   showBiomes: true,
   search: "",
-  filterMode: "classic",
+  filterMode: "compact",
   selectedPoiId: null,
   selectedBiomeId: null,
+  selectedEntityKey: null,
   rightPanel: null,
   flyToPoiId: null,
   flyTarget: null,
@@ -176,6 +193,7 @@ export const useStore = create<AppState>((set, get) => ({
       tileSet: mapConfig?.games[game].tileSets[0]?.key ?? "main",
       selectedPoiId: null,
       selectedBiomeId: null,
+      selectedEntityKey: null,
       rightPanel: null,
       highlightLocationIds: new Set(),
       trackedLocationIds: new Set(),
@@ -219,14 +237,57 @@ export const useStore = create<AppState>((set, get) => ({
   setFilterMode: (m) => set({ filterMode: m }),
 
   selectPoi: (id) =>
-    set({ selectedPoiId: id, rightPanel: id != null ? "detail" : get().rightPanel }),
+    set({
+      selectedPoiId: id,
+      selectedEntityKey: null,
+      rightPanel: id != null ? "detail" : get().rightPanel,
+    }),
 
   selectBiome: (id) =>
     // Selecting a biome only updates selection + opens its panel; it never moves
     // the map. (The flyTarget mechanism is reserved for POI navigation.)
-    set(id == null ? { selectedBiomeId: null } : { selectedBiomeId: id, rightPanel: "biome" }),
+    set(
+      id == null
+        ? { selectedBiomeId: null }
+        : { selectedBiomeId: id, selectedEntityKey: null, rightPanel: "biome" },
+    ),
+
+  selectEntity: (key) =>
+    // Open the knowledge-base detail for an item/resource. Mutually exclusive with
+    // poi/biome selection so the right panel shows a single coherent subject.
+    set(
+      key == null
+        ? { selectedEntityKey: null, rightPanel: get().rightPanel === "entity" ? null : get().rightPanel }
+        : { selectedEntityKey: key, selectedPoiId: null, selectedBiomeId: null, rightPanel: "entity" },
+    ),
 
   setRightPanel: (p) => set({ rightPanel: p }),
+
+  applyUrlState: async (st) => {
+    // An absent game param means the default game (we only emit `game=below-zero`),
+    // so restoring/back-navigating to a param-less URL switches back to subnautica.
+    const targetGame: GameSlug = st.game ?? "subnautica";
+    if (targetGame !== get().game) {
+      // setGame clears all selection + resets the per-game derived view.
+      await get().setGame(targetGame);
+    }
+    const rightPanel: RightPanel =
+      st.poi != null
+        ? "detail"
+        : st.biome != null
+          ? "biome"
+          : st.item
+            ? "entity"
+            : st.panel ?? null;
+    set({
+      selectedPoiId: st.poi ?? null,
+      selectedBiomeId: st.biome ?? null,
+      selectedEntityKey: st.item ?? null,
+      rightPanel,
+      // Recenter on a restored marker so a shared/back-nav URL lands you there.
+      flyToPoiId: st.poi ?? null,
+    });
+  },
 
   flyToPoi: (id) => set({ flyToPoiId: id, selectedPoiId: id, rightPanel: "detail" }),
   consumeFlyTo: () => set({ flyToPoiId: null, flyTarget: null }),

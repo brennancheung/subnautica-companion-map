@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useStore } from "@/lib/store";
+import { normKey } from "@/lib/entityKb";
 import { usePoiState } from "@/lib/useProgress";
 import { togglePoiFound, setPoiNote } from "@/lib/db";
 import { descriptionSummary, formatCoords } from "@/lib/format";
@@ -12,6 +13,7 @@ export default function PoiDetail() {
   const categoryIndex = useStore((s) => s.categoryIndex);
   const selectedPoiId = useStore((s) => s.selectedPoiId);
   const flyToPoi = useStore((s) => s.flyToPoi);
+  const selectEntity = useStore((s) => s.selectEntity);
   const tracked = useStore((s) => s.trackedLocationIds);
   const setTracked = useStore((s) => s.setTracked);
 
@@ -91,7 +93,14 @@ export default function PoiDetail() {
           </div>
           <ul className="list-disc space-y-0.5 pl-5 text-[13px] text-[var(--text)]">
             {poi.itemsOfInterest.map((it, i) => (
-              <li key={i}>{it}</li>
+              <li key={i}>
+                <button
+                  onClick={() => selectEntity(normKey(it))}
+                  className="text-left text-[var(--accent)] hover:underline"
+                >
+                  {it}
+                </button>
+              </li>
             ))}
           </ul>
         </div>

@@ -67,6 +67,21 @@ export interface BiomeInfo {
 /** Keyed by normalized (lowercased) region title. */
 export type BiomeInfoMap = Record<string, BiomeInfo>;
 
+/** Encyclopedia-style enrichment for a craftable item / resource / creature. */
+export interface ItemInfo {
+  /** Normalized display name (see normKey in entityKb). */
+  key: string;
+  displayName: string;
+  /** "item" | "mineral" | "flora" | "fauna" | "resource" … free-form label for display. */
+  kind: string | null;
+  blurb: string | null;
+  image: string | null;
+  wikiUrl: string | null;
+}
+
+/** Keyed by normalized item/resource name. */
+export type ItemInfoMap = Record<string, ItemInfo>;
+
 /** A robust linear fit `value = m * input + b`. */
 export interface AxisFit {
   m: number;
@@ -193,4 +208,6 @@ export interface SemanticData {
   items: Item[];
   blueprints: Blueprint[];
   progression: ProgressionStage[];
+  /** Wiki-sourced blurb / photo per item or resource (best-effort, may be empty). */
+  itemInfo: ItemInfoMap;
 }

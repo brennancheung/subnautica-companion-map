@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useStore } from "@/lib/store";
+import { normKey } from "@/lib/entityKb";
 import { useBlueprintStates } from "@/lib/useProgress";
 import { setBlueprintState } from "@/lib/db";
 import { cleanWiki, pct } from "@/lib/format";
@@ -18,6 +19,7 @@ function BlueprintCard({ bp }: { bp: Blueprint }) {
   const game = useStore((s) => s.game);
   const setGame = useStore((s) => s.setGame);
   const focusOnMap = useStore((s) => s.focusOnMap);
+  const selectEntity = useStore((s) => s.selectEntity);
   const tracked = useStore((s) => s.trackedLocationIds);
   const setTracked = useStore((s) => s.setTracked);
   const states = useBlueprintStates();
@@ -91,13 +93,14 @@ function BlueprintCard({ bp }: { bp: Blueprint }) {
       {bp.recipe && bp.recipe.length > 0 && (
         <div className="mt-2 flex flex-wrap gap-1">
           {bp.recipe.map((ing, i) => (
-            <span
+            <button
               key={i}
-              className="rounded border border-[var(--border)] bg-[var(--bg-panel)] px-1.5 py-0.5 text-[11px] text-[var(--text)]"
+              onClick={() => selectEntity(normKey(ing.displayName))}
+              className="rounded border border-[var(--border)] bg-[var(--bg-panel)] px-1.5 py-0.5 text-[11px] text-[var(--text)] hover:border-[var(--accent)]"
             >
               {ing.displayName}
               {ing.amount > 1 && <span className="text-[var(--accent-2)]"> ×{ing.amount}</span>}
-            </span>
+            </button>
           ))}
         </div>
       )}

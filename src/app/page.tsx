@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import { useEffect } from "react";
 import { useStore } from "@/lib/store";
+import { useUrlSync } from "@/lib/urlSync";
 import Topbar from "@/components/Topbar";
 import LeftSidebar from "@/components/LeftSidebar";
 import RightPanel from "@/components/RightPanel";
@@ -21,6 +22,8 @@ export default function Home() {
   const init = useStore((s) => s.init);
   const ready = useStore((s) => s.ready);
   const error = useStore((s) => s.error);
+
+  useUrlSync();
 
   useEffect(() => {
     void init();

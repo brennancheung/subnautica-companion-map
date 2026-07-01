@@ -6,6 +6,7 @@ import BlueprintPanel from "@/components/BlueprintPanel";
 import ProgressionPanel from "@/components/ProgressionPanel";
 import ResourcesPanel from "@/components/ResourcesPanel";
 import BiomePanel from "@/components/BiomePanel";
+import EntityDetail from "@/components/EntityDetail";
 
 const TITLES: Record<string, string> = {
   detail: "Marker",
@@ -13,6 +14,7 @@ const TITLES: Record<string, string> = {
   progression: "Progression",
   resources: "Resources",
   biome: "Biome",
+  entity: "Item",
 };
 
 export default function RightPanel() {
@@ -20,6 +22,7 @@ export default function RightPanel() {
   const setRightPanel = useStore((s) => s.setRightPanel);
   const selectPoi = useStore((s) => s.selectPoi);
   const selectBiome = useStore((s) => s.selectBiome);
+  const selectEntity = useStore((s) => s.selectEntity);
 
   if (!rightPanel) return null;
 
@@ -35,6 +38,7 @@ export default function RightPanel() {
             setRightPanel(null);
             if (rightPanel === "detail") selectPoi(null);
             if (rightPanel === "biome") selectBiome(null);
+            if (rightPanel === "entity") selectEntity(null);
           }}
         >
           ✕
@@ -46,6 +50,7 @@ export default function RightPanel() {
         {rightPanel === "progression" && <ProgressionPanel />}
         {rightPanel === "resources" && <ResourcesPanel />}
         {rightPanel === "biome" && <BiomePanel />}
+        {rightPanel === "entity" && <EntityDetail />}
       </div>
     </aside>
   );
